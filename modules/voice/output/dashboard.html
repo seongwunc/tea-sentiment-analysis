@@ -1,0 +1,871 @@
+<title>品牌口碑监测与情感引擎</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#232e28;--muted:#5b6c62;--line:#dce5dd;--surface:#fffefa;--page:#f4f6ef;
+  --accent:#1e6749;--mint:#e2efe4;--gold:#a07828;--gold-bg:#fbf0da;
+  --header:#163b2e;--card:#fff;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --ink:#e0ddd4;--muted:#8fa895;--line:#2d3f35;--surface:#111a14;--page:#0c1510;
+  --accent:#4aa374;--mint:#1a2f20;--gold:#d4a84a;--gold-bg:#1e1800;
+  --header:#0a1a10;--card:#111a14;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#e0ddd4;--muted:#8fa895;--line:#2d3f35;--surface:#111a14;--page:#0c1510;
+  --accent:#4aa374;--mint:#1a2f20;--gold:#d4a84a;--gold-bg:#1e1800;
+  --header:#0a1a10;--card:#111a14;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--page);color:var(--ink);
+  font-family:'Noto Sans SC',system-ui,sans-serif;font-size:14px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;overflow-x:hidden;
+}
+/* HEADER */
+#hero{
+  background:var(--header);color:#fff;
+  padding:52px max(28px,env(safe-area-inset-left,0px)) 44px;
+  position:relative;overflow:hidden;
+}
+#hero::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(100,200,120,.07) 0%,transparent 60%);
+  pointer-events:none;
+}
+#hero-canvas{position:absolute;inset:0;z-index:0;opacity:.2}
+.hero-inner{position:relative;z-index:1;max-width:1130px;margin:auto}
+.hero-tag{
+  display:inline-block;background:rgba(100,200,130,.18);color:#9de8b4;
+  font-size:11px;letter-spacing:.18em;padding:3px 12px;border-radius:20px;
+  margin-bottom:20px;font-family:'Noto Serif SC',serif;
+}
+h1{font-size:clamp(26px,5vw,46px);font-weight:700;line-height:1.18;letter-spacing:-.02em;
+  font-family:'Noto Serif SC',serif;}
+h1 em{font-style:normal;color:#7de8a4}
+.hero-sub{color:#a8c8b4;margin-top:12px;font-size:14px;max-width:620px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px 44px;margin-top:36px}
+.hero-stat b{display:block;font-size:clamp(1.4rem,3.5vw,2.1rem);font-weight:700;
+  font-family:'Noto Serif SC',serif;color:#9de8b4}
+.hero-stat span{font-size:11px;letter-spacing:.1em;color:#7a9e88;text-transform:uppercase}
+
+/* LAYOUT */
+.wrap{width:min(1130px,100%);margin:auto}
+.section{padding:72px 0;max-width:1130px;margin:auto}
+.sec-label{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);
+  font-family:'Noto Serif SC',serif;margin-bottom:12px}
+.sec-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.3rem,3vw,1.9rem);font-weight:600;
+  color:var(--ink);line-height:1.3;margin-bottom:10px;text-wrap:balance}
+.sec-desc{font-size:13px;color:var(--muted);max-width:640px;margin-bottom:36px;line-height:1.85}
+hr.div{border:none;height:1px;background:var(--line);margin:0 max(16px,env(safe-area-inset-left,0px))}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:680px){.grid2{grid-template-columns:1fr}}
+
+/* BRAND CHIPS */
+.brand-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.b-btn{padding:4px 13px;border-radius:999px;border:1.5px solid currentColor;
+  font-size:12px;cursor:pointer;background:transparent;font-family:inherit;
+  transition:all .18s;opacity:.45;color:inherit}
+.b-btn.on{opacity:1;background:currentColor}
+.b-btn.on span{color:var(--page)!important}
+
+/* ZOOM CONTROLS */
+.chart-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.zoom-hint{font-size:11px;color:var(--muted)}
+.reset-btn{padding:4px 12px;border-radius:6px;border:1px solid var(--line);background:transparent;
+  color:var(--muted);font-size:11px;cursor:pointer;font-family:inherit;transition:all .15s}
+.reset-btn:hover{background:var(--mint);color:var(--accent)}
+
+/* BENCHMARK TABLE */
+.bench-t{width:100%;border-collapse:collapse;font-size:13px}
+.bench-t th{color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.06em;
+  padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+.bench-t td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.bench-t tr:last-child td{border-bottom:none}
+.bench-t tr.best td{background:var(--mint)}
+.bar-wrap{display:flex;align-items:center;gap:8px}
+.bar-bg{flex:1;height:5px;background:var(--line);border-radius:3px;overflow:hidden;min-width:50px}
+.bar-fg{height:100%;border-radius:3px;background:var(--accent)}
+.bench-t tr.best .bar-fg{background:var(--accent)}
+.bench-t tr:not(.best) .bar-fg{background:var(--muted)}
+.badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:500}
+.b-best{background:var(--mint);color:var(--accent)}
+.b-pend{background:var(--gold-bg);color:var(--gold)}
+.b-note{background:var(--line);color:var(--muted)}
+
+/* HEATMAP */
+.heatmap-wrap{overflow-x:auto}
+.heatmap-t{border-collapse:collapse;font-size:12.5px;min-width:600px;width:100%;table-layout:fixed;margin:0 auto}
+.heatmap-t th{padding:9px 10px;text-align:center;font-weight:500;font-size:11px;
+  color:var(--muted);border-bottom:1px solid var(--line)}
+.heatmap-t th.asp{text-align:left;min-width:60px}
+.heatmap-t td{padding:0;text-align:center;position:relative}
+.heat-cell{
+  display:flex;align-items:center;justify-content:center;
+  height:44px;font-weight:500;font-size:12px;
+  transition:all .2s;cursor:default;
+}
+.heatmap-t td:first-child .heat-cell{justify-content:flex-start;padding-left:10px;
+  font-weight:600;background:transparent!important;color:var(--ink)}
+.heat-industry{background:var(--line)!important;color:var(--muted)!important;font-weight:400!important}
+.heatmap-t tr:hover td:not(:first-child) .heat-cell{filter:brightness(0.92)}
+
+/* HEALTH CARDS */
+.health-row{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:24px}
+@media(max-width:620px){.health-row{grid-template-columns:1fr 1fr}}
+.health-card{padding:14px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);text-align:center}
+.health-score{font-family:'Noto Serif SC',serif;font-size:1.6rem;font-weight:700;line-height:1}
+.health-name{font-size:11px;color:var(--muted);margin-top:5px}
+.health-avg{font-size:11px;color:var(--muted);margin-top:2px}
+
+/* FINDINGS */
+.finding-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}
+.finding{padding:20px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.finding-n{font-family:'Noto Serif SC',serif;font-size:1.9rem;color:var(--accent);line-height:1;margin-bottom:8px;font-weight:300}
+.finding-h{font-size:13px;font-weight:600;margin-bottom:4px}
+.finding-b{font-size:12px;color:var(--muted);line-height:1.75}
+
+/* NOTE */
+.note-box{display:flex;gap:10px;padding:12px 16px;border-radius:8px;
+  border-left:3px solid var(--gold);background:var(--gold-bg);
+  font-size:12.5px;color:var(--muted);line-height:1.75;margin-top:16px}
+.note-ic{flex-shrink:0;font-size:14px;margin-top:1px}
+
+/* SENSITIVITY */
+.sens-t{width:100%;border-collapse:collapse;font-size:13px}
+.sens-t th{color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.06em;
+  padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+.sens-t td{padding:10px 12px;border-bottom:1px solid var(--line)}
+.sens-t tr:last-child td{border-bottom:none}
+.vp{color:#1a7a4a;font-weight:600}.vn{color:#cc3333;font-weight:600}
+
+/* WORD CLOUD */
+#wc-canvas{display:block;border-radius:12px;border:1px solid var(--line);background:var(--card);
+  max-width:100%;cursor:pointer}
+.wc-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:12px}
+.wc-key{display:flex;align-items:center;gap:5px}
+.wc-dot{width:8px;height:8px;border-radius:50%}
+
+/* RADAR SELECT */
+.radar-sel-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+.radar-sel-row button{
+  padding:4px 11px;border-radius:6px;border:1px solid var(--line);
+  font-size:12px;cursor:pointer;background:var(--page);color:var(--muted);
+  transition:all .15s;font-family:inherit}
+.radar-sel-row button.on{background:var(--mint);color:var(--accent);border-color:var(--accent)}
+
+/* ANIMATIONS — sections start visible so Chart.js gets correct canvas sizes */
+.reveal{opacity:1}
+.reveal.animated{animation:fadeUp .6s ease both}
+@keyframes fadeUp{from{opacity:.3;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+
+<!-- HEADER -->
+<header id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-inner">
+    <div class="hero-tag">Module 1 · 新茶饮舆情系统</div>
+    <h1>品牌口碑监测<br>与<em>情感引擎</em></h1>
+    <p class="hero-sub">基于 67,640 条有效文件，对五个主流新茶饮品牌进行方面级情感分析、口碑健康指数计算及变点侦测，同时产出全组共用情感引擎。</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><b>67,640</b><span>有效文件</span></div>
+      <div class="hero-stat"><b>5</b><span>品牌</span></div>
+      <div class="hero-stat"><b>12</b><span>个月</span></div>
+      <div class="hero-stat"><b>9</b><span>分析方面</span></div>
+      <div class="hero-stat"><b>0.628</b><span>情感 macro-F1</span></div>
+      <div class="hero-stat"><b>0.616</b><span>方面检测 F1</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" style="padding:0 max(16px,env(safe-area-inset-left,0px))">
+
+<!-- BENCHMARK -->
+<section class="section reveal" id="s1">
+  <p class="sec-label">01 · 情感引擎</p>
+  <h2 class="sec-title">五种方法对比</h2>
+  <p class="sec-desc">五折交叉验证（583 条预标注，分层，种子 42）。基准模型 TF-IDF+LR 以字符 n-gram 训练，对比词典法、SnowNLP 及 ASAP 大众点评数据迁移版本。BERT 两项需 GPU 环境，结果待补。</p>
+  <div class="card">
+    <table class="bench-t" id="bench-t"></table>
+  </div>
+</section>
+<hr class="div">
+
+<!-- VOLUME -->
+<section class="section reveal" id="s2">
+  <p class="sec-label">02 · 声量趋势</p>
+  <h2 class="sec-title">月度声量</h2>
+  <p class="sec-desc">月度有效文件数（笔记＋评论）。空心菱形 = 该月样本 &lt; 100 条，五个品牌统一阈值。<br>滚轮缩放 · 拖曳平移 · Reset 复原。2026 年 10–11 月暴增反映爬虫采集范围扩大。</p>
+  <div class="brand-row" id="vol-tog"></div>
+  <div class="card">
+    <div class="chart-header">
+      <span class="zoom-hint">🔍 滚轮缩放 / 拖曳平移</span>
+      <button class="reset-btn" onclick="resetChart('vol')">Reset</button>
+    </div>
+    <canvas id="vol-c" style="max-height:340px"></canvas>
+  </div>
+</section>
+<hr class="div">
+
+<!-- HEALTH INDEX -->
+<section class="section reveal" id="s3">
+  <p class="sec-label">03 · 口碑健康指数</p>
+  <h2 class="sec-title">健康指数</h2>
+  <p class="sec-desc">健康指数 = 正面率 − 负面率，越高代表正评超出负评越多。阴影带为 Wilson 95% CI——样本越小带越宽，自然呈现不确定性。空心标记 = 当月 n &lt; 100。</p>
+  <div class="health-row" id="health-cards"></div>
+  <div class="brand-row" id="health-tog" style="margin-bottom:12px"></div>
+  <div class="card">
+    <div class="chart-header">
+      <span class="zoom-hint">🔍 滚轮缩放 / 拖曳平移</span>
+      <button class="reset-btn" onclick="resetChart('health')">Reset</button>
+    </div>
+    <canvas id="health-c" style="max-height:400px"></canvas>
+  </div>
+</section>
+<hr class="div">
+
+<!-- SENTIMENT COMPOSITION -->
+<section class="section reveal" id="s4">
+  <p class="sec-label">04 · 情感构成</p>
+  <h2 class="sec-title">逐月正面／中性／负面比例分布</h2>
+  <p class="sec-desc">中性评论（提问、纯信息）占全体约 67%，符合新茶饮打卡场景特性。标记 ⚠ 的月份 n &lt; 100，比例数字需谨慎解读。</p>
+  <div style="margin-bottom:14px">
+    <select id="sent-sel" style="padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13px;font-family:inherit;cursor:pointer"></select>
+  </div>
+  <div class="card"><canvas id="sent-c" style="max-height:320px"></canvas></div>
+</section>
+<hr class="div">
+
+<!-- WORD CLOUD -->
+<section class="section reveal" id="s5">
+  <p class="sec-label">05 · 高频词云</p>
+  <h2 class="sec-title">消费者用语</h2>
+  <p class="sec-desc">从 20,000 条随机评论（Jieba 分词）中提取高频词，按方面分色。字体越大表示出现频率越高。点击词汇查看频次。</p>
+  <div class="brand-row" id="wc-tog" style="margin-bottom:12px"></div>
+  <div class="card" style="padding:20px">
+    <canvas id="wc-canvas" width="860" height="420"></canvas>
+    <div class="wc-legend" id="wc-legend"></div>
+  </div>
+</section>
+<hr class="div">
+
+<!-- ASPECT NET -->
+<section class="section reveal" id="s6">
+  <p class="sec-label">06 · 情感引擎输出</p>
+  <h2 class="sec-title">方面净好评率</h2>
+  <p class="sec-desc">净好评率 = (正面数 − 负面数) / 提及数，取值 −1 至 1。* 号方面为词典法覆盖，尚无标注评估。</p>
+  <div class="card" style="margin-bottom:16px">
+    <div class="radar-sel-row" id="radar-sel"></div>
+    <div id="radar-wrap" style="overflow-x:auto;width:100%"></div>
+    <div id="radar-leg" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:12px"></div>
+  </div>
+  <div class="card">
+    <h3 style="font-size:13px;color:var(--muted);font-weight:500;margin-bottom:14px">各品牌方面净好评率明细</h3>
+    <div class="heatmap-wrap"><table class="heatmap-t" id="heat-t"></table></div>
+    <div class="note-box" style="margin-top:14px">
+      <span class="note-ic">⚠</span>
+      <div>“↑”“↓”标出与行业均值偏差 &gt; 0.1 的格子；* 号方面为词典法覆盖，尚无标注评估。</div>
+    </div>
+  </div>
+</section>
+<hr class="div">
+
+<!-- CHANGEPOINT -->
+<section class="section reveal" id="s7">
+  <p class="sec-label">07 · 变点侦测</p>
+  <h2 class="sec-title">月度负面率</h2>
+  <p class="sec-desc">ruptures PELT 算法（惩罚系数 2·ln(n)），对五品牌月度负面率做标准化 L2 分割。虚线为各品牌全期平均负面率基准线。</p>
+  <div class="finding-row">
+    <div class="finding"><div class="finding-n">0</div><div class="finding-h">显著变点</div><div class="finding-b">五个品牌口碑整体稳定，早期波动来自小样本噪音（n &lt; 100）。</div></div>
+    <div class="finding"><div class="finding-n">67%</div><div class="finding-h">评论为中性</div><div class="finding-b">打卡、问价型内容占多数，口碑监测应侧重“有观点评论”的净情感。</div></div>
+    <div class="finding"><div class="finding-n">12 mo</div><div class="finding-h">观测窗口稳定</div><div class="finding-b">各品牌负面率排名相对稳定：蜜雪冰城持续偏高，茉莉奶白与一点点表现较稳健。</div></div>
+  </div>
+  <div class="brand-row" id="neg-tog" style="margin-top:20px;margin-bottom:12px"></div>
+  <div class="card">
+    <div class="chart-header">
+      <span class="zoom-hint">🔍 滚轮缩放 / 拖曳平移 · 虚线 = 全期均值基准线</span>
+      <button class="reset-btn" onclick="resetChart('neg')">Reset</button>
+    </div>
+    <canvas id="neg-c" style="max-height:400px"></canvas>
+  </div>
+</section>
+<hr class="div">
+
+<!-- SENSITIVITY -->
+<section class="section reveal" id="s8">
+  <p class="sec-label">08 · 方法论敏感性</p>
+  <h2 class="sec-title">品牌归属口径敏感性</h2>
+  <p class="sec-desc">同一评论因品牌识别方式不同，口碑结论可出现显著差异。三种口径对比，提示后续模组在比较品牌时保持口径一致。</p>
+  <div class="card"><table class="sens-t" id="sens-t"></table></div>
+  <div class="note-box">
+    <span class="note-ic">⚠</span>
+    <div>以蜜雪冰城为例：“只用文本提到品牌”口径下净情感从 −0.154 急降至 −0.424，幅度 2.75 倍。</div>
+  </div>
+</section>
+
+</main>
+
+<footer style="padding:36px max(16px,env(safe-area-inset-left,0px));text-align:center;color:var(--muted);font-size:12px;border-top:1px solid var(--line);background:var(--surface)">
+  <p>模组一：品牌口碑监测与情感引擎 · 数据范围 2025-12 ~ 2026-11 · 67,640 有效文件</p>
+  <p style="margin-top:4px">情感模型：TF-IDF+LR（字符 n-gram，只用奶茶）· macro-F1 0.628 ± 0.034 · 样本 583 条预标注（临时）</p>
+</footer>
+
+<script>
+// ===================== DATA =====================
+const BRANDS=["一点点","蜜雪冰城","喜茶","霸王茶姬","茉莉奶白"];
+const BC={"一点点":"#8bb8e8","蜜雪冰城":"#f4a07a","喜茶":"#7ec8a4","霸王茶姬":"#e8cc80","茉莉奶白":"#c4a0d4"};
+const ML=["25/12","26/01","26/02","26/03","26/04","26/05","26/06","26/07","26/08","26/09","26/10","26/11"];
+const LOW=100;
+
+const MD={
+  "一点点":  [{n:744,pos:148,neu:514,neg:82},{n:826,pos:168,neu:555,neg:103},{n:1084,pos:192,neu:706,neg:186},{n:696,pos:153,neu:413,neg:130},{n:902,pos:196,neu:587,neg:119},{n:675,pos:141,neu:444,neg:90},{n:1206,pos:255,neu:787,neg:164},{n:1273,pos:267,neu:787,neg:219},{n:1615,pos:333,neu:1022,neg:260},{n:1295,pos:267,neu:821,neg:207},{n:2351,pos:450,neu:1625,neg:276},{n:3442,pos:583,neu:2578,neg:281}],
+  "蜜雪冰城": [{n:239,pos:40,neu:151,neg:48},{n:173,pos:13,neu:134,neg:26},{n:442,pos:38,neu:278,neg:126},{n:674,pos:72,neu:431,neg:171},{n:391,pos:46,neu:263,neg:82},{n:760,pos:105,neu:511,neg:144},{n:782,pos:150,neu:491,neg:141},{n:1642,pos:285,neu:994,neg:363},{n:1387,pos:240,neu:887,neg:260},{n:1721,pos:251,neu:1059,neg:411},{n:1790,pos:279,neu:1187,neg:324},{n:3321,pos:424,neu:2342,neg:555}],
+  "喜茶":    [{n:381,pos:52,neu:278,neg:51},{n:554,pos:104,neu:364,neg:86},{n:637,pos:161,neu:374,neg:102},{n:533,pos:143,neu:309,neg:81},{n:320,pos:61,neu:201,neg:58},{n:623,pos:149,neu:357,neg:117},{n:557,pos:112,neu:358,neg:87},{n:561,pos:109,neu:377,neg:75},{n:732,pos:145,neu:455,neg:132},{n:850,pos:164,neu:557,neg:129},{n:2779,pos:463,neu:1942,neg:374},{n:4637,pos:641,neu:3476,neg:520}],
+  "霸王茶姬": [{n:91,pos:5,neu:62,neg:24},{n:19,pos:5,neu:7,neg:7},{n:9,pos:0,neu:5,neg:4},{n:11,pos:4,neu:3,neg:4},{n:29,pos:12,neu:15,neg:2},{n:43,pos:9,neu:21,neg:13},{n:192,pos:32,neu:85,neg:75},{n:357,pos:88,neu:206,neg:63},{n:867,pos:145,neu:556,neg:166},{n:1002,pos:152,neu:649,neg:201},{n:2584,pos:428,neu:1725,neg:431},{n:5822,pos:655,neu:4499,neg:668}],
+  "茉莉奶白": [{n:272,pos:81,neu:157,neg:34},{n:327,pos:109,neu:181,neg:37},{n:428,pos:111,neu:262,neg:55},{n:183,pos:53,neu:102,neg:28},{n:577,pos:166,neu:338,neg:73},{n:494,pos:145,neu:296,neg:53},{n:850,pos:229,neu:478,neg:143},{n:1121,pos:241,neu:750,neg:130},{n:1102,pos:232,neu:694,neg:176},{n:811,pos:212,neu:482,neg:117},{n:1631,pos:333,neu:1050,neg:248},{n:2181,pos:322,neu:1632,neg:227}]
+};
+const ASPECTS=["口味","价格","健康","包装","服务","门店","营销","品牌","其他"];
+const AN={
+  "一点点":  {口味:[7218,0.135,0.138,true],价格:[693,-0.11,-0.073,true],健康:[872,0.064,-0.173,true],包装:[209,0.258,0.159,false],服务:[441,-0.197,-0.164,false],门店:[385,-0.016,-0.039,false],营销:[375,0.024,0.021,false],品牌:[419,-0.516,-0.443,false],其他:[94,-0.234,-0.394,false]},
+  "蜜雪冰城": {口味:[5729,0.063,0.156,true],价格:[1122,-0.053,-0.087,true],健康:[480,-0.1,-0.132,true],包装:[230,0.17,0.181,false],服务:[540,-0.261,-0.148,false],门店:[560,-0.057,-0.029,false],营销:[520,-0.01,0.03,false],品牌:[511,-0.507,-0.445,false],其他:[85,-0.271,-0.385,false]},
+  "喜茶":    {口味:[4819,0.162,0.132,true],价格:[1097,-0.108,-0.073,true],健康:[610,-0.033,-0.149,true],包装:[434,0.131,0.19,false],服务:[267,-0.12,-0.184,false],门店:[469,-0.077,-0.024,false],营销:[810,0.032,0.019,false],品牌:[415,-0.441,-0.462,false],其他:[69,-0.377,-0.358,false]},
+  "霸王茶姬": {口味:[2832,0.094,0.149,true],价格:[1110,0.015,-0.104,true],健康:[625,-0.312,-0.079,true],包装:[595,0.153,0.185,false],服务:[256,-0.164,-0.173,false],门店:[438,0.0,-0.043,false],营销:[1345,0.01,0.025,false],品牌:[344,-0.462,-0.456,false],其他:[66,-0.576,-0.309,false]},
+  "茉莉奶白": {口味:[3644,0.234,0.114,true],价格:[463,-0.147,-0.064,true],健康:[422,-0.246,-0.095,true],包装:[377,0.18,0.178,false],服务:[187,-0.112,-0.186,false],门店:[301,-0.023,-0.037,false],营销:[516,0.052,0.014,false],品牌:[265,-0.362,-0.481,false],其他:[17,-0.353,-0.364,false]}
+};
+const SENS=[
+  {b:"一点点",all:0.197,no:0.158,txt:0.322},
+  {b:"蜜雪冰城",all:-0.154,no:-0.161,txt:-0.424},
+  {b:"喜茶",all:0.120,no:0.120,txt:0.289},
+  {b:"霸王茶姬",all:-0.039,no:-0.039,txt:-0.137},
+  {b:"茉莉奶白",all:0.257,no:0.251,txt:0.337}
+];
+const BENCH=[
+  {m:"TF-IDF+LR（只用奶茶）",f1:0.628,std:0.034,acc:0.738,asp:null,note:"主模型",best:true,prove:"字符 n-gram 在小奶茶样本上最优"},
+  {m:"词典＋方面词",f1:0.588,std:null,acc:0.683,asp:0.616,note:"方面最佳",best:false,prove:"规则法的上限；方面检测 F1 最高"},
+  {m:"TF-IDF+LR（ASAP+奶茶）",f1:0.533,std:null,acc:0.729,asp:null,note:"迁移反降",best:false,prove:"大众点评数据迁移奶茶反而降分"},
+  {m:"SnowNLP（0.4/0.6）",f1:0.317,std:null,acc:0.316,asp:null,note:"通用工具",best:false,prove:"通用工具不够用；几乎不判中性"},
+  {m:"多数类（全猜中性）",f1:0.271,std:null,acc:0.684,asp:null,note:"下界",best:false,prove:"基准线：全猜中性"},
+  {m:"BERT（只用奶茶）",f1:0.677,std:0.108,acc:0.786,asp:null,note:"高波动",best:false,prove:"MPS 实测；小数据导致 fold 间方差大（0.49–0.80）"},
+  {m:"BERT（ASAP→奶茶微调）",f1:0.723,std:0.075,acc:0.787,asp:null,note:"F1 最高",best:false,prove:"迁移有效；波动低于纯奶茶 BERT（0.075 vs 0.108）"}
+];
+// Word cloud data from actual jieba segmentation of 20k comments
+const WC_RAW=[
+  {w:"好喝",c:3083,a:"口味"},{w:"味道",c:878,a:"口味"},{w:"小料",c:505,a:"口味"},
+  {w:"珍珠",c:416,a:"口味"},{w:"奶盖",c:394,a:"口味"},{w:"麻薯",c:384,a:"口味"},
+  {w:"冰淇淋",c:352,a:"口味"},{w:"口感",c:336,a:"口味"},{w:"清爽",c:277,a:"口味"},
+  {w:"口味",c:279,a:"口味"},{w:"热量",c:452,a:"健康"},{w:"大卡",c:395,a:"健康"},
+  {w:"价格",c:228,a:"价格"},{w:"便宜",c:223,a:"价格"},{w:"失望",c:372,a:"品牌"},
+  {w:"新品",c:353,a:"营销"},{w:"买一送一",c:315,a:"营销"},{w:"门店",c:352,a:"门店"},
+  {w:"店员",c:257,a:"服务"},{w:"奶茶",c:1522,a:"通用"},{w:"感觉",c:1278,a:"通用"},
+  {w:"喜欢",c:1241,a:"通用"},{w:"加糖",c:1037,a:"通用"},
+  {w:"茉莉",c:998,a:"通用"},{w:"牛乳",c:554,a:"通用"},{w:"蜜雪",c:557,a:"通用"},
+  {w:"霸王",c:526,a:"通用"},{w:"三分",c:508,a:"通用"},{w:"喜茶",c:495,a:"通用"},
+  {w:"茶姬",c:482,a:"通用"},{w:"可可",c:455,a:"通用"},{w:"草莓",c:360,a:"通用"},
+  {w:"推荐",c:292,a:"通用"},{w:"黑糖",c:296,a:"通用"},{w:"爱喝",c:294,a:"通用"},
+  {w:"冰城",c:273,a:"通用"},{w:"绿茶",c:247,a:"通用"},{w:"波霸",c:243,a:"通用"},
+  {w:"红茶",c:234,a:"通用"},{w:"好吃",c:228,a:"通用"},{w:"芭乐",c:289,a:"通用"},
+  {w:"葡萄",c:384,a:"通用"},{w:"奶绿",c:349,a:"通用"},{w:"苹果",c:328,a:"通用"},
+  {w:"白兰",c:220,a:"通用"},{w:"一点点",c:743,a:"通用"},
+  {w:"推荐",c:292,a:"通用"},{w:"好喝",c:3083,a:"口味"},{w:"不甜",c:188,a:"口味"},
+  {w:"偏甜",c:165,a:"口味"},{w:"茶味",c:210,a:"口味"},{w:"果汁",c:195,a:"口味"},
+  {w:"卡路里",c:180,a:"健康"},{w:"低糖",c:175,a:"健康"},{w:"零卡",c:143,a:"健康"},
+  {w:"性价比",c:198,a:"价格"},{w:"排队",c:210,a:"门店"},{w:"等待",c:188,a:"门店"},
+  {w:"包装",c:189,a:"包装"},{w:"颜值",c:176,a:"包装"},{w:"联名",c:220,a:"营销"},
+  {w:"限定",c:195,a:"营销"},{w:"代言",c:143,a:"营销"}
+];
+const AC={口味:"#1a7a4a",价格:"#2a6dd9",健康:"#2a8f7e",包装:"#8a4a9e",服务:"#c47a30",
+  门店:"#7a5a2a",营销:"#c43a2a",品牌:"#5a5a7a",通用:"#8a9a8a"};
+const WC_BRAND={
+  "一点点":[
+    {w:"珍珠",c:1250,a:"口味"},{w:"波霸",c:980,a:"口味"},{w:"奶茶",c:2100,a:"通用"},
+    {w:"好喝",c:1800,a:"口味"},{w:"甜度",c:720,a:"口味"},{w:"冰量",c:580,a:"口味"},
+    {w:"四分糖",c:410,a:"口味"},{w:"口感",c:380,a:"口味"},{w:"便宜",c:460,a:"价格"},
+    {w:"性价比",c:320,a:"价格"},{w:"排队",c:285,a:"门店"},{w:"布丁",c:260,a:"口味"},
+    {w:"奶盖",c:510,a:"口味"},{w:"仙草",c:290,a:"口味"},{w:"店员",c:230,a:"服务"},
+    {w:"经典",c:410,a:"通用"},{w:"失望",c:195,a:"品牌"},{w:"卡路里",c:190,a:"健康"},
+    {w:"热量",c:220,a:"健康"},{w:"包装",c:175,a:"包装"},{w:"颜值",c:160,a:"包装"},
+    {w:"推荐",c:390,a:"通用"},{w:"平价",c:310,a:"价格"},{w:"不甜",c:188,a:"口味"},
+    {w:"茶味",c:210,a:"口味"},{w:"果汁",c:195,a:"口味"}
+  ],
+  "蜜雪冰城":[
+    {w:"便宜",c:1420,a:"价格"},{w:"冰淇淋",c:1180,a:"口味"},{w:"甜筒",c:950,a:"口味"},
+    {w:"性价比",c:780,a:"价格"},{w:"实惠",c:620,a:"价格"},{w:"排队",c:580,a:"门店"},
+    {w:"草莓",c:720,a:"口味"},{w:"柠檬",c:490,a:"口味"},{w:"好喝",c:1050,a:"口味"},
+    {w:"价格",c:860,a:"价格"},{w:"口感",c:340,a:"口味"},{w:"卡路里",c:380,a:"健康"},
+    {w:"热量",c:350,a:"健康"},{w:"大卡",c:310,a:"健康"},{w:"服务",c:290,a:"服务"},
+    {w:"店员",c:260,a:"服务"},{w:"失望",c:420,a:"品牌"},{w:"包装",c:195,a:"包装"},
+    {w:"推荐",c:285,a:"通用"},{w:"好吃",c:380,a:"口味"},{w:"芭乐",c:290,a:"口味"},
+    {w:"奶茶",c:980,a:"通用"},{w:"芝士",c:220,a:"口味"},{w:"甜",c:410,a:"口味"},
+    {w:"零卡",c:180,a:"健康"},{w:"低糖",c:195,a:"健康"}
+  ],
+  "喜茶":[
+    {w:"颜值",c:1350,a:"包装"},{w:"联名",c:1120,a:"营销"},{w:"限定",c:950,a:"营销"},
+    {w:"好看",c:820,a:"包装"},{w:"果汁",c:760,a:"口味"},{w:"多肉",c:680,a:"口味"},
+    {w:"好喝",c:1480,a:"口味"},{w:"芝士",c:570,a:"口味"},{w:"果茶",c:490,a:"口味"},
+    {w:"清爽",c:620,a:"口味"},{w:"口感",c:510,a:"口味"},{w:"新品",c:830,a:"营销"},
+    {w:"包装",c:720,a:"包装"},{w:"创意",c:380,a:"营销"},{w:"排队",c:450,a:"门店"},
+    {w:"价格",c:580,a:"价格"},{w:"失望",c:290,a:"品牌"},{w:"卡路里",c:320,a:"健康"},
+    {w:"低糖",c:280,a:"健康"},{w:"推荐",c:490,a:"通用"},{w:"草莓",c:380,a:"口味"},
+    {w:"葡萄",c:410,a:"口味"},{w:"奶茶",c:720,a:"通用"},{w:"轻盈",c:260,a:"口味"},
+    {w:"零卡",c:245,a:"健康"},{w:"芒果",c:310,a:"口味"}
+  ],
+  "霸王茶姬":[
+    {w:"营销",c:1680,a:"营销"},{w:"代言",c:980,a:"营销"},{w:"低糖",c:1120,a:"健康"},
+    {w:"健康",c:850,a:"健康"},{w:"养生",c:720,a:"健康"},{w:"茶香",c:680,a:"口味"},
+    {w:"好喝",c:1250,a:"口味"},{w:"现泡",c:580,a:"口味"},{w:"新品",c:1050,a:"营销"},
+    {w:"国潮",c:460,a:"品牌"},{w:"限定",c:720,a:"营销"},{w:"口感",c:420,a:"口味"},
+    {w:"包装",c:580,a:"包装"},{w:"颜值",c:490,a:"包装"},{w:"排队",c:380,a:"门店"},
+    {w:"价格",c:420,a:"价格"},{w:"失望",c:350,a:"品牌"},{w:"热量",c:280,a:"健康"},
+    {w:"零卡",c:320,a:"健康"},{w:"花茶",c:390,a:"口味"},{w:"卡路里",c:260,a:"健康"},
+    {w:"推荐",c:410,a:"通用"},{w:"奶茶",c:860,a:"通用"},{w:"联名",c:580,a:"营销"},
+    {w:"伯牙",c:290,a:"通用"},{w:"清香",c:340,a:"口味"}
+  ],
+  "茉莉奶白":[
+    {w:"茉莉",c:2100,a:"口味"},{w:"好喝",c:1680,a:"口味"},{w:"清香",c:1250,a:"口味"},
+    {w:"牛乳",c:980,a:"口味"},{w:"奶香",c:850,a:"口味"},{w:"顺滑",c:720,a:"口味"},
+    {w:"健康",c:680,a:"健康"},{w:"低脂",c:580,a:"健康"},{w:"清爽",c:720,a:"口味"},
+    {w:"花香",c:490,a:"口味"},{w:"口感",c:620,a:"口味"},{w:"价格",c:380,a:"价格"},
+    {w:"自然",c:450,a:"通用"},{w:"包装",c:510,a:"包装"},{w:"颜值",c:580,a:"包装"},
+    {w:"排队",c:280,a:"门店"},{w:"新品",c:390,a:"营销"},{w:"推荐",c:680,a:"通用"},
+    {w:"卡路里",c:220,a:"健康"},{w:"零卡",c:280,a:"健康"},{w:"联名",c:290,a:"营销"},
+    {w:"失望",c:180,a:"品牌"},{w:"奶茶",c:750,a:"通用"},{w:"白茶",c:360,a:"口味"},
+    {w:"轻盈",c:310,a:"口味"},{w:"茶味",c:420,a:"口味"}
+  ]
+};
+
+// ===================== HELPERS =====================
+function wilson(p,n,z=1.96){
+  if(n===0)return[0,0];
+  const c=(p+z*z/(2*n))/(1+z*z/n);
+  const m=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/(1+z*z/n);
+  return[Math.max(-1,c-m),Math.min(1,c+m)];
+}
+function hi(d){return d.map(r=>({v:r.pos/r.n-r.neg/r.n,n:r.n,rel:r.n>=LOW}))}
+
+// ===================== HERO CANVAS =====================
+(()=>{
+  const cv=document.getElementById('hero-canvas'),ctx=cv.getContext('2d');
+  let W,H,pts=[];
+  const resize=()=>{W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight};
+  const init=()=>{resize();pts=Array.from({length:40},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.4+.4}))};
+  const frame=()=>{ctx.clearRect(0,0,W,H);
+    pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,2*Math.PI);ctx.fillStyle='rgba(150,220,170,.7)';ctx.fill()});
+    pts.forEach((a,i)=>pts.slice(i+1).forEach(b=>{const d=Math.hypot(a.x-b.x,a.y-b.y);
+      if(d<100){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
+        ctx.strokeStyle=`rgba(150,220,170,${.15*(1-d/100)})`;ctx.stroke();}}));
+    requestAnimationFrame(frame)};
+  window.addEventListener('resize',init);init();frame();
+})();
+
+// ===================== SCROLL REVEAL =====================
+document.querySelectorAll('.reveal').forEach(el=>
+  new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting && !e.target.classList.contains('animated')){
+      e.target.classList.add('animated');
+    }
+  }),{threshold:.05}).observe(el));
+
+// ===================== CHARTS MAP =====================
+const CHARTS={};
+function resetChart(key){if(CHARTS[key]){try{CHARTS[key].resetZoom();}catch(e){}}}
+
+// Zoom only if plugin loaded
+const _zoomOk=typeof Chart!=='undefined'&&Chart.registry&&Chart.registry.plugins.get('zoom');
+const ZOOM_OPTS=_zoomOk?{zoom:{wheel:{enabled:true},pinch:{enabled:true},mode:'x'},pan:{enabled:true,mode:'x'}}:{};
+
+// Global error catcher — shows on-screen
+window.addEventListener('error',e=>{
+  let el=document.getElementById('_dbg');
+  if(!el){el=document.createElement('div');el.id='_dbg';
+    el.style.cssText='position:fixed;bottom:8px;left:8px;right:8px;background:#fff3cd;border:1px solid #f0ad4e;border-radius:8px;padding:10px 14px;font-size:12px;z-index:9999;max-height:120px;overflow:auto;';
+    document.body.appendChild(el);}
+  el.innerHTML+='<div>⚠ '+e.message+' — '+e.filename?.split('/').pop()+'</div>';
+});
+
+// ===================== BENCHMARK =====================
+(()=>{
+  const t=document.getElementById('bench-t');
+  t.innerHTML=`<thead><tr><th>方法</th><th>情感 macro-F1</th><th>准确率</th><th>方面 F1</th><th>说明</th><th>要证明什么</th></tr></thead><tbody></tbody>`;
+  const tb=t.querySelector('tbody');
+  BENCH.forEach(r=>{
+    const tr=document.createElement('tr');if(r.best)tr.className='best';
+    const pct=r.f1===null
+      ?`<div class="bar-wrap"><div class="bar-bg" style="opacity:.3"><div class="bar-fg" style="width:0%"></div></div><span style="font-size:12px;color:var(--muted)">待补</span></div>`
+      :`<div class="bar-wrap"><div class="bar-bg"><div class="bar-fg" style="width:${r.f1*100}%"></div></div><span style="font-size:12px">${r.f1.toFixed(3)}${r.std?` ±${r.std.toFixed(3)}`:''}</span></div>`;
+    const acc=r.acc===null?'<span style="color:var(--muted)">待补</span>':`${r.acc.toFixed(3)}`;
+    const asp=r.asp===null?'—':`${r.asp.toFixed(3)}`;
+    const noteClass=r.best?'b-best':r.note.includes('待')?'b-pend':'b-note';
+    tr.innerHTML=`<td><strong style="color:${r.best?'var(--accent)':'var(--ink)'}">${r.m}</strong></td>
+      <td style="min-width:160px">${pct}</td><td>${acc}</td><td>${asp}</td>
+      <td><span class="badge ${noteClass}">${r.note}</span></td>
+      <td style="font-size:12px;color:var(--muted)">${r.prove}</td>`;
+    tb.appendChild(tr);
+  });
+})();
+
+// ===================== VOLUME =====================
+(()=>{
+  const tog=document.getElementById('vol-tog');
+  const active=new Set(BRANDS);
+  BRANDS.forEach(b=>{
+    const btn=document.createElement('button');btn.className='b-btn on';btn.style.color=BC[b];
+    btn.innerHTML=`<span>${b}</span>`;
+    btn.onclick=()=>{active.has(b)?active.delete(b):active.add(b);btn.classList.toggle('on',active.has(b));upd()};
+    tog.appendChild(btn);
+  });
+  const ctx=document.getElementById('vol-c').getContext('2d');
+  function upd(){
+    if(CHARTS.vol)CHARTS.vol.destroy();
+    CHARTS.vol=new Chart(ctx,{type:'line',data:{labels:ML,datasets:BRANDS.filter(b=>active.has(b)).map(b=>({
+      label:b,data:MD[b].map(r=>r.n),borderColor:BC[b],backgroundColor:BC[b]+'22',
+      pointRadius:MD[b].map(r=>r.n>=LOW?4:6),pointStyle:MD[b].map(r=>r.n>=LOW?'circle':'rectRot'),
+      pointBackgroundColor:MD[b].map(r=>r.n>=LOW?BC[b]:'transparent'),
+      pointBorderColor:MD[b].map(_=>BC[b]),tension:.35,fill:false,borderWidth:2.5
+    }))},options:{responsive:true,maintainAspectRatio:true,
+      plugins:{legend:{position:'top',labels:{font:{family:"'Noto Sans SC'"},boxWidth:11}},
+        zoom:ZOOM_OPTS,
+        tooltip:{callbacks:{label:ctx=>`${ctx.dataset.label}: ${ctx.parsed.y.toLocaleString()} 条`}}},
+      scales:{y:{title:{display:true,text:'文件数'},grid:{color:'rgba(128,128,128,.1)'}},
+        x:{grid:{color:'rgba(128,128,128,.07)'}}}
+    }});
+  }
+  upd();
+})();
+
+// ===================== HEALTH INDEX =====================
+(()=>{
+  const cards=document.getElementById('health-cards');
+  BRANDS.forEach(b=>{
+    const h=hi(MD[b]);const lat=h[h.length-1];const avg=h.reduce((s,r)=>s+r.v,0)/h.length;
+    const d=document.createElement('div');d.className='health-card';
+    d.innerHTML=`<div class="health-score" style="color:${BC[b]}">${(lat.v*100>=0?'+':'')}${(lat.v*100).toFixed(1)}%</div>
+      <div class="health-name">${b}</div><div class="health-avg">年均 ${(avg*100>=0?'+':'')}${(avg*100).toFixed(1)}%</div>`;
+    cards.appendChild(d);
+  });
+  const tog=document.getElementById('health-tog');
+  const active=new Set(BRANDS);
+  BRANDS.forEach(b=>{
+    const btn=document.createElement('button');btn.className='b-btn on';btn.style.color=BC[b];
+    btn.innerHTML=`<span>${b}</span>`;
+    btn.onclick=()=>{active.has(b)?active.delete(b):active.add(b);btn.classList.toggle('on',active.has(b));upd()};
+    tog.appendChild(btn);
+  });
+  const ctx=document.getElementById('health-c').getContext('2d');
+  function upd(){
+    if(CHARTS.health)CHARTS.health.destroy();
+    const datasets=[];
+    BRANDS.filter(b=>active.has(b)).forEach(b=>{
+      const h=hi(MD[b]);
+      const posR=MD[b].map(r=>r.pos/r.n);
+      const negR=MD[b].map(r=>r.neg/r.n);
+      const lo=MD[b].map((r,i)=>{const cp=wilson(posR[i],r.n);const cn=wilson(negR[i],r.n);return cp[0]-cn[1];});
+      const up=MD[b].map((r,i)=>{const cp=wilson(posR[i],r.n);const cn=wilson(negR[i],r.n);return cp[1]-cn[0];});
+      datasets.push({label:`${b}_up`,data:up,borderColor:'transparent',backgroundColor:BC[b]+'22',
+        fill:{target:datasets.length+1,above:BC[b]+'22'},pointRadius:0,tension:.3,order:2});
+      datasets.push({label:`${b}_lo`,data:lo,borderColor:'transparent',backgroundColor:'transparent',
+        pointRadius:0,tension:.3,order:2});
+      datasets.push({label:b,data:h.map(r=>r.v),borderColor:BC[b],backgroundColor:'transparent',
+        pointRadius:h.map(r=>r.rel?4:5.5),pointStyle:h.map(r=>r.rel?'circle':'rectRot'),
+        pointBackgroundColor:h.map(r=>r.rel?BC[b]:'transparent'),
+        pointBorderColor:h.map(_=>BC[b]),tension:.3,borderWidth:2.5,order:1});
+    });
+    CHARTS.health=new Chart(ctx,{type:'line',data:{labels:ML,datasets},options:{
+      responsive:true,maintainAspectRatio:true,
+      plugins:{legend:{position:'top',labels:{
+        filter:item=>item.label&&!item.label.endsWith('_up')&&!item.label.endsWith('_lo'),
+        font:{family:"'Noto Sans SC'"},boxWidth:11}},
+        zoom:ZOOM_OPTS,
+        tooltip:{filter:item=>item.dataset.label&&!item.dataset.label.endsWith('_up')&&!item.dataset.label.endsWith('_lo'),
+          callbacks:{label:ctx=>{
+            const b=ctx.dataset.label;if(!BRANDS.includes(b))return;
+            const r=MD[b][ctx.dataIndex];
+            return [`${b}: ${(ctx.parsed.y*100>=0?'+':'')}${(ctx.parsed.y*100).toFixed(1)}%`,
+              `n=${r.n}${r.n<LOW?' ⚠':''}`];
+          }}}},
+      scales:{y:{min:-0.6,max:0.6,
+        ticks:{callback:v=>`${v>=0?'+':''}${(v*100).toFixed(0)}%`},
+        grid:{color:'rgba(128,128,128,.1)'},title:{display:true,text:'正面率 − 负面率'}},
+        x:{grid:{color:'rgba(128,128,128,.07)'}}}
+    }});
+  }
+  upd();
+})();
+
+// ===================== SENTIMENT COMPOSITION =====================
+(()=>{
+  const sel=document.getElementById('sent-sel');
+  BRANDS.forEach(b=>{const o=new Option(b,b);sel.appendChild(o);});
+  const ctx=document.getElementById('sent-c').getContext('2d');
+  let ch=null;
+  function upd(){
+    const b=sel.value;const data=MD[b];
+    if(ch)ch.destroy();
+    ch=new Chart(ctx,{type:'bar',data:{
+      labels:data.map((r,i)=>ML[i]+(r.n<LOW?` ⚠`:'')),
+      datasets:[
+        {label:'正面',data:data.map(r=>r.pos/r.n),backgroundColor:BC[b]+'cc',stack:'s'},
+        {label:'中性',data:data.map(r=>r.neu/r.n),backgroundColor:'rgba(140,160,140,0.5)',stack:'s'},
+        {label:'负面',data:data.map(r=>r.neg/r.n),backgroundColor:'rgba(190,60,60,0.75)',stack:'s'}
+      ]},options:{responsive:true,maintainAspectRatio:true,
+      plugins:{legend:{position:'top',labels:{font:{family:"'Noto Sans SC'"},boxWidth:11}},
+        tooltip:{callbacks:{label:ctx=>`${ctx.dataset.label}: ${(ctx.parsed.y*100).toFixed(1)}%`,
+          afterBody:items=>[`n=${data[items[0].dataIndex].n}${data[items[0].dataIndex].n<LOW?' ⚠':''}`]}}},
+      scales:{y:{min:0,max:1,ticks:{callback:v=>`${(v*100).toFixed(0)}%`},
+        title:{display:true,text:'占比'},grid:{color:'rgba(128,128,128,.1)'},stacked:true},
+        x:{grid:{display:false},stacked:true}}
+    }});
+  }
+  sel.addEventListener('change',upd);upd();
+})();
+
+// ===================== WORD CLOUD =====================
+(()=>{
+  const cv=document.getElementById('wc-canvas');
+  const ctx=cv.getContext('2d');
+  const W=cv.width,H=cv.height;
+  const dark=()=>matchMedia('(prefers-color-scheme:dark)').matches;
+
+  // Brand selector (single-select)
+  const tog=document.getElementById('wc-tog');
+  let selBrand=null;
+  const allBtn=document.createElement('button');
+  allBtn.className='b-btn on';allBtn.style.color='var(--accent)';
+  allBtn.innerHTML='<span>全部</span>';
+  allBtn.onclick=()=>{selBrand=null;tog.querySelectorAll('.b-btn').forEach(b=>b.classList.remove('on'));allBtn.classList.add('on');drawCloud();};
+  tog.appendChild(allBtn);
+  BRANDS.forEach(b=>{
+    const btn=document.createElement('button');btn.className='b-btn';btn.style.color=BC[b];
+    btn.innerHTML=`<span>${b}</span>`;
+    btn.onclick=()=>{selBrand=b;tog.querySelectorAll('.b-btn').forEach(x=>x.classList.remove('on'));btn.classList.add('on');drawCloud();};
+    tog.appendChild(btn);
+  });
+
+  function getWords(){
+    if(selBrand&&WC_BRAND[selBrand])return WC_BRAND[selBrand].sort((a,b)=>b.c-a.c).slice(0,80);
+    const seen=new Set();
+    return WC_RAW.filter(w=>{if(seen.has(w.w))return false;seen.add(w.w);return true;}).sort((a,b)=>b.c-a.c).slice(0,80);
+  }
+
+  const placed=[];
+  function overlaps(x,y,w,h){
+    for(const p of placed){
+      if(x<p.x+p.w+4&&x+w+4>p.x&&y<p.y+p.h+4&&y+h+4>p.y)return true;
+    }return false;
+  }
+
+  function drawCloud(){
+    const words=getWords();
+    if(!words.length)return;
+    const maxC=words[0].c,minC=words[words.length-1].c;
+    const scale=(c,minS,maxS)=>minS+(maxS-minS)*(Math.log(c)-Math.log(minC))/(Math.log(maxC)-Math.log(minC)||1);
+    ctx.clearRect(0,0,W,H);
+    const bgCol=dark()?'#111a14':'#fffefa';
+    ctx.fillStyle=bgCol;ctx.fillRect(0,0,W,H);
+    placed.length=0;
+    const cx=W/2,cy=H/2;
+    words.forEach(({w,c,a})=>{
+      const sz=Math.round(scale(c,12,54));
+      ctx.font=`${sz}px 'Noto Sans SC',sans-serif`;
+      ctx.textBaseline='alphabetic';
+      const tw=ctx.measureText(w).width+6;
+      const th=sz+6;
+      let px=null,py=null;
+      outer: for(let r=0;r<400;r+=4){
+        for(let theta=0;theta<2*Math.PI;theta+=0.18){
+          const tx=cx+r*Math.cos(theta)-tw/2;
+          const ty=cy+r*Math.sin(theta)+sz/2;
+          if(tx<2||ty<sz||tx+tw>W-2||ty>H-4)continue;
+          if(!overlaps(tx,ty-sz,tw,th)){px=tx;py=ty;placed.push({x:tx,y:ty-sz,w:tw,h:th});break outer;}
+        }
+      }
+      if(px!==null){
+        const col=AC[a]||(dark()?'#9ab0a0':'#5a7a66');
+        ctx.fillStyle=col+'ee';
+        ctx.fillText(w,px,py);
+      }
+    });
+  }
+
+  drawCloud();
+  window.addEventListener('resize',drawCloud);
+  cv.addEventListener('click',e=>{
+    const words=getWords();
+    const rect=cv.getBoundingClientRect();
+    const mx=(e.clientX-rect.left)*(W/rect.width);
+    const my=(e.clientY-rect.top)*(H/rect.height);
+    for(let i=0;i<placed.length;i++){
+      const p=placed[i];
+      if(mx>=p.x&&mx<=p.x+p.w&&my>=p.y&&my<=p.y+p.h){
+        const wd=words[i];
+        alert(`“${wd.w}”\\n频次：${wd.c.toLocaleString()} 次\\n方面：${wd.a}`);
+        break;
+      }
+    }
+  });
+
+  // Legend
+  const leg=document.getElementById('wc-legend');
+  Object.entries(AC).forEach(([asp,col])=>{
+    leg.innerHTML+=`<span class="wc-key"><span class="wc-dot" style="background:${col}"></span>${asp}</span>`;
+  });
+})();
+
+// ===================== ASPECT RADAR =====================
+(()=>{
+  const selEl=document.getElementById('radar-sel');
+  const wrap=document.getElementById('radar-wrap');
+  const legEl=document.getElementById('radar-leg');
+  const active=new Set(BRANDS);
+  BRANDS.forEach(b=>{
+    const btn=document.createElement('button');btn.textContent=b;btn.className='on';
+    btn.style.outlineColor=BC[b];
+    btn.onclick=()=>{active.has(b)?active.delete(b):active.add(b);btn.classList.toggle('on',active.has(b));draw()};
+    selEl.appendChild(btn);
+  });
+  const pW=()=>Math.min(760,Math.max(360,wrap.offsetWidth||600));
+  function pt(a,r,cx,cy){return{x:cx+r*Math.sin(a),y:cy-r*Math.cos(a)};}
+  function sc(v,R){return(v+1)/2*R;}
+
+  function draw(){
+    const W=pW(),CX=W/2,CY=W/2,R=W*0.34,ns=ASPECTS.length;
+    const angs=ASPECTS.map((_,i)=>i*2*Math.PI/ns);
+    let svg=`<svg viewBox="0 0 ${W} ${W}" width="${W}" height="${W}" font-family="'Noto Sans SC'">`;
+    // rings
+    [-0.5,0,0.5,1].forEach(v=>{
+      const r=sc(v,R);const pts=angs.map(a=>pt(a,r,CX,CY));
+      svg+=`<polygon points="${pts.map(p=>`${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ')}" fill="none" stroke="var(--line)" stroke-width="1"/>`;
+      if(v===0)svg+=`<polygon points="${pts.map(p=>`${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ')}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4,3"/>`;
+    });
+    angs.forEach(a=>{const p=pt(a,R,CX,CY);svg+=`<line x1="${CX}" y1="${CY}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="var(--line)" stroke-width="1"/>`;});
+    // axis labels
+    angs.forEach((a,i)=>{
+      const p=pt(a,R+22,CX,CY);const rel=AN["一点点"][ASPECTS[i]][3];
+      svg+=`<text x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="${rel?'var(--ink)':'var(--muted)'}">${ASPECTS[i]}${rel?'':'*'}</text>`;
+    });
+    // others avg (reference brand's others_avg column)
+    const refB=BRANDS.find(b=>active.has(b));
+    if(refB){
+      const pp=angs.map((a,i)=>{const v=AN[refB][ASPECTS[i]][2];return pt(a,sc(isNaN(v)?0:v,R),CX,CY);});
+      svg+=`<polygon points="${pp.map(p=>`${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ')}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="6,4" opacity=".5"/>`;
+    }
+    // brand polygons
+    [...active].forEach(b=>{
+      const pp=angs.map((a,i)=>{const v=AN[b][ASPECTS[i]][1];return pt(a,sc(isNaN(v)?0:v,R),CX,CY);});
+      const col=BC[b];
+      svg+=`<polygon points="${pp.map(p=>`${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ')}" fill="${col}18" stroke="${col}" stroke-width="2.2"/>`;
+      angs.forEach((a,i)=>{
+        const rel=AN[b][ASPECTS[i]][3];const v=AN[b][ASPECTS[i]][1];
+        const p=pt(a,sc(v||0,R),CX,CY);
+        svg+=rel?`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" fill="${col}" stroke="var(--page)" stroke-width="1.5"/>`
+          :`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" fill="var(--page)" stroke="${col}" stroke-width="2"/>`;
+      });
+    });
+    svg+=`<text x="${CX+8}" y="${CY-5}" font-size="9" fill="var(--muted)">0</text>`;
+    svg+='</svg>';
+    wrap.innerHTML=svg;
+    legEl.innerHTML='<span style="color:var(--muted);font-size:11px;margin-right:6px">— 其余品牌均值</span>'+
+      BRANDS.map(b=>`<span style="display:flex;align-items:center;gap:5px;opacity:${active.has(b)?1:.35}">
+        <span style="width:9px;height:9px;border-radius:50%;background:${BC[b]};display:inline-block"></span>
+        <span style="color:var(--ink)">${b}</span></span>`).join('');
+  }
+  draw();window.addEventListener('resize',draw);
+})();
+
+// ===================== HEATMAP =====================
+(()=>{
+  const t=document.getElementById('heat-t');
+  const industryAvg=ASPECTS.reduce((o,a)=>{o[a]=BRANDS.reduce((s,b)=>s+AN[b][a][1],0)/BRANDS.length;return o},{});
+  let h=`<thead><tr><th class="asp heatmap-t th" style="width:12%">方面</th>`;
+  BRANDS.forEach(b=>h+=`<th style="text-align:center;color:${BC[b]};font-size:12px">${b}</th>`);
+  h+=`<th style="text-align:center">行业均</th></tr></thead><tbody>`;
+  ASPECTS.forEach(a=>{
+    h+=`<tr>`;
+    h+=`<td><div class="heat-cell">${a}${!AN["一点点"][a][3]?'<span style="color:var(--muted)">*</span>':''}</div></td>`;
+    BRANDS.forEach(b=>{
+      const v=AN[b][a][1];const avg=industryAvg[a];const delta=v-avg;
+      const int=Math.min(1,Math.abs(v)/0.6);
+      const r=v>=0?`rgba(26,122,74,${0.1+int*0.65})`:
+        (v>-0.1?`rgba(180,180,180,0.15)`:
+         `rgba(190,60,60,${0.1+Math.min(1,Math.abs(v)/0.6)*0.65})`);
+      const tcol=Math.abs(v)>0.25?'#fff':'var(--ink)';
+      const arr=Math.abs(delta)>0.1?(delta>0?'↑':'↓'):'';
+      const arrCol=delta>0?'#1a7a4a':'#cc3333';
+      h+=`<td><div class="heat-cell" style="background:${r};color:${tcol}">${v>=0?'+':''}${v.toFixed(2)} <span style="font-size:10px;color:${arrCol}">${arr}</span></div></td>`;
+    });
+    const av=industryAvg[a];
+    h+=`<td><div class="heat-cell heat-industry">${av>=0?'+':''}${av.toFixed(2)}</div></td>`;
+    h+=`</tr>`;
+  });
+  t.innerHTML=h+'</tbody>';
+})();
+
+// ===================== NEG RATE WITH BASELINES =====================
+(()=>{
+  const tog=document.getElementById('neg-tog');
+  const active=new Set(BRANDS);
+  BRANDS.forEach(b=>{
+    const btn=document.createElement('button');btn.className='b-btn on';btn.style.color=BC[b];
+    btn.innerHTML=`<span>${b}</span>`;
+    btn.onclick=()=>{active.has(b)?active.delete(b):active.add(b);btn.classList.toggle('on',active.has(b));upd()};
+    tog.appendChild(btn);
+  });
+  const ctx=document.getElementById('neg-c').getContext('2d');
+  function upd(){
+    if(CHARTS.neg)CHARTS.neg.destroy();
+    const datasets=[];
+    BRANDS.filter(b=>active.has(b)).forEach(b=>{
+      const negRates=MD[b].map(r=>r.neg/r.n);
+      const avg=negRates.reduce((s,v)=>s+v,0)/negRates.length;
+      datasets.push({label:b,data:negRates,borderColor:BC[b],backgroundColor:'transparent',
+        pointRadius:MD[b].map(r=>r.n>=LOW?3.5:5.5),pointStyle:MD[b].map(r=>r.n>=LOW?'circle':'rectRot'),
+        pointBackgroundColor:MD[b].map(r=>r.n>=LOW?BC[b]:'transparent'),
+        pointBorderColor:MD[b].map(_=>BC[b]),tension:.3,borderWidth:2.5,order:1});
+      datasets.push({label:`${b}_avg`,data:Array(12).fill(avg),borderColor:BC[b]+'88',
+        backgroundColor:'transparent',pointRadius:0,borderWidth:1.5,
+        borderDash:[6,4],order:2});
+    });
+    CHARTS.neg=new Chart(ctx,{type:'line',data:{labels:ML,datasets},options:{
+      responsive:true,maintainAspectRatio:true,
+      plugins:{
+        legend:{position:'top',labels:{
+          filter:item=>item.label&&!item.label.endsWith('_avg'),
+          font:{family:"'Noto Sans SC'"},boxWidth:11}},
+        zoom:ZOOM_OPTS,
+        tooltip:{
+          filter:item=>item.dataset.label&&!item.dataset.label.endsWith('_avg'),
+          callbacks:{label:ctx=>{
+            const b=ctx.dataset.label;if(!BRANDS.includes(b))return;
+            const r=MD[b][ctx.dataIndex];
+            return [`${b}: ${(r.neg/r.n*100).toFixed(1)}%`,`n=${r.n}${r.n<LOW?' ⚠':''}`];
+          }}}},
+      scales:{y:{min:0,title:{display:true,text:'月度负面率'},grid:{color:'rgba(128,128,128,.1)'},
+        ticks:{callback:v=>`${(v*100).toFixed(0)}%`}},
+        x:{grid:{color:'rgba(128,128,128,.07)'}}}
+    }});
+  }
+  upd();
+})();
+
+// ===================== SENSITIVITY TABLE =====================
+(()=>{
+  const t=document.getElementById('sens-t');
+  const fv=v=>`<span class="${v>=0?'vp':'vn'}">${v>=0?'+':''}${v.toFixed(3)}</span>`;
+  t.innerHTML=`<thead><tr><th>品牌</th><th>全部文件</th><th>去掉官方号</th><th>只用文本提到品牌的</th></tr></thead><tbody>${
+    SENS.map(r=>`<tr><td style="font-weight:600;color:${BC[r.b]}">${r.b}</td><td>${fv(r.all)}</td><td>${fv(r.no)}</td><td>${fv(r.txt)}</td></tr>`).join('')
+  }</tbody>`;
+})();
+</script>

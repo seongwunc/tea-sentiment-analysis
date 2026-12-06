@@ -1,0 +1,488 @@
+# 新茶饮品牌舆情监测与竞品洞察系统
+
+> 文本挖掘课程作业　｜　数据源：小红书　｜　品牌池：喜茶 / 蜜雪冰城 / 霸王茶姬 /
+> 茉莉奶白 / 一点点
+
+五人分工：
+
+| 角色 | 负责 | 交付 |
+|---|---|---|
+| **A** | 汇总 / 看板整合 | 数据底座 `dataset/`、Streamlit 看板、接口规范、标注统筹 |
+| B | 模块一 口碑 | 方面级情感引擎、口碑总览页数据、800 条情感标注 |
+| C | 模块二 竞品 | 比较句抽取、竞品对比页数据、300 条比较句标注 |
+| D | 模块三 需求 | 需求主题、机会图、400 条需求句标注 |
+| E | 模块四 营销 | 活动时间线、前后对比、活动日期整理 |
+
+---
+
+## 1. 当前进度
+
+- [x] 数据底座：`dataset/processed/documents.csv`（77,060 条，48 字段）
+- [x] 统计表：8 张（品牌、月度、品类、SKU、共现等）
+- [x] 词典：5 品牌 / 55 SKU / 4 品类
+- [x] 300 条品牌-产品-品类识别评测样本
+- [x] 接口契约 v1.0 + 模板 + 校验脚本
+- [x] 标注候选池：情感 1,000 / 比较 500 / 需求 600
+- [x] Streamlit 看板（顶部控制列 + 四分页 + 一键报告）
+- [x] 自由成果通道：词云 / 图表 / HTML / 表格自动嵌入分页
+- [x] 模块四 营销（E）已接入：6 个事件 / 12 条影响记录 / 20 条案例（校验 ERROR 0）
+- [x] 模块一 口碑（B）已接入：67,640 条文档情感 / 方面标注（校验 ERROR 0）
+- [x] 模块二 竞品（C）已接入：交互单页成果（方式 A，校验 ERROR 0）
+- [ ] 模块三 需求（D）数据接入（等待交付）
+- [ ] 300 条识别样本标注与 P/R/F1 报告
+
+---
+
+## 2. 目录
+
+```
+.
+├── app.py                         Streamlit 看板入口
+├── requirements.txt
+├── notes.csv / comments.csv       原始数据（只读，不入库）
+├── dataset/
+│   ├── README.md                  ★字段说明、口径、已知限制
+│   ├── processed/documents.csv    ★统一分析单元
+│   ├── processed/notes.csv
+│   ├── processed/comments.csv
+│   ├── processed/data_quality.json
+│   ├── dictionary/                品牌 / SKU / 品类词典
+│   ├── stats/                     预聚合统计表
+│   └── eval/                      300 条识别评测样本与报告
+├── scripts/
+│   ├── build_dataset.py           ★构建数据底座
+│   ├── eval_recognition.py        识别 P/R/F1
+│   ├── build_annotation_pools.py  生成 B/C/D 标注池
+│   ├── contract_schema.json       机读接口契约
+│   ├── init_module_templates.py   生成模块空模板
+│   └── validate_module_output.py  模块交付校验
+├── modules/
+│   ├── _templates/                模块模板（标准表 + artifacts.json + assets/）
+│   ├── voice/output/              B 交付目录（标准表 / assets）
+│   ├── competitor/output/         C 交付目录
+│   ├── needs/output/              D 交付目录
+│   └── marketing/output/          E 交付目录
+├── annotation/
+│   ├── 标注说明.md                ★三人共用的标注口径
+│   ├── sentiment_pool_1000.csv
+│   ├── comparison_pool_500.csv
+│   ├── need_pool_600.csv
+│   └── pools_manifest.json
+└── docs/
+    └── 接口规范.md                ★四模块数据契约
+```
+
+---
+
+## 3. 快速开始
+
+```bash
+# 1) 安装依赖（Python 3.10+）
+python -m pip install -r requirements.txt
+
+# 2) 重建数据底座（约 1–2 分钟；raw 文件只读）
+python -I scripts/build_dataset.py
+
+# 3) 启动看板
+streamlit run app.py
+```
+
+浏览器打开 `http://localhost:8501`。
+
+其他常用命令：
+
+```bash
+# 识别效果评测（先填 eval/recognition_sample_300.csv）
+python -I scripts/eval_recognition.py
+
+# 重新生成标注候选池（固定种子 2026）
+python -I scripts/build_annotation_pools.py
+
+# 生成模块空模板
+python -I scripts/init_module_templates.py
+
+# 校验各模块交付
+python -I scripts/validate_module_output.py
+```
+
+---
+
+## 4. 看板功能
+
+**顶部控制列**（所有分页共用）：
+
+- 主品牌单选（5 个）
+- 竞品多选（默认按 C 的比较句频次推荐；C 未接入时按品牌共现，再退回声量）
+- 时间范围（默认最近 180 天，可改）
+- 品类多选（奶茶 / 果茶 / 纯茶 / 咖啡）
+- **生成报告**：一键生成 Markdown 报告，可预览、下载
+
+**四个分页**：
+
+| 分页 | 内容 | 数据来源 |
+|---|---|---|
+| 口碑总览 | B 的完整 HTML 报告（情感引擎、品牌健康指数、方面净好评率、变点） | `modules/voice/output/dashboard.html` |
+| 竞品对比 | C 的完整 HTML 单页（商品/品牌竞品分析、证据与推荐） | `modules/competitor/output/assets/competitor_report.html` |
+| 需求洞察 | D 的完整 HTML 报告（400 条需求句、主题、机会、趋势、改款方向与来源证据） | `modules/needs/output/assets/需求洞察报告.html` |
+| 营销分析 | E 的完整 HTML 复盘（事件时间线、日声量、前后对比、案例） | `modules/marketing/output/marketing_report.html` |
+
+口碑、竞品、需求、营销四页均以模块交付的 HTML 为主视图；需求页还保留可展开的联动图表。
+顶部筛选用于“生成报告”和需求页的可展开联动图表；需求单页有自己的品牌切换控件。
+口碑页在 `dashboard.html` 上追加了一层与营销页一致的吸顶分节导航（概览 / 方法对比 /
+声量趋势 / 健康指数 / 情感构成 / 词云 / 方面口碑 / 变点 / 口径敏感性）：点击平滑跳到
+对应小节，滚动时自动高亮当前小节，导航贴在 Streamlit 顶栏下方；源 HTML 不改动。
+
+模块文件缺失时，对应区域显示"待接入"，不会中断看板。
+
+需求洞察报告沿用原项目的深绿标题区、衬线字体和细分隔线；数据由 400 条确认原句生成，
+页面内可切换五个品牌。“按顶部筛选查看联动图表”展开后仍可使用标准表的筛选视图。
+统计口径详见报告末尾和 `modules/needs/output/assets/数据口径与结果.md`。
+
+**不选竞品也能出报告**：竞品多选留空时，报告照常生成，只是竞品章节只剩主品牌声量，
+比较句、胜场矩阵、替代网络为空；看板不会报错。
+
+---
+
+## 5. 模块接入（B/C/D/E 看这里）
+
+看板是"框"，**不规定你们用什么方法、画什么图**。两种交付方式，任选或混用：
+
+| 方式 | 适合 | 要交什么 | 看板怎么显示 |
+|---|---|---|---|
+| **A 自由成果** | 词云、matplotlib/seaborn 图、pyecharts/plotly、任意表格与结论 | `artifacts.json` + `assets/` 下的文件 | 原样嵌进对应分页底部 |
+| **B 标准数据表** | 想和顶部品牌/时间/品类筛选联动、进一键报告、做跨模块对比 | 固定字段的 `doc_id` 表 | 自动生成内置图表 |
+
+只做 A 能交付，只做 B 也能交付，两者都做最完整。目录名固定：
+`voice`（B）/ `competitor`（C）/ `needs`（D）/ `marketing`（E）。
+
+### 5.1 四步交付（两种方式通用）
+
+```bash
+# 1) 复制模板（保留文件名和表头）
+cp -r modules/_templates/voice/output modules/voice/output
+
+# 2) 填内容：标准表 CSV，或把词云/图表放进 assets/
+
+# 3) 校验（把 voice 换成你的模块名）
+python -I scripts/validate_module_output.py --module voice
+
+# 4) ERROR 为 0 后，把 modules/voice/output/ 整个文件夹发给 A
+```
+
+Windows 不用命令行也行：在资源管理器里把 `modules/_templates/voice/output`
+整个文件夹复制到 `modules/voice/` 下，改名为 `output`。
+
+### 5.2 方式 A：自由成果（推荐给做词云 / 图表的同学）
+
+**不限制分析方法和图表类型。** 把文件丢进 `modules/<模块>/output/assets/` 就行，
+看板会自动扫描并显示在对应分页底部。
+
+支持格式：
+
+| 文件 | 类型 | 例子 |
+|---|---|---|
+| `.png` `.jpg` `.jpeg` `.webp` `.gif` | 图片 | 词云、matplotlib / seaborn / wordcloud 输出 |
+| `.html` | 交互页 | pyecharts、plotly 导出、任意自包含 HTML |
+| `.json` | plotly 图 | `fig.to_json()` 的结果 |
+| `.csv` | 表格 | 主题表、统计表 |
+| `.md` | 文字 | 结论、方法说明 |
+
+不想写配置就不写：**文件名就是标题**，顺序按文件名排。
+
+想控制标题、说明、高度和顺序，加一个 `artifacts.json`：
+
+```json
+{
+  "module": "voice",
+  "owner": "B",
+  "updated_at": "2026-11-28",
+  "items": [
+    {"title": "整体词云", "type": "image", "file": "assets/wordcloud.png",
+     "caption": "全部有效笔记"},
+    {"title": "主题网络", "type": "html", "file": "assets/network.html",
+     "height": 520},
+    {"title": "情感趋势", "type": "plotly", "file": "assets/trend.json"},
+    {"title": "主题表", "type": "table", "file": "assets/topics.csv"},
+    {"title": "结论", "type": "markdown", "file": "assets/findings.md"}
+  ]
+}
+```
+
+- `type` 支持 `image` / `html` / `plotly` / `table` / `markdown` / `metric`
+- `metric` 是简单 JSON 对象，如 `{"正面率":"62%","负面率":"18%"}`，按指标卡展示
+- 每个成果一个折叠块，第一项默认展开
+- `html` 会在 iframe 里执行脚本，**只放自己生成的文件**，不要贴来源不明的 HTML
+
+这种方式交的东西**不随顶部筛选变化**，看板会标注"补充成果"。
+
+Jupyter 里的图：matplotlib 用 `plt.savefig("assets/xxx.png", dpi=150, bbox_inches="tight")`，
+plotly 用 `fig.write_html("assets/xxx.html")` 或 `fig.write_json(...)`，不用交 notebook 本身。
+
+### 5.3 方式 B：标准数据表（需要联动 / 进报告时）
+
+标准表用于让看板的内置图表跟随顶部筛选、自动进一键报告。以下字段规则只约束
+方式 B；方式 A 的自由成果不受这些字段限制。
+
+1. 编码 UTF-8（带不带 BOM 都行），逗号分隔；**文件名、列名一个字都不要改**。
+2. 多值字段一律用 `|` 分隔，不要用逗号（会和 CSV 分隔符冲突）。
+3. 枚举只能用契约里的词，见各模块说明。
+4. 文档级表只放 `doc_id` + 本模块标签，**不要重复存品牌/时间/品类**，
+   看板会用 `doc_id` 回连主表。
+5. `doc_id` 必须来自 `dataset/processed/documents.csv`，不要自己编。
+6. 只交付真正分析过的行；覆盖率写进 `summary.json.coverage`，不要用空壳凑数。
+7. 不要修改 `dataset/`。`summary.json.data_version` 填 `MANIFEST.json` 里的
+   `build_version`（当前 `1.0.0`）。
+
+### 5.4 模块一 口碑（B）→ `modules/voice/output/`
+
+> 看板渲染时会在 `dashboard.html` 上追加一层吸顶分节导航（概览 / 方法对比 / 声量趋势 /
+> 健康指数 / 情感构成 / 词云 / 方面口碑 / 变点 / 口径敏感性）。点击导航平滑滚动到对应
+> 小节，滚动页面时自动高亮当前小节；导航位于 Streamlit 顶栏下方，不修改源 HTML。
+
+**必交 `doc_sentiment.csv`**（主键 `doc_id`，一篇文档一行）
+
+| 列 | 必填 | 类型 / 取值 | 说明 |
+|---|---|---|---|
+| `doc_id` | 是 | 主表 doc_id | 笔记或评论 |
+| `sentiment` | 是 | `pos` / `neu` / `neg` | 文档整体情感 |
+| `sentiment_score` | 是 | -1 ~ 1 | 负面到正面 |
+| `confidence` | 否 | 0 ~ 1 | 置信度 |
+| `aspects` | 否 | 口味/价格/健康/包装/服务/门店/营销/品牌/其他，多值，用竖线分隔 | 提到的方面 |
+| `aspect_sentiments` | 否 | `pos` / `neu` / `neg`，多值，用竖线分隔 | **与 `aspects` 一一对应、顺序一致** |
+| `is_analyzed` | 是 | `0` / `1` | 1=确实分析过；0=未分析占位 |
+
+```csv
+doc_id,sentiment,sentiment_score,confidence,aspects,aspect_sentiments,is_analyzed
+n_6aed8b26000000002b03407d,pos,0.62,0.81,口味|价格,pos|neg,1
+c_6aeed8b60000000012035e4d,neu,0.0,0.55,,,1
+```
+
+可选文件：`aspect_lexicon.csv`（`aspect,keywords,notes`）、
+`changepoints.csv`（`brand,month,metric,score,direction,note`，direction=`up`/`down`）。
+
+**覆盖率**：这张表是唯一要求接近全量的表。有效文档 67,640 条，覆盖低于 50% 会告警。
+至少覆盖主品牌文档；没跑到的文档可以不出现，但要在 `coverage` 里说明。
+
+```json
+{
+  "module": "voice",
+  "owner": "B",
+  "status": "ready",
+  "updated_at": "2026-11-28T20:00:00",
+  "data_version": "1.0.0",
+  "rows": {"doc_sentiment": 67640},
+  "coverage": {"analyzed_docs": 67640, "valid_docs": 67640, "ratio": 1.0},
+  "metrics": {"macro_f1": 0.78, "kappa": 0.72},
+  "notes": "词典+规则，人工抽检 200 条"
+}
+```
+
+`benchmark.json`：`{"task":"sentiment","sample_size":800,"metrics":{...}}`。
+
+### 5.5 模块二 竞品（C）→ `modules/competitor/output/`
+
+**必交 `comparison_pairs.csv`**（主键 `pair_id`，一条比较句一行）
+
+> 当前 C 按方式 A 交付：`modules/competitor/output/assets/competitor_report.html`
+> （自包含交互单页），标准表尚未交付；看板在竞品分页以该单页为主视图展示。
+> 看板渲染时会在原单页末尾追加一层增强样式：沿用模块一的编辑式排版（深绿标题区、
+> Noto Serif 标题、细分隔线、薄荷绿强调、去掉多层卡片边框），只保留必要的筛选与
+> 对比控件。图表和表格统一放进浅色画布，保留 Plotly 的悬停数值、图例交互与框选缩放。
+> 页面顶部生成「竞品对比结论」：口味 / 价格 / 健康三项跨品牌对比，
+> 加一张五品牌方面口碑矩阵（含声量份额与样本量）。
+> 结论默认跟随看板顶部「主品牌」，也提供「观察品牌」快捷切换；两者会同步商品
+> 品牌筛选，切换后结论、商品分析与日期筛选实时重算，不再固定展示喜茶。
+> 「商品竞品分析」区改为 概览 / 原文证据 / 逐项对比 三个子页，概览用双栏网格
+> 组织商品档案、相似商品与分维度口碑，避免长页平铺；当前数据中没有商品级直接比较
+> 与商品事件记录，这两个小节不再单列。
+> 已知 C 原单页的「观察品牌」下拉未初始化：脚本用 `if ($('single')) {...} else {...}`
+> 判断，但合并页里 `#single` 和 `#overview` 同时存在，`else` 不会执行。看板增强层
+> 会按商品品牌列表补齐选项并绑定 `overview()`；建议 C 在源文件把该判断改成两个
+> 独立的 `if`。
+
+| 列 | 必填 | 类型 / 取值 | 说明 |
+|---|---|---|---|
+| `pair_id` | 是 | 唯一字符串，如 `P0001` | 主键 |
+| `doc_id` | 是 | 主表 doc_id | 句子来源 |
+| `sentence` | 是 | 原文句子 | 用于看板展示 |
+| `brand_a` | 是 | 品牌池或"其他" | 被比较的基准品牌 |
+| `brand_b` | 是 | 品牌池或"其他" | 对照品牌，**不能等于 brand_a** |
+| `dimension` | 是 | 口味/价格/健康/包装/服务/门店/营销/品牌/其他 | 比较维度 |
+| `winner` | 是 | `a` / `b` / `tie` / `none` | **相对 brand_a** 的胜负 |
+| `confidence` | 否 | 0 ~ 1 | 置信度 |
+| `source` | 否 | `note` / `comment` / `rule` 等 | 来源说明 |
+
+```csv
+pair_id,doc_id,sentence,brand_a,brand_b,dimension,winner,confidence,source
+P0001,n_6aed8b26000000002b03407d,喜茶比霸王茶姬便宜一点,喜茶,霸王茶姬,价格,a,0.82,comment
+P0002,c_6aeed8b60000000012035e4d,还是霸王茶姬的伯牙绝弦更好喝,霸王茶姬,喜茶,口味,a,0.76,comment
+```
+
+注意：同一品牌不同 SKU 的对比（如"伯牙绝弦比某某好喝"）**不算**竞品比较，不要收。
+
+**必交 `substitution_edges.csv`**（主键 `source_brand + target_brand`）
+
+| 列 | 必填 | 类型 | 说明 |
+|---|---|---|---|
+| `source_brand` | 是 | 品牌池 | 流出品牌 |
+| `target_brand` | 是 | 品牌池 | 流入品牌 |
+| `weight` | 是 | ≥0 | 网络图边权，可用 doc_count 或加权值 |
+| `doc_count` | 是 | ≥0 整数 | 支撑边权的文档数 |
+| `evidence_doc_ids` | 否 | doc_id 多值，用竖线分隔 | 证据文档 |
+
+**覆盖率**：比较句天然只覆盖少数文档，不要按全量算；`summary.json.coverage`
+写"候选池大小 / 抽到的比较文档数"。这张表不会触发覆盖率告警。
+
+### 5.6 模块三 需求（D）→ `modules/needs/output/`
+**本次提交已接入 400 条确认需求句。**
+- 可追溯标注：`annotation/need_sentences_400_confirmed.csv`（编辑版在 `annotation/annotated/需求句逐句明细_400条_确认版.xlsx`）。
+- 生成脚本：`python -I scripts/build_needs_output.py`；同时更新标准表、改款方向表和完整 HTML 报告，输出到 `modules/needs/output/`。
+- 模块统计：400 条标注，391 篇来源文档，26 个主题。同文档中相同主题与类型的两句在 `doc_needs.csv` 合并，因此标准表为 399 行。
+- 校验：`python -I scripts/validate_module_output.py --module needs`。统计口径见 `modules/needs/output/assets/数据口径与结果.md`。
+
+
+**必交三个表**：
+
+`doc_needs.csv`（主键 `doc_id + topic_id + need_type`）
+
+| 列 | 必填 | 类型 / 取值 | 说明 |
+|---|---|---|---|
+| `doc_id` | 是 | 主表 doc_id | 需求句来源 |
+| `need_type` | 是 | `痛点` / `期望` / `建议` / `未满足` | 需求类型 |
+| `topic_id` | 是 | 如 `T01` | 必须能在 `need_topics.csv` 找到 |
+| `sentence` | 否 | 原文 | 需求句 |
+| `intensity` | 否 | 0 ~ 1 | 强度 |
+| `sentiment` | 否 | `pos` / `neu` / `neg` | 可留空，等 B 交付后再补 |
+
+`need_topics.csv`（主键 `topic_id`）
+
+| 列 | 必填 | 类型 | 说明 |
+|---|---|---|---|
+| `topic_id` | 是 | 字符串 | 主题 ID |
+| `topic_label` | 是 | 字符串 | 可读主题名，如"希望降价" |
+| `keywords` | 是 | 多值，用竖线分隔 | 主题关键词 |
+| `doc_count` | 是 | ≥0 整数 | 支撑文档数 |
+| `share_pct` | 是 | 0 ~ 100 | 占全部需求文档百分比 |
+
+`opportunity.csv`（主键 `topic_id`）
+
+| 列 | 必填 | 类型 | 说明 |
+|---|---|---|---|
+| `topic_id` | 是 | 字符串 | 同上 |
+| `frequency` | 是 | ≥0 | 频次（可归一） |
+| `dissatisfaction` | 是 | ≥0 | 不满程度（可归一） |
+| `opportunity_score` | 是 | ≥0 | 机会分，公式在方法里说明 |
+| `suggestion` | 否 | 字符串 | 对应建议 |
+
+可选 `new_product_ideas.csv`：`idea_id,idea,target_topic_ids,evidence_doc_ids,rationale`，
+其中 `target_topic_ids` 多值，用竖线分隔，且必须指向已有 `topic_id`。
+
+### 5.7 模块四 营销（E）→ `modules/marketing/output/`
+
+> 当前 E 按方式 A 交付：`modules/marketing/output/marketing_report.html`
+> （自包含复盘单页）。看板以该单页为主视图，并追加一层与模块一一致的编辑式样式：
+> 深绿标题区、Noto Serif 标题、细分隔线、薄荷绿强调、去掉多层卡片边框。
+> 页面按「营销结论 → 事件选择 → 单事件报告」重排；结论由看板按品牌注入到
+> 内嵌 `#report-data`，切换页面内「选择品牌」时同步刷新结论，不修改源 HTML。
+> 趋势图放在浅色画布上与纯文字区分，并补了悬停高亮与数值提示；表格同样放进浅色画布。
+
+**必交 `events.csv`**（主键 `event_id`）
+
+| 列 | 必填 | 类型 / 取值 | 说明 |
+|---|---|---|---|
+| `event_id` | 是 | 唯一字符串，如 `E001` | 主键 |
+| `brand` | 是 | 品牌池 | 活动品牌 |
+| `event_name` | 是 | 字符串 | 活动名 |
+| `start_date` | 是 | `YYYY-MM-DD` | 开始日 |
+| `end_date` | 否 | `YYYY-MM-DD` | 单日活动可空 |
+| `event_type` | 是 | `新品` / `联名` / `促销` / `代言` / `门店` / `舆情` / `其他` | 类型 |
+| `channel` | 否 | 字符串 | 渠道 |
+| `source_url` | 否 | URL | 来源 |
+| `notes` | 否 | 字符串 | 备注 |
+
+**必交 `event_impact.csv`**（主键 `event_id + metric + window_days`）
+
+| 列 | 必填 | 类型 | 说明 |
+|---|---|---|---|
+| `event_id` | 是 | 字符串 | 必须存在于 `events.csv` |
+| `window_days` | 是 | ≥1 整数 | 前后窗口天数 |
+| `metric` | 是 | 字符串，如 `docs` / `neg_ratio` | 指标名 |
+| `pre_value` | 是 | 数值 | 活动前均值 |
+| `post_value` | 是 | 数值 | 活动后均值 |
+| `lift_pct` | 是 | 数值 | 变化百分比，可正可负 |
+| `p_value` | 否 | 0 ~ 1 | 显著性 |
+| `conclusion` | 否 | 字符串 | 结论 |
+
+可选 `event_cases.csv`：`event_id,doc_id,case_type,reason`。
+
+### 5.8 哪些字段可以为空
+
+方式 A（自由成果）没有字段要求，这里说的是方式 B（标准表）：
+
+- 每个表里"必填=否"的列，**都可以空着**，但列名要保留。
+- 可选文件可以**整个不交**：`voice/aspect_lexicon.csv`、`voice/changepoints.csv`、
+  `needs/new_product_ideas.csv`、`marketing/event_cases.csv`。
+- `summary.json` / `benchmark.json` 的**键必须存在**，值可以是空对象或空字符串：
+  `"metrics": {}`、`"notes": ""` 都合法。
+- 只交自由成果时，标准表、`summary.json`、`benchmark.json` 都可以不交，
+  校验不会报错。
+- 整个模块可以先用空目录或"表头 + `status: pending`"占位，看板显示待接入。
+
+### 5.9 最小交付（赶时间版）
+
+| 方式 | 最小集合 |
+|---|---|
+| A 自由成果 | `assets/` 里放 1 个文件（如图）即可；`artifacts.json` 可不写 |
+| B 标准表 · B | `doc_sentiment.csv` + `summary.json` + `benchmark.json` |
+| B 标准表 · C | `comparison_pairs.csv` + `substitution_edges.csv`（可先只放表头）+ 两个 JSON |
+| B 标准表 · D | `need_topics.csv` + `doc_needs.csv` + `opportunity.csv` + 两个 JSON |
+| B 标准表 · E | `events.csv` + `event_impact.csv` + 两个 JSON |
+
+### 5.10 交付前自检清单
+
+方式 A（自由成果）：
+
+- [ ] 文件在 `modules/<模块>/output/assets/` 下，能正常打开
+- [ ] 若写了 `artifacts.json`，`module` 等于目录名，`file` 路径相对 `output/`
+- [ ] 图片/HTML/JSON 都是自己生成的，没有来源不明的脚本
+- [ ] 运行校验脚本，`ERROR 0`
+
+方式 B（标准表）：
+
+- [ ] 文件名、表头与模板完全一致
+- [ ] 所有 `doc_id` 都能在 `dataset/processed/documents.csv` 找到
+- [ ] 多值字段用竖线分隔，枚举没有越界
+- [ ] 主键没有重复
+- [ ] `summary.json` 的 `module` 等于目录名，`status` 是 `ready` / `partial` / `pending`
+- [ ] `data_version` 为 `1.0.0`，`updated_at` 不早于数据底座生成时间
+- [ ] `benchmark.json.sample_size` 是实际标注条数
+- [ ] `python -I scripts/validate_module_output.py --module <模块>` 输出 `ERROR 0`
+
+更细的字段解释、方法建议见 `docs/接口规范.md`。
+
+---
+
+## 6. 数据口径与限制（写报告必看）
+
+完整说明见 `dataset/README.md`，最重要的七条：
+
+1. **时间偏斜**：2026-11 占 30.0%、2026-10 占 16.49%、2026-09 占 8.18%，
+   近三月合计 54.77%；2025 年上半年样本极少。
+2. **评论品牌靠继承**：仅 6.65% 的评论文本显式提品牌，评论级品牌声量≈笔记品牌声量。
+3. **"一点点"副词污染**：原始品牌字段把"加一点点糖"误标为品牌，已清洗 58 条笔记 /
+   1,504 条评论并打 `brand_suspect` 标记。
+4. **SKU 覆盖低**：笔记 40.86%、评论 4.49%，产品级结论只适合笔记与高频评论。
+5. **地域只到省**：`ip_region` 是省级 IP 属地，不能做城市级分析。
+6. **样本规模低于策划目标**：实际 2,592 条笔记 / 74,468 条评论，约为 25 万评论
+   目标的 30%，按实际样本表述。
+7. **最后一个月不完整**：2026-11 仅到 22 日，月度环比需注明。
+
+---
+
+## 7. 复现与版本
+
+- 原始输入：`notes.csv`（2,592 行）、`comments.csv`（74,468 行），sha256 见
+  `dataset/MANIFEST.json`。
+- 构建脚本确定性：分词/抽样种子固定；重跑结果一致。
+- 词典变更后必须重跑 `build_dataset.py`，并让各模块确认 `data_version`。
+- 下游引用统计时请注明 `build_version` 与筛选口径（是否去低信息/重复）。

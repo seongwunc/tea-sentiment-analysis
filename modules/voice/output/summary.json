@@ -1,0 +1,21 @@
+{
+  "module": "voice",
+  "owner": "B",
+  "status": "partial",
+  "updated_at": "2026-11-26T14:29:04",
+  "data_version": "1.0.0",
+  "rows": 67640,
+  "coverage": {
+    "analyzed_docs": 67640,
+    "valid_docs": 67640,
+    "ratio": 1.0,
+    "skipped_docs": 0,
+    "aspect_docs": 35485,
+    "aspect_note": "方面只对 text_len>=5 的文档输出"
+  },
+  "metrics": {
+    "macro_f1": 0.628,
+    "accuracy": 0.738
+  },
+  "notes": "文档情感=TF-IDF+LR，方面=词典法（按 5 折 CV 选择）。标注为临时预标注，status=partial；人工标注完成后重跑并改为 ready。"
+}

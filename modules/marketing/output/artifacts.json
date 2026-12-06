@@ -1,0 +1,14 @@
+{
+  "module": "marketing",
+  "owner": "E",
+  "updated_at": "2026-12-01T00:25:00",
+  "items": [
+    {
+      "title": "完整营销复盘",
+      "type": "html",
+      "file": "marketing_report.html",
+      "caption": "含活动词命中的日声量、品牌讨论份额、反馈和历史公开案例。内嵌品牌选择器可独立切换。",
+      "height": 940
+    }
+  ]
+}

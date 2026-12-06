@@ -1,0 +1,84 @@
+{
+  "task": "sentiment",
+  "sample_size": 583,
+  "metrics": {
+    "macro_f1": 0.628,
+    "accuracy": 0.738,
+    "aspect_f1": 0.616,
+    "bert_macro_f1": 0.723,
+    "bert_accuracy": 0.787
+  },
+  "methods": [
+    {
+      "method": "TF-IDF+LR（只用奶茶）",
+      "macro_f1": 0.628,
+      "macro_f1_std": 0.034,
+      "accuracy": 0.738,
+      "aspect_f1": null,
+      "note": "主模型"
+    },
+    {
+      "method": "詞典＋方面詞",
+      "macro_f1": 0.588,
+      "macro_f1_std": null,
+      "accuracy": 0.683,
+      "aspect_f1": 0.616,
+      "note": "方面最佳"
+    },
+    {
+      "method": "TF-IDF+LR（ASAP+奶茶）",
+      "macro_f1": 0.533,
+      "macro_f1_std": null,
+      "accuracy": 0.729,
+      "aspect_f1": null,
+      "note": "遷移反降"
+    },
+    {
+      "method": "SnowNLP（0.4/0.6）",
+      "macro_f1": 0.317,
+      "macro_f1_std": null,
+      "accuracy": 0.316,
+      "aspect_f1": null,
+      "note": "通用工具"
+    },
+    {
+      "method": "多數類（全猜中性）",
+      "macro_f1": 0.271,
+      "macro_f1_std": null,
+      "accuracy": 0.684,
+      "aspect_f1": null,
+      "note": "下界"
+    },
+    {
+      "method": "BERT（只用奶茶）",
+      "macro_f1": 0.677,
+      "macro_f1_std": 0.108,
+      "accuracy": 0.786,
+      "aspect_f1": null,
+      "fold_f1": [
+        0.805,
+        0.493,
+        0.642,
+        0.755,
+        0.692
+      ],
+      "note": "高波動"
+    },
+    {
+      "method": "BERT（ASAP→奶茶微調）",
+      "macro_f1": 0.723,
+      "macro_f1_std": 0.075,
+      "accuracy": 0.787,
+      "aspect_f1": null,
+      "fold_f1": [
+        0.812,
+        0.684,
+        0.601,
+        0.731,
+        0.785
+      ],
+      "note": "F1最高"
+    }
+  ],
+  "notes": "583 条临时预标注，5 折交叉验证；BERT 为最佳方法，主交付用 TF-IDF+LR。"
+}

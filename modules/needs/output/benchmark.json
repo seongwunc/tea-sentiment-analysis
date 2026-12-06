@@ -1,0 +1,6 @@
+{
+  "task": "need_detection",
+  "sample_size": 400,
+  "metrics": {},
+  "notes": "没有独立的正负例评测集，未计算需求识别准确率、召回率或F1。"
+}

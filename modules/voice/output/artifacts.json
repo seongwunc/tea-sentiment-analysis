@@ -1,0 +1,29 @@
+{
+  "module": "voice",
+  "owner": "B",
+  "updated_at": "2026-12-01",
+  "items": [
+    {
+      "title": "品牌口碑监测与情感引擎",
+      "type": "html",
+      "file": "dashboard.html",
+      "caption": "情感引擎基准对比、健康指数、方面净好评率、词云、变点检测。品牌可单独切换。",
+      "height": 980
+    },
+    {
+      "title": "方法说明与临时结论",
+      "type": "markdown",
+      "file": "assets/findings.md"
+    },
+    {
+      "title": "品牌归属口径敏感性",
+      "type": "table",
+      "file": "assets/sensitivity.csv"
+    },
+    {
+      "title": "方面净好评率明细",
+      "type": "table",
+      "file": "assets/aspect_net.csv"
+    }
+  ]
+}

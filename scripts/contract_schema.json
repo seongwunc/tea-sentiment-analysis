@@ -1,0 +1,214 @@
+{
+  "version": "1.1",
+  "updated_at": "2026-11-25",
+  "documents": "dataset/processed/documents.csv",
+  "brand_dictionary": "dataset/dictionary/brands.csv",
+  "enums": {
+    "sentiment": ["pos", "neu", "neg"],
+    "aspect": ["口味", "价格", "健康", "包装", "服务", "门店", "营销", "品牌", "其他"],
+    "winner": ["a", "b", "tie", "none"],
+    "need_type": ["痛点", "期望", "建议", "未满足"],
+    "event_type": ["新品", "联名", "促销", "代言", "门店", "舆情", "其他"],
+    "direction": ["up", "down"]
+  },
+  "artifacts": {
+    "manifest": "artifacts.json",
+    "types": ["image", "plotly", "html", "table", "markdown", "metric"],
+    "item_required": ["title", "type", "file"],
+    "note": "自由成果通道：任意图表/词云/HTML/表格，放在 assets/ 或按 items 登记；不写 manifest 也能自动扫描。"
+  },
+  "modules": {
+    "voice": {
+      "owner": "B",
+      "title": "口碑监测",
+      "tables": {
+        "doc_sentiment.csv": {
+          "required": true,
+          "doc_level": true,
+          "expect_full_coverage": true,
+          "key": ["doc_id"],
+          "columns": [
+            {"name": "doc_id", "type": "doc_id", "required": true},
+            {"name": "sentiment", "type": "enum", "enum": "sentiment", "required": true},
+            {"name": "sentiment_score", "type": "float", "required": true, "min": -1, "max": 1},
+            {"name": "confidence", "type": "float", "min": 0, "max": 1},
+            {"name": "aspects", "type": "pipe", "ref_enum": "aspect"},
+            {"name": "aspect_sentiments", "type": "pipe", "ref_enum": "sentiment"},
+            {"name": "is_analyzed", "type": "01", "required": true}
+          ]
+        },
+        "aspect_lexicon.csv": {
+          "required": false,
+          "key": ["aspect"],
+          "columns": [
+            {"name": "aspect", "type": "enum", "enum": "aspect", "required": true},
+            {"name": "keywords", "type": "pipe", "required": true},
+            {"name": "notes", "type": "str"}
+          ]
+        },
+        "changepoints.csv": {
+          "required": false,
+          "key": ["brand", "month", "metric"],
+          "columns": [
+            {"name": "brand", "type": "brand", "required": true},
+            {"name": "month", "type": "month", "required": true},
+            {"name": "metric", "type": "str", "required": true},
+            {"name": "score", "type": "float", "required": true},
+            {"name": "direction", "type": "enum", "enum": "direction", "required": true},
+            {"name": "note", "type": "str"}
+          ]
+        }
+      },
+      "summary": "summary.json",
+      "benchmark": "benchmark.json"
+    },
+    "competitor": {
+      "owner": "C",
+      "title": "竞品对比",
+      "tables": {
+        "comparison_pairs.csv": {
+          "required": true,
+          "doc_level": true,
+          "key": ["pair_id"],
+          "columns": [
+            {"name": "pair_id", "type": "str", "required": true},
+            {"name": "doc_id", "type": "doc_id", "required": true},
+            {"name": "sentence", "type": "str", "required": true},
+            {"name": "brand_a", "type": "brand", "required": true, "allow_other": true},
+            {"name": "brand_b", "type": "brand", "required": true, "allow_other": true},
+            {"name": "dimension", "type": "enum", "enum": "aspect", "required": true},
+            {"name": "winner", "type": "enum", "enum": "winner", "required": true},
+            {"name": "confidence", "type": "float", "min": 0, "max": 1},
+            {"name": "source", "type": "str"}
+          ]
+        },
+        "substitution_edges.csv": {
+          "required": true,
+          "key": ["source_brand", "target_brand"],
+          "columns": [
+            {"name": "source_brand", "type": "brand", "required": true},
+            {"name": "target_brand", "type": "brand", "required": true},
+            {"name": "weight", "type": "float", "required": true, "min": 0},
+            {"name": "doc_count", "type": "int", "required": true, "min": 0},
+            {"name": "evidence_doc_ids", "type": "pipe_doc_id"}
+          ]
+        }
+      },
+      "summary": "summary.json",
+      "benchmark": "benchmark.json"
+    },
+    "needs": {
+      "owner": "D",
+      "title": "需求洞察",
+      "tables": {
+        "doc_needs.csv": {
+          "required": true,
+          "doc_level": true,
+          "key": ["doc_id", "topic_id", "need_type"],
+          "columns": [
+            {"name": "doc_id", "type": "doc_id", "required": true},
+            {"name": "need_type", "type": "enum", "enum": "need_type", "required": true},
+            {"name": "topic_id", "type": "str", "required": true},
+            {"name": "sentence", "type": "str"},
+            {"name": "intensity", "type": "float", "min": 0, "max": 1},
+            {"name": "sentiment", "type": "enum", "enum": "sentiment"}
+          ]
+        },
+        "need_topics.csv": {
+          "required": true,
+          "key": ["topic_id"],
+          "columns": [
+            {"name": "topic_id", "type": "str", "required": true},
+            {"name": "topic_label", "type": "str", "required": true},
+            {"name": "keywords", "type": "pipe", "required": true},
+            {"name": "doc_count", "type": "int", "required": true, "min": 0},
+            {"name": "share_pct", "type": "float", "required": true, "min": 0, "max": 100}
+          ]
+        },
+        "opportunity.csv": {
+          "required": true,
+          "key": ["topic_id"],
+          "columns": [
+            {"name": "topic_id", "type": "str", "required": true},
+            {"name": "frequency", "type": "float", "required": true, "min": 0},
+            {"name": "dissatisfaction", "type": "float", "required": true, "min": 0},
+            {"name": "opportunity_score", "type": "float", "required": true, "min": 0},
+            {"name": "suggestion", "type": "str"}
+          ]
+        },
+        "new_product_ideas.csv": {
+          "required": false,
+          "key": ["idea_id"],
+          "columns": [
+            {"name": "idea_id", "type": "str", "required": true},
+            {"name": "idea", "type": "str", "required": true},
+            {"name": "target_topic_ids", "type": "pipe", "required": true, "ref_table": "need_topics.csv", "ref_column": "topic_id"},
+            {"name": "evidence_doc_ids", "type": "pipe_doc_id"},
+            {"name": "rationale", "type": "str"}
+          ]
+        }
+      },
+      "refs": [
+        {"table": "doc_needs.csv", "column": "topic_id", "ref_table": "need_topics.csv", "ref_column": "topic_id"},
+        {"table": "new_product_ideas.csv", "column": "target_topic_ids", "ref_table": "need_topics.csv", "ref_column": "topic_id", "pipe": true}
+      ],
+      "summary": "summary.json",
+      "benchmark": "benchmark.json"
+    },
+    "marketing": {
+      "owner": "E",
+      "title": "营销分析",
+      "tables": {
+        "events.csv": {
+          "required": true,
+          "key": ["event_id"],
+          "columns": [
+            {"name": "event_id", "type": "str", "required": true},
+            {"name": "brand", "type": "brand", "required": true},
+            {"name": "event_name", "type": "str", "required": true},
+            {"name": "start_date", "type": "date", "required": true},
+            {"name": "end_date", "type": "date"},
+            {"name": "event_type", "type": "enum", "enum": "event_type", "required": true},
+            {"name": "channel", "type": "str"},
+            {"name": "source_url", "type": "str"},
+            {"name": "notes", "type": "str"}
+          ]
+        },
+        "event_impact.csv": {
+          "required": true,
+          "key": ["event_id", "metric", "window_days"],
+          "columns": [
+            {"name": "event_id", "type": "str", "required": true},
+            {"name": "window_days", "type": "int", "required": true, "min": 1},
+            {"name": "metric", "type": "str", "required": true},
+            {"name": "pre_value", "type": "float", "required": true},
+            {"name": "post_value", "type": "float", "required": true},
+            {"name": "lift_pct", "type": "float", "required": true},
+            {"name": "p_value", "type": "float", "min": 0, "max": 1},
+            {"name": "conclusion", "type": "str"}
+          ]
+        },
+        "event_cases.csv": {
+          "required": false,
+          "key": ["event_id", "doc_id"],
+          "columns": [
+            {"name": "event_id", "type": "str", "required": true},
+            {"name": "doc_id", "type": "doc_id", "required": true},
+            {"name": "case_type", "type": "str"},
+            {"name": "reason", "type": "str"}
+          ]
+        }
+      },
+      "refs": [
+        {"table": "event_impact.csv", "column": "event_id", "ref_table": "events.csv", "ref_column": "event_id"},
+        {"table": "event_cases.csv", "column": "event_id", "ref_table": "events.csv", "ref_column": "event_id"}
+      ],
+      "summary": "summary.json",
+      "benchmark": "benchmark.json"
+    }
+  },
+  "json_required": {
+    "summary.json": ["module", "owner", "status", "updated_at", "data_version", "rows", "coverage", "metrics", "notes"],
+    "benchmark.json": ["task", "sample_size", "metrics"]
+  }
+}

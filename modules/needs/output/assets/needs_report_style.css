@@ -1,0 +1,70 @@
+:root{
+  color-scheme:light;
+  --ink:#232e28;--muted:#5b6c62;--line:#dce5dd;--surface:#fffefa;--page:#f4f6ef;
+  --accent:#1e6749;--mint:#e2efe4;--gold:#a07828;--gold-bg:#fbf0da;
+  --header:#163b2e;--card:#fff;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --ink:#e0ddd4;--muted:#8fa895;--line:#2d3f35;--surface:#111a14;--page:#0c1510;
+  --accent:#4aa374;--mint:#1a2f20;--gold:#d4a84a;--gold-bg:#1e1800;
+  --header:#0a1a10;--card:#111a14;
+}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--ink);font-family:'Noto Sans SC',system-ui,sans-serif;
+  font-size:14px;line-height:1.7;overflow-x:hidden;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));}
+#hero{background:var(--header);color:#fff;
+  padding:52px max(28px,env(safe-area-inset-left,0px)) 44px;position:relative;overflow:hidden;}
+#hero::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(100,200,120,.07) 0%,transparent 60%);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;max-width:1130px;margin:auto}
+.hero-tag{display:inline-block;background:rgba(100,200,130,.18);color:#9de8b4;
+  font-size:11px;letter-spacing:.18em;padding:3px 12px;border-radius:20px;
+  margin-bottom:20px;font-family:'Noto Serif SC',serif;}
+h1{font-size:clamp(26px,5vw,46px);font-weight:700;line-height:1.18;letter-spacing:-.02em;
+  font-family:'Noto Serif SC',serif;}
+h1 em{font-style:normal;color:#7de8a4}
+.hero-sub{color:#a8c8b4;margin-top:12px;font-size:14px;max-width:620px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px 44px;margin-top:36px}
+.hero-stat b{display:block;font-size:clamp(1.4rem,3.5vw,2.1rem);font-weight:700;
+  font-family:'Noto Serif SC',serif;color:#9de8b4}
+.hero-stat span{font-size:11px;letter-spacing:.1em;color:#7a9e88;text-transform:uppercase}
+.wrap{width:min(1130px,100%);margin:auto}
+.section{padding:72px 0;max-width:1130px;margin:auto}
+.sec-label{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);
+  font-family:'Noto Serif SC',serif;margin-bottom:12px}
+.sec-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.3rem,3vw,1.9rem);font-weight:600;
+  color:var(--ink);line-height:1.3;margin-bottom:10px}
+.sec-desc{font-size:13px;color:var(--muted);max-width:640px;margin-bottom:36px;line-height:1.85}
+hr.div{border:none;height:1px;background:var(--line);margin:0 max(16px,env(safe-area-inset-left,0px))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:680px){.grid2{grid-template-columns:1fr}}
+.finding-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}
+.finding{padding:20px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.finding-n{font-family:'Noto Serif SC',serif;font-size:1.9rem;color:var(--accent);
+  line-height:1;margin-bottom:8px;font-weight:300}
+.finding-h{font-size:13px;font-weight:600;margin-bottom:4px}
+.finding-b{font-size:12px;color:var(--muted);line-height:1.75}
+.note-box{display:flex;gap:10px;padding:12px 16px;border-radius:8px;
+  border-left:3px solid var(--gold);background:var(--gold-bg);
+  font-size:12.5px;color:var(--muted);line-height:1.75;margin-top:16px}
+.note-ic{flex-shrink:0;font-size:14px;margin-top:1px}
+.heatmap-wrap{overflow-x:auto}
+.hm-t{border-collapse:collapse;font-size:12.5px;min-width:580px;width:100%;table-layout:fixed}
+.hm-t th{padding:9px 10px;text-align:center;font-weight:500;font-size:11px;
+  color:var(--muted);border-bottom:1px solid var(--line)}
+.hm-t th.lbl{text-align:left;min-width:72px}
+.hm-t td{padding:0;text-align:center}
+.hm-cell{display:flex;align-items:center;justify-content:center;height:40px;
+  font-weight:500;font-size:12px;transition:all .2s}
+.hm-t td:first-child .hm-cell{justify-content:flex-start;padding-left:10px;
+  font-weight:600;background:transparent!important;color:var(--ink)}
+.hm-t tr:hover td:not(:first-child) .hm-cell{filter:brightness(.9)}
+.b-btn{padding:4px 13px;border-radius:999px;border:1.5px solid currentColor;
+  font-size:12px;cursor:pointer;background:transparent;font-family:inherit;
+  transition:all .18s;opacity:.45;color:inherit}
+.b-btn.on{opacity:1}
+.reveal{opacity:1}

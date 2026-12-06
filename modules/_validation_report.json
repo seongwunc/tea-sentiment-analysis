@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-04T03:13:11",
+  "contract_version": "1.1",
+  "modules": {
+    "voice": {
+      "status": "ok",
+      "tables": {
+        "doc_sentiment.csv": {
+          "rows": 67640,
+          "unique_docs": 67640
+        },
+        "aspect_lexicon.csv": {
+          "rows": 9,
+          "unique_docs": 0
+        },
+        "changepoints.csv": {
+          "rows": 0,
+          "unique_docs": 0
+        }
+      },
+      "artifacts": 4
+    },
+    "competitor": {
+      "status": "ok",
+      "tables": {},
+      "artifacts": 1
+    },
+    "needs": {
+      "status": "ok",
+      "tables": {
+        "doc_needs.csv": {
+          "rows": 399,
+          "unique_docs": 391
+        },
+        "need_topics.csv": {
+          "rows": 26,
+          "unique_docs": 0
+        },
+        "opportunity.csv": {
+          "rows": 26,
+          "unique_docs": 0
+        },
+        "new_product_ideas.csv": {
+          "rows": 3,
+          "unique_docs": 0
+        }
+      },
+      "artifacts": 2
+    },
+    "marketing": {
+      "status": "ok",
+      "tables": {
+        "events.csv": {
+          "rows": 6,
+          "unique_docs": 0
+        },
+        "event_impact.csv": {
+          "rows": 12,
+          "unique_docs": 0
+        },
+        "event_cases.csv": {
+          "rows": 20,
+          "unique_docs": 20
+        }
+      },
+      "artifacts": 1
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "items": []
+}

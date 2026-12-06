@@ -1,0 +1,18 @@
+{
+  "module": "marketing",
+  "owner": "E",
+  "status": "ready",
+  "updated_at": "2026-12-01T00:25:00",
+  "data_version": "1.0.0",
+  "rows": 6,
+  "coverage": {
+    "analyzed_docs": 73938,
+    "skipped_docs": 3122
+  },
+  "metrics": {
+    "样本内事件": 4,
+    "公开案例": 2,
+    "可回连原文": 20
+  },
+  "notes": "覆盖文档为参与匹配的消费者口径样本。事件前后 7 天日均及品牌样本份额为描述性。"
+}

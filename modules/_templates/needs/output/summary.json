@@ -1,0 +1,14 @@
+{
+  "module": "needs",
+  "owner": "D",
+  "status": "pending",
+  "updated_at": "",
+  "data_version": "1.0.0",
+  "rows": 0,
+  "coverage": {
+    "analyzed_docs": 0,
+    "skipped_docs": 0
+  },
+  "metrics": {},
+  "notes": ""
+}

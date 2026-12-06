@@ -1,0 +1,20 @@
+{
+  "module": "needs",
+  "owner": "D",
+  "updated_at": "2026-12-04",
+  "items": [
+    {
+      "title": "消费者需求洞察报告",
+      "type": "html",
+      "file": "assets/需求洞察报告.html",
+      "caption": "与其他单页一致的深绿编辑式风格，数据来自400条确认需求句",
+      "height": 4000
+    },
+    {
+      "title": "统计口径与结果",
+      "type": "markdown",
+      "file": "assets/数据口径与结果.md",
+      "caption": "字段、计算方法与结果限制"
+    }
+  ]
+}

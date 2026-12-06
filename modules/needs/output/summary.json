@@ -1,0 +1,20 @@
+{
+  "module": "needs",
+  "owner": "D",
+  "status": "ready",
+  "updated_at": "2026-12-04T03:15:55",
+  "data_version": "1.0.0",
+  "rows": {
+    "doc_needs": 399,
+    "need_topics": 26,
+    "opportunity": 26,
+    "new_product_ideas": 3
+  },
+  "coverage": {
+    "annotated_pool": 400,
+    "need_docs": 391,
+    "ratio": 0.9775
+  },
+  "metrics": {},
+  "notes": "基于400条已确认需求句。同文档同主题同类型的句子在标准表中合并。主题占比只描述本次标注样本。"
+}

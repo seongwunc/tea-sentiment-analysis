@@ -1,0 +1,504 @@
+{
+  "generated_at": "2026-11-25T09:32:09",
+  "build_version": "1.0.0",
+  "raw": {
+    "notes_rows": 2592,
+    "comments_rows": 74468,
+    "notes_file_bytes": 6955261,
+    "comments_file_bytes": 32910064
+  },
+  "output": {
+    "documents": 77060,
+    "notes": 2592,
+    "comments": 74468,
+    "low_info_docs": 1986,
+    "dup_text_docs": 8551
+  },
+  "brand_attribution": {
+    "comment:none": 741,
+    "comment:note_multi_ambiguous": 5718,
+    "comment:note_single": 63032,
+    "comment:product_inferred": 22,
+    "comment:text": 4955,
+    "note:legacy_cleaned": 59,
+    "note:legacy_multi": 222,
+    "note:legacy_single": 2227,
+    "note:none": 26,
+    "note:product_inferred": 4,
+    "note:text": 54
+  },
+  "brand_attribution_pct": {
+    "comment:none": 1.0,
+    "comment:note_multi_ambiguous": 7.68,
+    "comment:note_single": 84.64,
+    "comment:product_inferred": 0.03,
+    "comment:text": 6.65,
+    "note:legacy_cleaned": 2.28,
+    "note:legacy_multi": 8.56,
+    "note:legacy_single": 85.92,
+    "note:none": 1.0,
+    "note:product_inferred": 0.15,
+    "note:text": 2.08
+  },
+  "multi_brand": {
+    "notes_with_2plus_brands": 252,
+    "notes_pct": 9.72,
+    "comments_with_2plus_text_brands": 265,
+    "comments_pct": 0.36
+  },
+  "brand_suspect": {
+    "notes_cleaned": 58,
+    "notes_pct": 2.24,
+    "comments_cleaned": 1504,
+    "comments_pct": 2.02,
+    "product_inferred_docs": 26,
+    "rule": "仅移除无品牌语境、只作程度副词的“一点点”，原始值保留在 brands_note / brands_raw。"
+  },
+  "category_source": {
+    "note_inherited": 49836,
+    "keyword": 13349,
+    "none": 9441,
+    "product": 4402,
+    "legacy": 32
+  },
+  "coverage": {
+    "notes_with_text_brand_pct": 97.42,
+    "comments_with_text_brand_pct": 6.65,
+    "notes_with_sku_pct": 40.86,
+    "comments_with_sku_pct": 4.49,
+    "notes_with_category_pct": 86.81,
+    "comments_with_category_pct": 87.78,
+    "comments_with_city_pct": 99.39,
+    "time_missing_pct": 0.0
+  },
+  "time": {
+    "first_month": "2025-01",
+    "last_month": "2026-11",
+    "months": 23,
+    "top3_months_share_pct": 54.77
+  },
+  "dup_text": {
+    "unique_texts_comments": 66783,
+    "docs_in_dup_groups": 8551
+  },
+  "brand_summary": [
+    {
+      "brand": "喜茶",
+      "docs": 15109,
+      "notes": 476,
+      "comments": 14633,
+      "valid_docs": 13422,
+      "users": 10404,
+      "first_month": "2025-02",
+      "last_month": "2026-11",
+      "likes_sum": 527109,
+      "likes_median_nonzero": 3,
+      "avg_text_len": 26.2
+    },
+    {
+      "brand": "蜜雪冰城",
+      "docs": 15839,
+      "notes": 586,
+      "comments": 15253,
+      "valid_docs": 14264,
+      "users": 11146,
+      "first_month": "2025-03",
+      "last_month": "2026-11",
+      "likes_sum": 794598,
+      "likes_median_nonzero": 3,
+      "avg_text_len": 27.2
+    },
+    {
+      "brand": "霸王茶姬",
+      "docs": 12761,
+      "notes": 563,
+      "comments": 12198,
+      "valid_docs": 11065,
+      "users": 8377,
+      "first_month": "2025-03",
+      "last_month": "2026-11",
+      "likes_sum": 191950,
+      "likes_median_nonzero": 2,
+      "avg_text_len": 26.2
+    },
+    {
+      "brand": "茉莉奶白",
+      "docs": 12634,
+      "notes": 453,
+      "comments": 12181,
+      "valid_docs": 10797,
+      "users": 9090,
+      "first_month": "2025-01",
+      "last_month": "2026-11",
+      "likes_sum": 304165,
+      "likes_median_nonzero": 2,
+      "avg_text_len": 23.4
+    },
+    {
+      "brand": "一点点",
+      "docs": 19950,
+      "notes": 488,
+      "comments": 19462,
+      "valid_docs": 17487,
+      "users": 13290,
+      "first_month": "2025-03",
+      "last_month": "2026-11",
+      "likes_sum": 1287518,
+      "likes_median_nonzero": 3,
+      "avg_text_len": 23.7
+    }
+  ],
+  "month_coverage": [
+    {
+      "month": "2025-01",
+      "notes": 1,
+      "comments": 4,
+      "docs": 5,
+      "valid_docs": 5,
+      "share_of_all_docs_pct": 0.01,
+      "active_days": 1,
+      "top_brand": "茉莉奶白",
+      "top_brand_share_pct": 100.0
+    },
+    {
+      "month": "2025-02",
+      "notes": 2,
+      "comments": 1,
+      "docs": 3,
+      "valid_docs": 3,
+      "share_of_all_docs_pct": 0.0,
+      "active_days": 2,
+      "top_brand": "喜茶",
+      "top_brand_share_pct": 66.67
+    },
+    {
+      "month": "2025-03",
+      "notes": 3,
+      "comments": 45,
+      "docs": 48,
+      "valid_docs": 38,
+      "share_of_all_docs_pct": 0.06,
+      "active_days": 8,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 56.25
+    },
+    {
+      "month": "2025-04",
+      "notes": 4,
+      "comments": 84,
+      "docs": 88,
+      "valid_docs": 84,
+      "share_of_all_docs_pct": 0.11,
+      "active_days": 24,
+      "top_brand": "蜜雪冰城",
+      "top_brand_share_pct": 82.95
+    },
+    {
+      "month": "2025-05",
+      "notes": 9,
+      "comments": 594,
+      "docs": 603,
+      "valid_docs": 546,
+      "share_of_all_docs_pct": 0.78,
+      "active_days": 31,
+      "top_brand": "茉莉奶白",
+      "top_brand_share_pct": 65.84
+    },
+    {
+      "month": "2025-06",
+      "notes": 2,
+      "comments": 155,
+      "docs": 157,
+      "valid_docs": 132,
+      "share_of_all_docs_pct": 0.2,
+      "active_days": 29,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 45.86
+    },
+    {
+      "month": "2025-07",
+      "notes": 13,
+      "comments": 516,
+      "docs": 529,
+      "valid_docs": 452,
+      "share_of_all_docs_pct": 0.69,
+      "active_days": 31,
+      "top_brand": "蜜雪冰城",
+      "top_brand_share_pct": 39.32
+    },
+    {
+      "month": "2025-08",
+      "notes": 19,
+      "comments": 871,
+      "docs": 890,
+      "valid_docs": 776,
+      "share_of_all_docs_pct": 1.15,
+      "active_days": 31,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 42.92
+    },
+    {
+      "month": "2025-09",
+      "notes": 6,
+      "comments": 282,
+      "docs": 288,
+      "valid_docs": 245,
+      "share_of_all_docs_pct": 0.37,
+      "active_days": 30,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 67.01
+    },
+    {
+      "month": "2025-10",
+      "notes": 11,
+      "comments": 460,
+      "docs": 471,
+      "valid_docs": 426,
+      "share_of_all_docs_pct": 0.61,
+      "active_days": 31,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 40.34
+    },
+    {
+      "month": "2025-11",
+      "notes": 31,
+      "comments": 822,
+      "docs": 853,
+      "valid_docs": 730,
+      "share_of_all_docs_pct": 1.11,
+      "active_days": 30,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 60.84
+    },
+    {
+      "month": "2025-12",
+      "notes": 58,
+      "comments": 1971,
+      "docs": 2029,
+      "valid_docs": 1768,
+      "share_of_all_docs_pct": 2.63,
+      "active_days": 31,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 42.58
+    },
+    {
+      "month": "2026-01",
+      "notes": 68,
+      "comments": 2186,
+      "docs": 2254,
+      "valid_docs": 1925,
+      "share_of_all_docs_pct": 2.92,
+      "active_days": 31,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 42.99
+    },
+    {
+      "month": "2026-02",
+      "notes": 64,
+      "comments": 2776,
+      "docs": 2840,
+      "valid_docs": 2603,
+      "share_of_all_docs_pct": 3.69,
+      "active_days": 28,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 40.7
+    },
+    {
+      "month": "2026-03",
+      "notes": 60,
+      "comments": 2294,
+      "docs": 2354,
+      "valid_docs": 2133,
+      "share_of_all_docs_pct": 3.05,
+      "active_days": 31,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 32.84
+    },
+    {
+      "month": "2026-04",
+      "notes": 82,
+      "comments": 2456,
+      "docs": 2538,
+      "valid_docs": 2220,
+      "share_of_all_docs_pct": 3.29,
+      "active_days": 30,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 41.57
+    },
+    {
+      "month": "2026-05",
+      "notes": 95,
+      "comments": 2852,
+      "docs": 2947,
+      "valid_docs": 2631,
+      "share_of_all_docs_pct": 3.82,
+      "active_days": 31,
+      "top_brand": "蜜雪冰城",
+      "top_brand_share_pct": 27.52
+    },
+    {
+      "month": "2026-06",
+      "notes": 122,
+      "comments": 3951,
+      "docs": 4073,
+      "valid_docs": 3616,
+      "share_of_all_docs_pct": 5.29,
+      "active_days": 30,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 33.98
+    },
+    {
+      "month": "2026-07",
+      "notes": 182,
+      "comments": 5393,
+      "docs": 5575,
+      "valid_docs": 5054,
+      "share_of_all_docs_pct": 7.23,
+      "active_days": 31,
+      "top_brand": "蜜雪冰城",
+      "top_brand_share_pct": 31.21
+    },
+    {
+      "month": "2026-08",
+      "notes": 200,
+      "comments": 6183,
+      "docs": 6383,
+      "valid_docs": 5739,
+      "share_of_all_docs_pct": 8.28,
+      "active_days": 31,
+      "top_brand": "一点点",
+      "top_brand_share_pct": 28.37
+    },
+    {
+      "month": "2026-09",
+      "notes": 199,
+      "comments": 6106,
+      "docs": 6305,
+      "valid_docs": 5688,
+      "share_of_all_docs_pct": 8.18,
+      "active_days": 30,
+      "top_brand": "蜜雪冰城",
+      "top_brand_share_pct": 29.71
+    },
+    {
+      "month": "2026-10",
+      "notes": 407,
+      "comments": 12302,
+      "docs": 12709,
+      "valid_docs": 11333,
+      "share_of_all_docs_pct": 16.49,
+      "active_days": 31,
+      "top_brand": "喜茶",
+      "top_brand_share_pct": 24.03
+    },
+    {
+      "month": "2026-11",
+      "notes": 953,
+      "comments": 22164,
+      "docs": 23117,
+      "valid_docs": 19492,
+      "share_of_all_docs_pct": 30.0,
+      "active_days": 22,
+      "top_brand": "霸王茶姬",
+      "top_brand_share_pct": 30.16
+    },
+    {
+      "month": "未知",
+      "notes": 1,
+      "comments": 0,
+      "docs": 1,
+      "valid_docs": 1,
+      "share_of_all_docs_pct": 0.0,
+      "active_days": 0,
+      "top_brand": "未归属",
+      "top_brand_share_pct": 100.0
+    }
+  ],
+  "brand_comention": [
+    {
+      "brand_a": "喜茶",
+      "brand_b": "蜜雪冰城",
+      "note_docs": 86,
+      "comment_docs": 38,
+      "total_docs": 124
+    },
+    {
+      "brand_a": "喜茶",
+      "brand_b": "霸王茶姬",
+      "note_docs": 84,
+      "comment_docs": 51,
+      "total_docs": 135
+    },
+    {
+      "brand_a": "喜茶",
+      "brand_b": "茉莉奶白",
+      "note_docs": 63,
+      "comment_docs": 47,
+      "total_docs": 110
+    },
+    {
+      "brand_a": "喜茶",
+      "brand_b": "一点点",
+      "note_docs": 83,
+      "comment_docs": 37,
+      "total_docs": 120
+    },
+    {
+      "brand_a": "蜜雪冰城",
+      "brand_b": "霸王茶姬",
+      "note_docs": 58,
+      "comment_docs": 24,
+      "total_docs": 82
+    },
+    {
+      "brand_a": "蜜雪冰城",
+      "brand_b": "茉莉奶白",
+      "note_docs": 33,
+      "comment_docs": 18,
+      "total_docs": 51
+    },
+    {
+      "brand_a": "蜜雪冰城",
+      "brand_b": "一点点",
+      "note_docs": 34,
+      "comment_docs": 17,
+      "total_docs": 51
+    },
+    {
+      "brand_a": "霸王茶姬",
+      "brand_b": "茉莉奶白",
+      "note_docs": 56,
+      "comment_docs": 69,
+      "total_docs": 125
+    },
+    {
+      "brand_a": "霸王茶姬",
+      "brand_b": "一点点",
+      "note_docs": 38,
+      "comment_docs": 27,
+      "total_docs": 65
+    },
+    {
+      "brand_a": "茉莉奶白",
+      "brand_b": "一点点",
+      "note_docs": 25,
+      "comment_docs": 16,
+      "total_docs": 41
+    }
+  ],
+  "dictionary": {
+    "brands": 5,
+    "products": 55,
+    "categories": 4
+  },
+  "caveats": [
+    "时间覆盖高度偏斜：2026-10/11 占全部文档的很大比例，早期月份样本极少，跨年趋势和变点结论需谨慎。",
+    "评论级品牌字段约九成为空，品牌主要来自“文本别名识别 + 笔记品牌继承”，继承来源已在 brand_attribution 标注。",
+    "“一点点”存在程度副词用法；brand_suspect=1 的文档表示原始品牌标注里含有被规则移除的副词误判，brands_note/brands_raw 保留原值供审计。",
+    "评论级产品（SKU）识别覆盖率低，产品级分析应以笔记为观察单位或结合 note_title。",
+    "品类按“SKU 产品映射 > 关键词 > 原始标注 > 笔记继承”的优先级单选来源，避免同一产品被多标；categories_legacy 保留原始标注。",
+    "“一点点”存在程度副词用法，已用上下文规则过滤，仍建议在标注评估中重点检查其精确率。",
+    "likes 原值含“万/w”单位，已数值化；无法解析的保留为空。",
+    "IP 属地是省级/地区级，不等于城市；city 字段仅作地域粗分。"
+  ]
+}

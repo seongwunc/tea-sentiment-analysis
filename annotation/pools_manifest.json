@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-11-25T09:36:40",
+  "seed": 2026,
+  "source": "dataset\\processed\\documents.csv",
+  "filters": "is_low_info=0, is_dup_text=0, brand_primary in 品牌池",
+  "pools": {
+    "sentiment": {
+      "file": "sentiment_pool_1000.csv",
+      "candidates": 1000,
+      "annotation_target": 800,
+      "by_brand": {
+        "喜茶": 200,
+        "蜜雪冰城": 200,
+        "霸王茶姬": 200,
+        "茉莉奶白": 200,
+        "一点点": 200
+      },
+      "by_type": {
+        "note": 150,
+        "comment": 850
+      },
+      "note": "B 从中选 800 条，标签见 annotation/标注说明.md"
+    },
+    "comparison": {
+      "file": "comparison_pool_500.csv",
+      "candidates": 500,
+      "annotation_target": 300,
+      "by_brand": {
+        "喜茶": 100,
+        "蜜雪冰城": 100,
+        "霸王茶姬": 100,
+        "茉莉奶白": 100,
+        "一点点": 100
+      },
+      "by_type": {
+        "note": 200,
+        "comment": 300
+      },
+      "note": "C 从中选 300 条比较句"
+    },
+    "need": {
+      "file": "need_pool_600.csv",
+      "candidates": 600,
+      "annotation_target": 400,
+      "by_brand": {
+        "喜茶": 120,
+        "蜜雪冰城": 120,
+        "霸王茶姬": 120,
+        "茉莉奶白": 120,
+        "一点点": 120
+      },
+      "by_type": {
+        "note": 150,
+        "comment": 450
+      },
+      "note": "D 从中选 400 条需求句"
+    }
+  }
+}

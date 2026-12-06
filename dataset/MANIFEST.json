@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-11-25T09:32:10",
+  "build_version": "1.0.0",
+  "script": "scripts\\build_dataset.py",
+  "inputs": [
+    {
+      "path": "notes.csv",
+      "bytes": 6955261,
+      "sha256": "51d3b2cc0cfbd8feff2730671b6b9b078c592df9b62b7a3e649f09134302d967"
+    },
+    {
+      "path": "comments.csv",
+      "bytes": 32910064,
+      "sha256": "1b6c2f1a5ddac37263aca492e1b77c1a78a0c396e8ee670d81cac838ed1fdf0c"
+    }
+  ],
+  "dictionaries": [
+    {
+      "path": "dictionary\\brands.csv",
+      "bytes": 335
+    },
+    {
+      "path": "dictionary\\categories.csv",
+      "bytes": 654
+    },
+    {
+      "path": "dictionary\\products.csv",
+      "bytes": 3272
+    }
+  ],
+  "outputs": [
+    {
+      "path": "processed\\notes.csv",
+      "bytes": 3892812
+    },
+    {
+      "path": "processed\\comments.csv",
+      "bytes": 35991749
+    },
+    {
+      "path": "processed\\documents.csv",
+      "bytes": 39884050
+    },
+    {
+      "path": "processed\\data_quality.json",
+      "bytes": 13103
+    },
+    {
+      "path": "stats\\brand_summary.csv",
+      "bytes": 458
+    },
+    {
+      "path": "stats\\brand_month.csv",
+      "bytes": 3704
+    },
+    {
+      "path": "stats\\brand_category.csv",
+      "bytes": 1183
+    },
+    {
+      "path": "stats\\brand_product.csv",
+      "bytes": 9596
+    },
+    {
+      "path": "stats\\brand_mentions.csv",
+      "bytes": 266
+    },
+    {
+      "path": "stats\\product_summary.csv",
+      "bytes": 2988
+    },
+    {
+      "path": "stats\\month_coverage.csv",
+      "bytes": 1258
+    },
+    {
+      "path": "stats\\brand_comention.csv",
+      "bytes": 372
+    },
+    {
+      "path": "eval\\recognition_sample_300.csv",
+      "bytes": 91027
+    }
+  ]
+}

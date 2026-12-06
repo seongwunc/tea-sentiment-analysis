@@ -1,0 +1,14 @@
+{
+  "module": "competitor",
+  "owner": "C",
+  "updated_at": "2026-12-02",
+  "items": [
+    {
+      "title": "茶饮品牌竞品分析（交互单页）",
+      "type": "html",
+      "file": "assets/competitor_report.html",
+      "caption": "单页自包含报告：品牌/产品对比、口碑证据、替代关系与推荐。页面内可切换品牌与维度，离线可用。",
+      "height": 1200
+    }
+  ]
+}
