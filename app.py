@@ -2622,6 +2622,26 @@ def _report_from_current_filters() -> str:
     )
 
 
+# ---- AI 解读层（只做表达，不参与挖掘）------------------------------------
+# 缓存键用报告正文的哈希：筛选变了 -> 报告变 -> 解读自动失效，不重复扣钱。
+def _ai_insight_for(report_md: str) -> dict:
+    import hashlib
+
+    cache = st.session_state.setdefault("_ai_insight_cache", {})
+    key = hashlib.md5(report_md.encode("utf-8")).hexdigest()
+    if key in cache:
+        return cache[key]
+    evidence = ai_insight.build_evidence_block(docs_sel, main_brand, sent)
+    result = ai_insight.generate_insight(report_md, evidence)
+    if result.get("ok"):
+        cache[key] = result
+        # 只保留最近 5 条，避免无限增长
+        if len(cache) > 5:
+            for old in list(cache)[:-5]:
+                cache.pop(old, None)
+    return result
+
+
 flash = st.session_state.pop("_report_flash", None)
 if flash:
     st.toast(flash, icon=":material/check_circle:")
@@ -2647,6 +2667,44 @@ with bar_right:
             )
             with st.popover("预览", icon=":material/visibility:"):
                 st.markdown(report_md)
+            with st.popover("AI 解读", icon=":material/auto_awesome:"):
+                st.caption(
+                    "挖掘由本系统完成，AI 只把已算好的指标翻译成决策建议；"
+                    "每条结论都标注依据，不编造数字。"
+                )
+                if ai_insight.is_configured():
+                    if st.button(
+                        "生成解读" if not st.session_state.get("_ai_insight_md") else "重新解读",
+                        icon=":material/auto_awesome:",
+                        type="tertiary",
+                        use_container_width=True,
+                        key="gen_ai_insight",
+                        help="调用 DeepSeek 生成决策简报（约一分钱）",
+                    ):
+                        st.session_state.pop("_ai_insight_error", None)
+                        with st.spinner("正在生成决策解读…"):
+                            result = _ai_insight_for(report_md)
+                        if result.get("ok"):
+                            st.session_state["_ai_insight_md"] = result["text"]
+                        else:
+                            st.session_state["_ai_insight_error"] = result.get("error", "未知错误")
+                else:
+                    st.info("未配置 API Key，AI 解读不可用；报告功能不受影响。")
+
+                ai_md = st.session_state.get("_ai_insight_md")
+                if ai_md:
+                    st.divider()
+                    st.markdown(ai_md)
+                    st.download_button(
+                        "下载解读 .md",
+                        data=(report_md + "\n\n---\n\n" + ai_md).encode("utf-8"),
+                        file_name=f"舆情报告_含AI解读_{main_brand}_{date_range[1]}.md",
+                        mime="text/markdown",
+                        icon=":material/download:",
+                        help="下载「原报告 + AI 解读」合并版",
+                    )
+                elif st.session_state.get("_ai_insight_error"):
+                    st.warning(st.session_state["_ai_insight_error"])
             if st.button(
                 "重新生成",
                 type="tertiary",
@@ -2667,69 +2725,6 @@ with bar_right:
             st.session_state["report_md"] = _report_from_current_filters()
             st.session_state["_report_flash"] = "报告已生成"
             st.rerun()
-
-# ---- AI 解读层（只做表达，不参与挖掘）------------------------------------
-# 缓存键用报告正文的哈希：筛选变了 -> 报告变 -> 解读自动失效，不重复扣钱。
-def _ai_insight_for(report_md: str) -> dict:
-    import hashlib
-
-    cache = st.session_state.setdefault("_ai_insight_cache", {})
-    key = hashlib.md5(report_md.encode("utf-8")).hexdigest()
-    if key in cache:
-        return cache[key]
-    evidence = ai_insight.build_evidence_block(docs_sel, main_brand, sent)
-    result = ai_insight.generate_insight(report_md, evidence)
-    if result.get("ok"):
-        cache[key] = result
-        # 只保留最近 5 条，避免无限增长
-        if len(cache) > 5:
-            for old in list(cache)[:-5]:
-                cache.pop(old, None)
-    return result
-
-
-if report_md:
-    st.divider()
-    ai_col_left, ai_col_right = st.columns([3.2, 1.8], vertical_alignment="center")
-    with ai_col_left:
-        st.markdown("#### 决策解读 · AI")
-        st.caption(
-            "挖掘由本系统完成，AI 只把已算好的指标翻译成决策建议；"
-            "每条结论都标注依据，不编造数字。"
-        )
-    with ai_col_right:
-        if ai_insight.is_configured():
-            if st.button(
-                "生成解读" if not st.session_state.get("_ai_insight_md") else "重新解读",
-                icon=":material/auto_awesome:",
-                type="tertiary",
-                use_container_width=True,
-                key="gen_ai_insight",
-                help="调用 DeepSeek 生成决策简报（约一分钱）",
-            ):
-                st.session_state.pop("_ai_insight_error", None)
-                with st.spinner("正在生成决策解读…"):
-                    result = _ai_insight_for(report_md)
-                if result.get("ok"):
-                    st.session_state["_ai_insight_md"] = result["text"]
-                else:
-                    st.session_state["_ai_insight_error"] = result.get("error", "未知错误")
-        else:
-            st.info("未配置 API Key，AI 解读不可用；上方报告不受影响。")
-
-    ai_md = st.session_state.get("_ai_insight_md")
-    if ai_md:
-        st.markdown(ai_md)
-        st.download_button(
-            "下载解读 .md",
-            data=(report_md + "\n\n---\n\n" + ai_md).encode("utf-8"),
-            file_name=f"舆情报告_含AI解读_{main_brand}_{date_range[1]}.md",
-            mime="text/markdown",
-            icon=":material/download:",
-            help="下载「原报告 + AI 解读」合并版",
-        )
-    elif st.session_state.get("_ai_insight_error"):
-        st.warning(st.session_state["_ai_insight_error"])
 
 tab_voice, tab_comp, tab_needs, tab_marketing = st.tabs(
     [
