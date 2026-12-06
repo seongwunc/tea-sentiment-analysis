@@ -39,7 +39,7 @@
 .
 ├── app.py                         Streamlit 看板入口
 ├── requirements.txt
-├── notes.csv / comments.csv       原始数据（只读，不入库）
+├── notes.csv / comments.csv       原始数据（只读，随仓库附带）
 ├── dataset/
 │   ├── README.md                  ★字段说明、口径、已知限制
 │   ├── processed/documents.csv    ★统一分析单元
@@ -74,28 +74,33 @@
 
 ---
 
-## 3. 快速开始
+## 3. 快速开始（开箱即用）
+
+仓库已附带运行所需的**全部数据与配置**（数据底座 `documents.csv`、原始素材、
+各模块成果表、以及 AI 解读用的 DeepSeek key）。clone 后无需重建数据，两步即可启动：
 
 ```bash
 # 1) 安装依赖（Python 3.10+）
 python -m pip install -r requirements.txt
 
-# 2) 重建数据底座（约 1–2 分钟；raw 文件只读）
-python -I scripts/build_dataset.py
-
-# 3) 从竞品 HTML 重建比较句/品牌观点契约表（供报告与 AI 解读引用）
-python -I scripts/extract_competitor_csv.py
-
-# 4) 启动看板
+# 2) 启动看板
 streamlit run app.py
 ```
 
-> 第 3 步会把竞品模块自包含 HTML 里内嵌的数据提取成 `modules/competitor/output/` 下的
-> `comparison_pairs.csv`、`substitution_edges.csv`、`brand_opinions.csv`。这三个表是
-> 一键报告里"竞品比较句证据"和"口碑原文证据"的数据源；仓库已附带生成好的版本，
-> 若重新跑了竞品模块 HTML，需重新执行此脚本保持一致。
+浏览器打开 `http://localhost:8501`。顶部切换主品牌 / 竞品 / 时间范围后，
+点「生成报告」出报告，点工具条「AI 解读」出决策摘要（置顶写回报告）。
 
-浏览器打开 `http://localhost:8501`。
+> **数据与 key 的完整性**：`dataset/processed/documents.csv`（看板主数据）、
+> `notes.csv` + `comments.csv`（原始素材）均已入库，因此 `streamlit run app.py`
+> 可直接运行；`modules/` 下四个模块的成果表也已附带。
+>
+> **AI 解读配置**：`.streamlit/secrets.toml` 内已填好 DeepSeek key，
+> clone 后「AI 解读」按钮即可直接使用。若 key 失效或想用自己的，改该文件里的
+> `api_key`，或设置环境变量 `DEEPSEEK_API_KEY` 覆盖。没有 key 时报告功能照常，
+> 只是解读区提示未配置。
+>
+> ⚠️ **安全提示**：本仓库为课程作业交付用途，按演示需要把 key 明文随仓库提供，
+> 请勿在正式项目或公开长期服务中这样做；提交到公开平台前请确认 key 额度与用途。
 
 其他常用命令：
 
@@ -111,6 +116,13 @@ python -I scripts/init_module_templates.py
 
 # 校验各模块交付
 python -I scripts/validate_module_output.py
+
+# 可选：从原始素材重建数据底座（已随仓库附带，仅在需要重新生成时执行）
+python -I scripts/build_dataset.py
+
+# 可选：从竞品 HTML 重建比较句/品牌观点契约表
+# （已随仓库附带，仅在重跑竞品模块 HTML 后需保持同步时执行）
+python -I scripts/extract_competitor_csv.py
 ```
 
 ---

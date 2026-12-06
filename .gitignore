@@ -1,13 +1,16 @@
-# ===== 密钥与本地配置，切勿提交 =====
-.streamlit/secrets.toml
+# ===== 密钥与本地配置 =====
+# 注意：本项目按课程作业交付要求，特意随仓库附带 .streamlit/secrets.toml（含 DeepSeek key），
+# 以便 reviewer clone 后即可直接体验 AI 解读。请勿在正式项目中效仿；正式项目应用环境变量注入。
 .env
 *.key
 *.pem
 
-# ===== 原始数据与大文件（体积大 / 可从原始素材重建）=====
-notes.csv
-comments.csv
-dataset/processed/*.csv
+# ===== 大文件：processed 下的中间产物不入库 =====
+# documents.csv 是看板启动必需的主数据底座，特意保留；
+# notes.csv / comments.csv 原始素材也保留以支持 build_dataset.py 重建；
+# processed 下的 notes/comments 属于可重建的中间副本，不入库。
+dataset/processed/notes.csv
+dataset/processed/comments.csv
 
 # ===== 虚拟环境与缓存 =====
 .venv/
