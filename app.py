@@ -2295,35 +2295,32 @@ def recommend_competitors(main: str, pairs, comention, brand_summary):
 # 报告
 # ---------------------------------------------------------------------------
 
-def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs, needs_bundle, events_bundle, quality, benchmarks):
+def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs, needs_bundle, events_bundle, quality, benchmarks, insight_md=None):
     lines = [
-        "# 新茶饮品牌舆情监测与竞品洞察报告",
+        f"# {main}舆情决策简报",
         "",
         f"- 生成时间：{pd.Timestamp.now().strftime('%Y-%m-%d %H:%M')}",
-        f"- 主品牌：{main}",
-        f"- 竞品：{'、'.join(comps) if comps else '无'}",
+        f"- 分析对象：{main}（主品牌）",
+        f"- 对比竞品：{'、'.join(comps) if comps else '无'}",
         f"- 时间范围：{date_range[0]} 至 {date_range[1]}" if date_range and len(date_range) == 2 else "- 时间范围：全部",
         f"- 品类：{'、'.join(categories) if categories else '全部'}",
         f"- 有效文档口径：{'是' if ctx['valid_only'] else '否'}；文档类型：{ctx['doc_type']}",
         "",
-        "## 一、数据覆盖",
-        "",
-        f"- 筛选后文档：{len(docs_sel):,} 条（笔记 {(docs_sel['doc_type'] == 'note').sum():,}，评论 {(docs_sel['doc_type'] == 'comment').sum():,}）",
-        f"- 覆盖月份：{docs_sel['month'].min()} 至 {docs_sel['month'].max()}",
-        f"- 主品牌文档：{(docs_sel['brand_primary'] == main).sum():,} 条",
-        "",
     ]
 
-    if quality:
-        top = quality.get("time", {}).get("top3_months_share_pct")
-        if top:
-            lines += [
-                "> 注意：原始数据时间高度偏斜，最近三个月占 "
-                f"{top}%，趋势解读需按月归一。",
-                "",
-            ]
+    if insight_md:
+        lines += [
+            "## 决策摘要",
+            "",
+            insight_md.strip(),
+            "",
+            "---",
+            "",
+            "以下为支撑上述结论的确定性数据，由本系统计算，未经 AI 改写。",
+            "",
+        ]
 
-    lines += ["## 二、口碑总览", ""]
+    lines += ["## 一、口碑总览", ""]
     main_df = docs_sel[docs_sel["brand_primary"] == main]
     g = monthly_counts(main_df)
     if not g.empty:
@@ -2360,7 +2357,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 情感模块尚未交付，暂无正负面比例与方面雷达。")
     lines.append("")
 
-    lines += ["## 三、竞品对比", ""]
+    lines += ["## 二、竞品对比", ""]
     comp_df = docs_sel[docs_sel["brand_primary"].isin([main] + comps)]
     vol = comp_df.groupby("brand_primary").size().sort_values(ascending=False)
     if not vol.empty:
@@ -2381,7 +2378,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 竞品模块尚未交付，暂无比较句与替代网络。")
     lines.append("")
 
-    lines += ["## 四、需求洞察", ""]
+    lines += ["## 三、需求洞察", ""]
     doc_needs, topics, opportunity, ideas = needs_bundle
     if doc_needs is not None and topics is not None and not doc_needs.empty:
         dn = doc_needs[doc_needs["doc_id"].isin(main_df["doc_id"])]
@@ -2403,7 +2400,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 需求模块尚未交付，暂无主题与机会图。")
     lines.append("")
 
-    lines += ["## 五、营销分析", ""]
+    lines += ["## 四、营销分析", ""]
     events, impact, cases = events_bundle
     if events is not None and not events.empty:
         ev = events[events["brand"].isin([main] + comps)]
@@ -2419,7 +2416,23 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 营销模块尚未交付，暂无事件时间线与前后对比。")
     lines.append("")
 
-    lines += ["## 六、模型评测", ""]
+    lines += [
+        "## 附录 A｜数据覆盖与口径",
+        "",
+        f"- 筛选后文档：{len(docs_sel):,} 条（笔记 {(docs_sel['doc_type'] == 'note').sum():,}，评论 {(docs_sel['doc_type'] == 'comment').sum():,}）",
+        f"- 覆盖月份：{docs_sel['month'].min()} 至 {docs_sel['month'].max()}",
+        f"- 主品牌文档：{(docs_sel['brand_primary'] == main).sum():,} 条",
+        "",
+    ]
+    if quality:
+        top = quality.get("time", {}).get("top3_months_share_pct")
+        if top:
+            lines += [
+                f"> 注意：原始数据时间高度偏斜，最近三个月占 {top}%，趋势解读需按月归一。",
+                "",
+            ]
+
+    lines += ["## 附录 B｜模型评测", ""]
     for name, data in benchmarks.items():
         if not data:
             continue
@@ -2432,7 +2445,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
     lines.append("")
 
     lines += [
-        "## 七、数据限制",
+        "## 附录 C｜数据限制",
         "",
         "1. 原始数据时间偏斜，最近三个月占比高，趋势与环比需谨慎。",
         "2. 评论仅约 6.65% 显式提及品牌，多数品牌归属来自所属笔记继承。",
@@ -2605,12 +2618,13 @@ report_scope = (
 )
 if st.session_state.get("_report_scope") != report_scope:
     st.session_state.pop("report_md", None)
+    st.session_state.pop("report_final_md", None)
     st.session_state.pop("_ai_insight_md", None)
     st.session_state.pop("_ai_insight_error", None)
     st.session_state["_report_scope"] = report_scope
 
 
-def _report_from_current_filters() -> str:
+def _report_from_current_filters(insight_md=None) -> str:
     benchmarks = {}
     for module, label in (("voice", "情感"), ("competitor", "比较句"), ("needs", "需求"), ("marketing", "营销")):
         benchmarks[label] = optional_json(f"modules/{module}/output/benchmark.json")
@@ -2618,7 +2632,7 @@ def _report_from_current_filters() -> str:
         {"valid_only": valid_only, "doc_type": doc_type},
         docs_sel, main_brand, competitors, date_range, categories,
         sent, pairs, (doc_needs, need_topics, opportunity, ideas),
-        (events, impact, cases), quality, benchmarks,
+        (events, impact, cases), quality, benchmarks, insight_md=insight_md,
     )
 
 
@@ -2632,7 +2646,7 @@ def _ai_insight_for(report_md: str) -> dict:
     if key in cache:
         return cache[key]
     evidence = ai_insight.build_evidence_block(docs_sel, main_brand, sent)
-    result = ai_insight.generate_insight(report_md, evidence)
+    result = ai_insight.generate_insight(report_md, evidence, main_brand, competitors)
     if result.get("ok"):
         cache[key] = result
         # 只保留最近 5 条，避免无限增长
@@ -2655,18 +2669,19 @@ with bar_left:
 with bar_right:
     with st.container(horizontal=True, horizontal_alignment="right", vertical_alignment="center"):
         report_md = st.session_state.get("report_md")
+        final_md = st.session_state.get("report_final_md") or report_md
         if report_md:
             st.download_button(
                 "下载 .md",
-                data=report_md.encode("utf-8"),
-                file_name=f"舆情报告_{main_brand}_{date_range[1]}.md",
+                data=final_md.encode("utf-8"),
+                file_name=f"{main_brand}舆情决策简报_{date_range[1]}.md",
                 mime="text/markdown",
                 type="primary",
                 icon=":material/download:",
-                help="下载当前筛选范围的 Markdown 报告",
+                help="下载报告（含 AI 决策摘要，如已生成）",
             )
             with st.popover("预览", icon=":material/visibility:"):
-                st.markdown(report_md)
+                st.markdown(final_md)
             with st.popover("AI 解读", icon=":material/auto_awesome:"):
                 st.caption(
                     "挖掘由本系统完成，AI 只把已算好的指标翻译成决策建议；"
@@ -2686,6 +2701,7 @@ with bar_right:
                             result = _ai_insight_for(report_md)
                         if result.get("ok"):
                             st.session_state["_ai_insight_md"] = result["text"]
+                            st.session_state["report_final_md"] = _report_from_current_filters(insight_md=result["text"])
                         else:
                             st.session_state["_ai_insight_error"] = result.get("error", "未知错误")
                 else:
@@ -2694,15 +2710,8 @@ with bar_right:
                 ai_md = st.session_state.get("_ai_insight_md")
                 if ai_md:
                     st.divider()
+                    st.caption("已作为「决策摘要」置顶写入报告，点上方「预览」或「下载 .md」查看/导出完整版。")
                     st.markdown(ai_md)
-                    st.download_button(
-                        "下载解读 .md",
-                        data=(report_md + "\n\n---\n\n" + ai_md).encode("utf-8"),
-                        file_name=f"舆情报告_含AI解读_{main_brand}_{date_range[1]}.md",
-                        mime="text/markdown",
-                        icon=":material/download:",
-                        help="下载「原报告 + AI 解读」合并版",
-                    )
                 elif st.session_state.get("_ai_insight_error"):
                     st.warning(st.session_state["_ai_insight_error"])
             if st.button(
@@ -2713,7 +2722,9 @@ with bar_right:
                 help="按当前筛选重新生成报告",
             ):
                 st.session_state["report_md"] = _report_from_current_filters()
-                st.session_state["_report_flash"] = "报告已重新生成"
+                st.session_state.pop("report_final_md", None)
+                st.session_state.pop("_ai_insight_md", None)
+                st.session_state["_report_flash"] = "报告已重新生成，请重新生成决策摘要"
                 st.rerun()
         elif st.button(
             "生成报告",
@@ -2723,6 +2734,8 @@ with bar_right:
             help="按当前筛选范围生成 Markdown 报告",
         ):
             st.session_state["report_md"] = _report_from_current_filters()
+            st.session_state.pop("report_final_md", None)
+            st.session_state.pop("_ai_insight_md", None)
             st.session_state["_report_flash"] = "报告已生成"
             st.rerun()
 
