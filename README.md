@@ -83,9 +83,17 @@ python -m pip install -r requirements.txt
 # 2) 重建数据底座（约 1–2 分钟；raw 文件只读）
 python -I scripts/build_dataset.py
 
-# 3) 启动看板
+# 3) 从竞品 HTML 重建比较句/品牌观点契约表（供报告与 AI 解读引用）
+python -I scripts/extract_competitor_csv.py
+
+# 4) 启动看板
 streamlit run app.py
 ```
+
+> 第 3 步会把竞品模块自包含 HTML 里内嵌的数据提取成 `modules/competitor/output/` 下的
+> `comparison_pairs.csv`、`substitution_edges.csv`、`brand_opinions.csv`。这三个表是
+> 一键报告里"竞品比较句证据"和"口碑原文证据"的数据源；仓库已附带生成好的版本，
+> 若重新跑了竞品模块 HTML，需重新执行此脚本保持一致。
 
 浏览器打开 `http://localhost:8501`。
 

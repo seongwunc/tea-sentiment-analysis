@@ -2295,7 +2295,8 @@ def recommend_competitors(main: str, pairs, comention, brand_summary):
 # 报告
 # ---------------------------------------------------------------------------
 
-def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs, needs_bundle, events_bundle, quality, benchmarks, insight_md=None):
+def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs, needs_bundle, events_bundle, quality, benchmarks, insight_md=None,
+                 aspect_net=None, brand_opinions=None):
     lines = [
         f"# {main}舆情决策简报",
         "",
@@ -2329,9 +2330,11 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
             f"- 主品牌声量：{len(main_df):,} 条；峰值月份 {peak['month']}（{int(peak['docs'])} 条）。",
             f"- 月度声量序列：{', '.join(f'{r.month}:{int(r.docs)}' for r in g.tail(6).itertuples())}",
         ]
+    main_sub = None
     if sent is not None and not sent.empty:
         sub = sent[sent["doc_id"].isin(main_df["doc_id"])]
         if not sub.empty:
+            main_sub = sub
             counts = sub["sentiment"].value_counts()
             total = len(sub)
             lines.append(
@@ -2346,15 +2349,53 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
                     if col not in agg:
                         agg[col] = 0
                 agg["total"] = agg.sum(axis=1)
-                agg = agg[agg["total"] >= 5].sort_values("total", ascending=False).head(3)
+                agg = agg[agg["total"] >= 5].sort_values("total", ascending=False).head(5)
                 lines.append(
-                    "- 主要方面：" + "；".join(
-                        f"{a}（提及 {int(r.total)}，负面率 {r.neg / r.total * 100:.1f}%）"
+                    "- 主要方面（提及数 / 负面率）：" + "；".join(
+                        f"{a} {int(r.total)}/{r.neg / r.total * 100:.1f}%"
                         for a, r in agg.iterrows()
                     )
                 )
     else:
         lines.append("- 情感模块尚未交付，暂无正负面比例与方面雷达。")
+
+    # 跨品牌方面净情感：主品牌 vs 同行均值（来自词典法 aspect_net，取可靠行）
+    if aspect_net is not None and not aspect_net.empty:
+        an = aspect_net[aspect_net["brand"].isin([main] + comps)].copy()
+        an = an[an["aspect"].isin(ASPECT_ORDER)]
+        if not an.empty:
+            lines.append("")
+            lines.append("- 方面净情感（正面占比−负面占比，越高越好；括号为同行均值，★=样本可靠）：")
+            focus = an[an["brand"] == main].sort_values("mentions", ascending=False).head(5)
+            for r in focus.itertuples():
+                rel = "★" if bool(r.reliable) else ""
+                lines.append(
+                    f"    - {main}·{r.aspect}：净 {r.net:+.3f}（同行 {r.others_avg:+.3f}，"
+                    f"提及 {int(r.mentions)}) {rel}"
+                )
+
+    # 真实原文证据：从 brand_opinions 取主品牌有代表性的正/负原文（按维度去重）
+    if brand_opinions is not None and not brand_opinions.empty:
+        bo = brand_opinions[brand_opinions["brand"] == main].copy()
+        if not bo.empty:
+            lines.append("")
+            lines.append("- 口碑原文证据（去重、短句）：")
+            seen = set()
+            picked = 0
+            for label in ("neg", "pos"):
+                part = bo[bo["sentiment"] == label]
+                for r in part.itertuples():
+                    text = " ".join(str(r.evidence).split())
+                    key = text[:40]
+                    if key in seen or len(text) < 12 or len(text) > 90:
+                        continue
+                    seen.add(key)
+                    lines.append(f"    - [{label}｜{r.dimension}] {text}")
+                    picked += 1
+                    if picked >= 4:
+                        break
+                if picked >= 4:
+                    break
     lines.append("")
 
     lines += ["## 二、竞品对比", ""]
@@ -2364,16 +2405,25 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 声量排序：" + "；".join(f"{b} {int(n)}" for b, n in vol.items()))
     if pairs is not None and not pairs.empty:
         sel_pairs = pairs[pairs["brand_a"].isin([main] + comps) & pairs["brand_b"].isin([main] + comps)]
-        lines.append(f"- 比较句：{len(sel_pairs)} 条。")
+        lines.append(f"- 比较句：{len(sel_pairs)} 条（当前品牌范围）。")
         if not sel_pairs.empty:
             winners = Counter()
             for row in sel_pairs.itertuples():
-                if row.winner == "a":
+                w = getattr(row, "winner", "")
+                if w == "a":
                     winners[row.brand_a] += 1
-                elif row.winner == "b":
+                elif w == "b":
                     winners[row.brand_b] += 1
             if winners:
-                lines.append("- 明确胜负中占优：" + "；".join(f"{b} {n} 胜" for b, n in winners.most_common(3)))
+                lines.append("- 明确胜负中占优：" + "；".join(f"{b} {n} 胜" for b, n in winners.most_common(5)))
+            # 逐条列出带胜负的比较句原文（给 AI 当证据）
+            judged = sel_pairs[sel_pairs["winner"].isin(["a", "b"])]
+            if not judged.empty:
+                lines.append("- 比较句证据（winner 为占优方）：")
+                for r in judged.head(6).itertuples():
+                    win = r.brand_a if r.winner == "a" else r.brand_b
+                    sent_text = " ".join(str(getattr(r, "sentence", "")).split())[:100]
+                    lines.append(f"    - {r.brand_a} vs {r.brand_b}（{win} 占优，{r.dimension}）：{sent_text}")
     else:
         lines.append("- 竞品模块尚未交付，暂无比较句与替代网络。")
     lines.append("")
@@ -2392,10 +2442,28 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
             lines.append("- 高频主题：" + "；".join(f"{t}（{int(r.docs)} 篇）" for t, r in agg.iterrows()))
         if opportunity is not None and not opportunity.empty:
             op = opportunity.merge(topics[["topic_id", "topic_label"]], on="topic_id", how="left")
-            top = op.sort_values("opportunity_score", ascending=False).head(3)
-            lines.append("- 机会主题：" + "；".join(
-                f"{r.topic_label}（机会分 {r.opportunity_score:.2f}）" for r in top.itertuples()
+            top = op.sort_values("opportunity_score", ascending=False).head(5)
+            lines.append("- 机会主题（机会分 = 频次×不满度）：" + "；".join(
+                f"{r.topic_label} {r.opportunity_score:.2f}" for r in top.itertuples()
             ))
+        # 每个高频主题配一条真实需求句原文
+        if not agg.empty and "sentence" in merged.columns:
+            lines.append("- 需求原文（按主题各取一条）：")
+            for topic in agg.head(4).index:
+                sub_t = merged[merged["topic_label"] == topic]
+                tids = topics[topics["topic_label"] == topic]["topic_id"].tolist()
+                sub_t = merged[merged["topic_id"].isin(tids)]
+                if sub_t.empty:
+                    continue
+                s = " ".join(str(sub_t.iloc[0]["sentence"]).split())[:90]
+                lines.append(f"    - [{topic}] {s}")
+        # 新品创意（系统已生成的落地建议）
+        if ideas is not None and not ideas.empty:
+            lines.append("- 系统生成的新品创意：")
+            for r in ideas.head(3).itertuples():
+                idea = " ".join(str(getattr(r, "idea", "")).split())[:80]
+                rationale = " ".join(str(getattr(r, "rationale", "")).split())[:70]
+                lines.append(f"    - {idea}（依据：{rationale}）")
     else:
         lines.append("- 需求模块尚未交付，暂无主题与机会图。")
     lines.append("")
@@ -2405,12 +2473,31 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
     if events is not None and not events.empty:
         ev = events[events["brand"].isin([main] + comps)]
         lines.append(f"- 营销事件：{len(ev)} 个（当前品牌范围）。")
+        # 事件明细（名称/类型/时间）
+        for r in ev.head(6).itertuples():
+            name = str(getattr(r, "event_name", ""))
+            lines.append(
+                f"    - {r.brand}｜{name}（{getattr(r, 'event_type', '-')}，"
+                f"起始 {getattr(r, 'start_date', '-')}）"
+            )
         if impact is not None and not impact.empty:
             imp = impact[impact["event_id"].isin(ev["event_id"])].copy()
             if not imp.empty:
-                best = imp.reindex(imp["lift_pct"].abs().sort_values(ascending=False).index).head(3)
-                lines.append("- 变化最大的指标：" + "；".join(
-                    f"{r.event_id}/{r.metric} {r.lift_pct:+.1f}%" for r in best.itertuples()
+                best = imp.reindex(imp["lift_pct"].abs().sort_values(ascending=False).index).head(5)
+                lines.append("- 前后变化（lift% 与结论）：")
+                for r in best.itertuples():
+                    concl = " ".join(str(getattr(r, "conclusion", "")).split())[:70]
+                    lines.append(
+                        f"    - {r.event_id}/{r.metric}：{r.pre_value:.2f} → {r.post_value:.2f}"
+                        f"（{r.lift_pct:+.1f}%）{('；' + concl) if concl else ''}"
+                    )
+        # 典型案例原文
+        if cases is not None and not cases.empty:
+            case_ids = set(ev["event_id"])
+            cs = cases[cases["event_id"].isin(case_ids)]
+            if not cs.empty:
+                lines.append("- 事件关联案例（doc_id，供回溯）：" + "、".join(
+                    str(x) for x in cs["doc_id"].head(5).tolist()
                 ))
     else:
         lines.append("- 营销模块尚未交付，暂无事件时间线与前后对比。")
@@ -2526,6 +2613,8 @@ pairs = module_csv("competitor", "comparison_pairs.csv")
 sent = module_csv("voice", "doc_sentiment.csv")
 changepoints = module_csv("voice", "changepoints.csv")
 edges = module_csv("competitor", "substitution_edges.csv")
+aspect_net = optional_csv("modules/voice/output/assets/aspect_net.csv")
+brand_opinions = optional_csv("modules/competitor/output/brand_opinions.csv")
 doc_needs = module_csv("needs", "doc_needs.csv")
 need_topics = module_csv("needs", "need_topics.csv")
 opportunity = module_csv("needs", "opportunity.csv")
@@ -2633,6 +2722,7 @@ def _report_from_current_filters(insight_md=None) -> str:
         docs_sel, main_brand, competitors, date_range, categories,
         sent, pairs, (doc_needs, need_topics, opportunity, ideas),
         (events, impact, cases), quality, benchmarks, insight_md=insight_md,
+        aspect_net=aspect_net, brand_opinions=brand_opinions,
     )
 
 
