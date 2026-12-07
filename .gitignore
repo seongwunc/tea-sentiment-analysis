@@ -1,6 +1,7 @@
 # ===== 密钥与本地配置 =====
-# 注意：本项目按课程作业交付要求，特意随仓库附带 .streamlit/secrets.toml（含 DeepSeek key），
-# 以便 reviewer clone 后即可直接体验 AI 解读。请勿在正式项目中效仿；正式项目应用环境变量注入。
+# 真实密钥不入库：复制 .streamlit/secrets.toml.example 为 .streamlit/secrets.toml，
+# 或设置环境变量 DEEPSEEK_API_KEY。
+.streamlit/secrets.toml
 .env
 *.key
 *.pem

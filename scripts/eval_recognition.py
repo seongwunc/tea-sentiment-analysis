@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DS = ROOT / "dataset"
 DEFAULT_SAMPLE = DS / "eval" / "recognition_sample_300.csv"
 DICT_BRANDS = DS / "dictionary" / "brands.csv"
+DICT_PRODUCTS = DS / "dictionary" / "products.csv"
 OUT_DIR = DS / "eval"
 
 SPLIT_RE = re.compile(r"[|｜,，、;；/\s]+")
@@ -41,6 +42,12 @@ CATEGORY_ALIASES = {
 def read_csv(path):
     with open(path, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
+
+
+def load_product_vocab():
+    if not DICT_PRODUCTS.exists():
+        return set()
+    return {(row.get("product") or "").strip() for row in read_csv(DICT_PRODUCTS)} - {""}
 
 
 def load_brand_alias_map():
@@ -177,6 +184,7 @@ def subset(rows, doc_type=None):
 def build_report(sample_path):
     rows = read_csv(sample_path)
     alias_map = load_brand_alias_map()
+    product_vocab = load_product_vocab()
     annotated = [r for r in rows if (r.get("annotator") or "").strip()]
 
     report = {
@@ -184,6 +192,7 @@ def build_report(sample_path):
         "sample": str(sample_path.relative_to(ROOT)) if sample_path.is_relative_to(ROOT) else str(sample_path),
         "rows_total": len(rows),
         "rows_annotated": len(annotated),
+        "annotators": sorted({(r.get("annotator") or "").strip() for r in annotated} - {""}),
         "by_type": {
             "note": sum(1 for r in annotated if r.get("doc_type") == "note"),
             "comment": sum(1 for r in annotated if r.get("doc_type") == "comment"),
@@ -230,10 +239,45 @@ def build_report(sample_path):
         if split_rows:
             report["primary"][split_name] = primary_accuracy(split_rows, alias_map)
 
+    # 产品指标拆两层：整体（含词典外 SKU）与“词典内”子集。
+    # 前者反映落地效果（漏新品），后者反映抽取能力本身。
+    if product_vocab and "products_gold" in rows[0]:
+        gold_all = [parse_labels(r.get("products_gold", "")) for r in annotated]
+        gold_labels = {label for labels in gold_all for label in labels}
+        in_vocab = gold_labels & product_vocab
+        in_vocab_eval = {}
+        for split_name, split_rows in (
+            ("all", annotated),
+            ("note", subset(annotated, "note")),
+            ("comment", subset(annotated, "comment")),
+        ):
+            if not split_rows:
+                continue
+            pred_sets = [parse_labels(r.get("products_pred", "")) & product_vocab for r in split_rows]
+            gold_sets = [parse_labels(r.get("products_gold", "")) & product_vocab for r in split_rows]
+            data = prf(pred_sets, gold_sets)
+            data["exact_match"] = exact_match(pred_sets, gold_sets)
+            data["docs"] = len(split_rows)
+            data["gold_positive_docs"] = sum(1 for g in gold_sets if g)
+            in_vocab_eval[split_name] = data
+        report["products_vocab"] = {
+            "gold_labels": len(gold_labels),
+            "in_dict_labels": len(in_vocab),
+            "out_dict_labels": len(gold_labels - in_vocab),
+            "label_coverage": round(len(in_vocab) / len(gold_labels), 4) if gold_labels else 0.0,
+            "docs_with_out_dict": sum(1 for g in gold_all if g - product_vocab),
+            "docs_with_gold": sum(1 for g in gold_all if g),
+            "in_dict_eval": in_vocab_eval,
+        }
+
     if report["fields"].get("brands_text", {}).get("comment"):
         report["notes"].append(
             "brands_text 是评论纯文本识别结果，不含笔记继承；brands 是下游实际使用"
             "的最终品牌集合，两者差值即笔记继承贡献。"
+        )
+    if any("AI" in name for name in report["annotators"]):
+        report["notes"].append(
+            "本次标注含 AI 预标注，尚未经人工复核；对外引用前建议按 10%–20% 抽检。"
         )
     return report
 
@@ -258,6 +302,7 @@ def render_markdown(report):
         f"- 样本文件：`{report['sample']}`",
         f"- 总样本：{report['rows_total']} 行；已标注：{report['rows_annotated']} 行"
         f"（笔记 {report['by_type']['note']} / 评论 {report['by_type']['comment']}）",
+        f"- 标注来源：{'、'.join(report.get('annotators') or []) or '未填写'}",
         "",
     ]
     if not report["rows_annotated"]:
@@ -274,6 +319,27 @@ def render_markdown(report):
     for field, splits in report["fields"].items():
         for split_name, data in splits.items():
             lines.append(metric_row(f"{field} / {split_name}", data))
+
+    vocab = report.get("products_vocab")
+    if vocab:
+        lines += [
+            "",
+            "### 1.1 产品指标拆解：词典覆盖 vs 抽取能力",
+            "",
+            f"- 标注中出现 {vocab['gold_labels']} 个不同 SKU，其中 {vocab['in_dict_labels']} 个在"
+            f"`dictionary/products.csv` 内，{vocab['out_dict_labels']} 个为词典外新品；"
+            f"**词典覆盖率 {vocab['label_coverage']:.1%}**。",
+            f"- {vocab['docs_with_out_dict']} / {vocab['docs_with_gold']} 条有产品标注的文档"
+            f"至少提到一个词典外 SKU，这部分预测不可能召回。",
+            "- 下表把 gold 与 pred 都限定在词典内 SKU 后重算，反映“SKU 在词典里时能否抽对”；"
+            "上表 products 则是含词典外新品的落地效果。",
+            "",
+            "| 词典内子集 | 文档数 | TP | FP | FN | Precision | Recall | F1 | 完全匹配率 |",
+            "|---|---|---|---|---|---|---|---|---|",
+        ]
+        for split_name, data in vocab["in_dict_eval"].items():
+            lines.append(metric_row(f"products_in_dict / {split_name}", data))
+
     lines += [
         "",
         "## 2. 宏平均（按标签平均）",

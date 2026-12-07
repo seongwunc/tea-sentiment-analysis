@@ -27,7 +27,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from modules import ai_insight
+from modules import ai_insight, issue_miner
 
 ROOT = Path(__file__).resolve().parent
 DOCS_PATH = ROOT / "dataset" / "processed" / "documents.csv"
@@ -2045,7 +2045,8 @@ def filter_docs(docs, date_range, categories, valid_only, doc_type):
     if valid_only:
         df = df[(df["is_low_info"] == 0) & (df["is_dup_text"] == 0)]
     if doc_type != "全部":
-        df = df[df["doc_type"] == doc_type]
+        type_code = {"笔记": "note", "评论": "comment"}.get(doc_type, doc_type)
+        df = df[df["doc_type"] == type_code]
     if date_range and len(date_range) == 2:
         start, end = date_range
         df = df[df["date"].notna()]
@@ -2296,22 +2297,98 @@ def recommend_competitors(main: str, pairs, comention, brand_summary):
 # ---------------------------------------------------------------------------
 
 def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs, needs_bundle, events_bundle, quality, benchmarks, insight_md=None,
-                 aspect_net=None, brand_opinions=None):
+                 aspect_net=None, brand_opinions=None, issue_bundle=None):
+    main_df = docs_sel[docs_sel["brand_primary"] == main]
+    g = monthly_counts(main_df)
+
+    window_txt = (
+        f"{date_range[0]} 至 {date_range[1]}"
+        if date_range and len(date_range) == 2
+        else "全部时间"
+    )
+    n_sel = len(docs_sel)
+
+    sent_counts = None
+    if sent is not None and not sent.empty:
+        _sent_sub = sent[sent["doc_id"].isin(main_df["doc_id"])]
+        if not _sent_sub.empty:
+            sent_counts = _sent_sub["sentiment"].value_counts()
+
+    top_issue = None
+    if issue_bundle is not None and issue_bundle.issues is not None and not issue_bundle.issues.empty:
+        top_issue = issue_bundle.issues.iloc[0]
+
+    pair_wins = pair_losses = 0
+    sel_pairs_n = 0
+    if pairs is not None and not pairs.empty:
+        _scope_pairs = pairs[
+            pairs["brand_a"].isin([main] + comps) & pairs["brand_b"].isin([main] + comps)
+        ]
+        sel_pairs_n = len(_scope_pairs)
+        for r in _scope_pairs[_scope_pairs["winner"].isin(["a", "b"])].itertuples():
+            winner = getattr(r, "winner", "")
+            win_brand = getattr(r, "brand_a") if winner == "a" else getattr(r, "brand_b")
+            if win_brand == main:
+                pair_wins += 1
+            else:
+                pair_losses += 1
+
     lines = [
         f"# {main}舆情决策简报",
         "",
         f"- 生成时间：{pd.Timestamp.now().strftime('%Y-%m-%d %H:%M')}",
         f"- 分析对象：{main}（主品牌）",
         f"- 对比竞品：{'、'.join(comps) if comps else '无'}",
-        f"- 时间范围：{date_range[0]} 至 {date_range[1]}" if date_range and len(date_range) == 2 else "- 时间范围：全部",
+        f"- 时间范围：{window_txt}",
         f"- 品类：{'、'.join(categories) if categories else '全部'}",
         f"- 有效文档口径：{'是' if ctx['valid_only'] else '否'}；文档类型：{ctx['doc_type']}",
         "",
+        "## 结论先行",
+        "",
     ]
+
+    volume_txt = f"本期筛选范围共 {len(main_df):,} 条{main}相关文档"
+    if not g.empty:
+        peak = g.loc[g["docs"].idxmax()]
+        volume_txt += f"，峰值在 {peak['month']}（{int(peak['docs'])} 条）"
+    if sent_counts is not None:
+        sent_total = int(sent_counts.sum())
+        pos_share = sent_counts.get("pos", 0) / sent_total
+        neg_share = sent_counts.get("neg", 0) / sent_total
+        volume_txt += (
+            f"；情感分析覆盖 {sent_total:,} 条，正面 {pos_share:.1%}、负面 {neg_share:.1%}"
+        )
+        sent_src = f"B 情感模块｜n={sent_total:,} 条已分析"
+    else:
+        volume_txt += "；情感模块尚未交付，暂无正负面比例"
+        sent_src = f"看板筛选｜n={n_sel:,} 条文档"
+    lines.append(f"1. **态势**：{volume_txt}。〔来源：{sent_src}｜{window_txt}〕")
+
+    if top_issue is not None:
+        sev = "高" if top_issue["severity"] >= 3 else "中" if top_issue["severity"] == 2 else "低"
+        lines.append(
+            f"2. **首要问题**：{top_issue['label']}（{top_issue['aspect']}，{sev}严重度），"
+            f"占负面文档 {top_issue['share']:.1%}，相对竞品 {top_issue['vs_peer']:+.1f} pp。"
+            f"〔来源：差评归因｜n={issue_bundle.negative_docs:,} 条负面文档｜{window_txt}〕"
+        )
+    else:
+        lines.append("2. **首要问题**：本次筛选未形成可归因的负面问题。")
+
+    if not comps:
+        lines.append("3. **竞品位置**：未选择竞品，本章仅保留主品牌声量。")
+    elif sel_pairs_n:
+        lines.append(
+            f"3. **竞品位置**：当前品牌范围 {sel_pairs_n} 条比较句中，{main}占优 {pair_wins} 条、"
+            f"落后 {pair_losses} 条。〔来源：C 比较句模块｜n={sel_pairs_n} 条｜{window_txt}〕"
+        )
+    else:
+        lines.append("3. **竞品位置**：当前范围无比较句，竞品位置暂以声量对比为准。")
+
+    lines += ["", "---", ""]
 
     if insight_md:
         lines += [
-            "## 决策摘要",
+            "## 决策摘要（AI 生成，已校验）",
             "",
             insight_md.strip(),
             "",
@@ -2321,9 +2398,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
             "",
         ]
 
-    lines += ["## 一、口碑总览", ""]
-    main_df = docs_sel[docs_sel["brand_primary"] == main]
-    g = monthly_counts(main_df)
+    lines += ["## 一、态势", ""]
     if not g.empty:
         peak = g.loc[g["docs"].idxmax()]
         lines += [
@@ -2398,7 +2473,40 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
                     break
     lines.append("")
 
-    lines += ["## 二、竞品对比", ""]
+    lines += ["## 二、问题诊断", ""]
+    if issue_bundle is not None and issue_bundle.issues is not None and not issue_bundle.issues.empty:
+        lines.append(
+            f"- 负面文档：{issue_bundle.negative_docs:,} 条；"
+            f"可归因问题句：{issue_bundle.sentence_count:,} 条；"
+            f"问题类型：{len(issue_bundle.issues)} 类。"
+        )
+        lines.append("- 排序口径：问题句数 × 严重度权重；一句可命中多个问题。")
+        lines.append("- 竞品差 pp = 主品牌该问题占负面比例 − 竞品均值；正值表示该问题相对更突出。")
+        lines.append(f"- 〔来源：差评归因｜n={issue_bundle.negative_docs:,} 条负面文档｜{window_txt}〕")
+        lines += [
+            "",
+            "| 严重度 | 问题 | 方面 | 问题句 | 涉及文档 | 占负面 | 竞品差 pp | 建议牵头 |",
+            "| --- | --- | --- | ---: | ---: | ---: | ---: | --- |",
+        ]
+        for row in issue_bundle.issues.head(8).itertuples(index=False):
+            sev = "高" if row.severity >= 3 else "中" if row.severity == 2 else "低"
+            lines.append(
+                f"| {sev} | {row.label} | {row.aspect} | {row.mentions} | {row.docs} | {row.share:.1%} | {row.vs_peer:+.1f} | {row.owner} |"
+            )
+        top_key = issue_bundle.issues.iloc[0]["key"]
+        detail = issue_bundle.details.get(top_key)
+        if detail and not detail["examples"].empty:
+            lines += ["", f"**最突出的问题：{issue_bundle.issues.iloc[0]['label']}**", ""]
+            for i, ev in enumerate(detail["examples"].head(3).itertuples(index=False), start=1):
+                day = pd.Timestamp(ev.date).strftime("%Y-%m-%d") if pd.notna(ev.date) else "日期未知"
+                lines.append(f"{i}. {ev.text}（{day}，赞 {int(ev.likes)}）")
+        if issue_bundle.warning:
+            lines += ["", f"> 注意：{issue_bundle.warning}"]
+    else:
+        lines.append("- 当前筛选未产生可归因的负面问题（负面样本不足或情感模块未交付）。")
+    lines += ["", "---", ""]
+
+    lines += ["## 三、竞品位置", ""]
     comp_df = docs_sel[docs_sel["brand_primary"].isin([main] + comps)]
     vol = comp_df.groupby("brand_primary").size().sort_values(ascending=False)
     if not vol.empty:
@@ -2428,7 +2536,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 竞品模块尚未交付，暂无比较句与替代网络。")
     lines.append("")
 
-    lines += ["## 三、需求洞察", ""]
+    lines += ["## 四、用户需求", ""]
     doc_needs, topics, opportunity, ideas = needs_bundle
     if doc_needs is not None and topics is not None and not doc_needs.empty:
         dn = doc_needs[doc_needs["doc_id"].isin(main_df["doc_id"])]
@@ -2468,7 +2576,7 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
         lines.append("- 需求模块尚未交付，暂无主题与机会图。")
     lines.append("")
 
-    lines += ["## 四、营销分析", ""]
+    lines += ["## 五、营销效果", ""]
     events, impact, cases = events_bundle
     if events is not None and not events.empty:
         ev = events[events["brand"].isin([main] + comps)]
@@ -2502,6 +2610,30 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
     else:
         lines.append("- 营销模块尚未交付，暂无事件时间线与前后对比。")
     lines.append("")
+
+    lines += ["## 六、行动建议", ""]
+    if issue_bundle is not None and issue_bundle.issues is not None and not issue_bundle.issues.empty:
+        lines += [
+            "| # | 动作 | 牵头 | 验证指标（当前值） | 依据 |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        for i, row in enumerate(issue_bundle.issues.head(4).itertuples(index=False), start=1):
+            priority = "优先" if row.severity >= 3 else "跟进"
+            action = f"{priority}处理「{row.label}」"
+            metric = (
+                f"该问题占负面文档比例（当前 {row.share:.1%}）、"
+                f"与竞品差（当前 {row.vs_peer:+.1f} pp）"
+            )
+            basis = f"问题诊断｜{row.mentions} 句 / {row.docs} 篇文档"
+            lines.append(f"| {i} | {action} | {row.owner} | {metric} | {basis} |")
+        lines += [
+            "",
+            f"> 指标为观察口径，不设无依据的目标值；数据来源：差评归因"
+            f"（n={issue_bundle.negative_docs:,} 条负面文档｜{window_txt}）。",
+        ]
+    else:
+        lines.append("- 本次筛选未形成可归因问题，暂无行动项。")
+    lines += ["", "---", ""]
 
     lines += [
         "## 附录 A｜数据覆盖与口径",
@@ -2547,9 +2679,154 @@ def build_report(ctx, docs_sel, main, comps, date_range, categories, sent, pairs
     return "\n".join(lines)
 
 
-# ---------------------------------------------------------------------------
-# 页面
-# ---------------------------------------------------------------------------
+def build_brief(docs_sel, main, comps, date_range, sent, pairs, issue_bundle=None, insight=None):
+    """一页版简报：一句话结论 + 三个数字 + 三个问题 + 三个动作。
+
+    结构化数字始终由系统计算；若已生成 AI 解读，则用其 headline / findings /
+    actions 组织文字（数字已回查），否则回退到差评归因的确定性结论。
+    """
+    insight = insight or {}
+    headline = (insight.get("headline") or "").strip()
+    ai_findings = [f for f in (insight.get("findings") or []) if f.get("claim")]
+    ai_actions = [a for a in (insight.get("actions") or []) if a.get("action")]
+    ai_caveats = [c for c in (insight.get("caveats") or []) if c]
+
+    main_df = docs_sel[docs_sel["brand_primary"] == main]
+    window_txt = (
+        f"{date_range[0]} 至 {date_range[1]}"
+        if date_range and len(date_range) == 2
+        else "全部时间"
+    )
+    n_sel = len(docs_sel)
+
+    neg_share = None
+    sent_total = None
+    if sent is not None and not sent.empty:
+        sub = sent[sent["doc_id"].isin(main_df["doc_id"])]
+        if not sub.empty:
+            counts = sub["sentiment"].value_counts()
+            sent_total = int(counts.sum())
+            neg_share = counts.get("neg", 0) / sent_total
+
+    issues = None
+    if issue_bundle is not None and issue_bundle.issues is not None and not issue_bundle.issues.empty:
+        issues = issue_bundle.issues
+    top = issues.iloc[0] if issues is not None else None
+
+    pair_wins = pair_losses = sel_pairs_n = 0
+    if pairs is not None and not pairs.empty:
+        scope = pairs[pairs["brand_a"].isin([main] + comps) & pairs["brand_b"].isin([main] + comps)]
+        sel_pairs_n = len(scope)
+        for r in scope[scope["winner"].isin(["a", "b"])].itertuples():
+            win_brand = r.brand_a if r.winner == "a" else r.brand_b
+            if win_brand == main:
+                pair_wins += 1
+            else:
+                pair_losses += 1
+
+    one_head = f"{main}本期 {len(main_df):,} 条相关文档"
+    one_parts = []
+    if neg_share is not None:
+        one_parts.append(f"负面占 {neg_share:.1%}")
+    if top is not None:
+        one_parts.append(
+            f"首要问题是「{top['label']}」（占负面 {top['share']:.1%}，"
+            f"与竞品差 {top['vs_peer']:+.1f} pp）"
+        )
+    elif neg_share is None:
+        one_parts.append("情感与差评模块未交付，本简报仅含声量")
+    if sel_pairs_n:
+        one_parts.append(f"比较句中占优 {pair_wins} 条、落后 {pair_losses} 条")
+
+    if headline:
+        one_line = f"{headline}（AI 解读，数字已回查）"
+    else:
+        one_line = one_head + ("，" + "；".join(one_parts) if one_parts else "") + "。"
+
+    lines = [
+        f"# {main} 舆情简报",
+        "",
+        f"> {window_txt}｜文档 {n_sel:,} 条｜主品牌 {len(main_df):,} 条｜"
+        f"竞品 {'、'.join(comps) if comps else '未选'}",
+        "",
+        f"**一句话结论**：{one_line}",
+        "",
+        "## 三个数字",
+        "",
+        "| 指标 | 当前值 | 口径 |",
+        "| --- | --- | --- |",
+        f"| 主品牌声量 | {len(main_df):,} 条 | 筛选内 `brand_primary == {main}` |",
+        (
+            f"| 负面占比 | {neg_share:.1%} | B 情感模块已分析 {sent_total:,} 条 |"
+            if neg_share is not None
+            else "| 负面占比 | 待接入 | B 情感模块未交付 |"
+        ),
+    ]
+    if top is not None:
+        lines.append(
+            f"| 首要问题占负面 | {top['share']:.1%} | 差评归因，"
+            f"{issue_bundle.negative_docs:,} 条负面文档 |"
+        )
+    elif sel_pairs_n:
+        lines.append(f"| 比较句占优 | {pair_wins} / {sel_pairs_n} 条 | C 比较句模块 |")
+    else:
+        lines.append("| 首要问题占负面 | 待接入 | 差评归因未形成问题清单 |")
+
+    lines += [
+        "",
+        "> 竞品差 pp = 该问题占负面文档比例 − 竞品均值，正值表示该问题相对更突出。",
+        "",
+        "## 三个问题" + ("（AI 跨模块解读）" if ai_findings else ""),
+        "",
+    ]
+    if ai_findings:
+        for i, f in enumerate(ai_findings[:3], start=1):
+            evidence = "、".join(f.get("evidence") or [])
+            module = f.get("module") or "-"
+            tag = f"{module}{'｜' + evidence if evidence else ''}"
+            lines.append(f"{i}. {f['claim']}（{tag}）")
+    elif issues is not None:
+        lines += [
+            "| # | 问题 | 方面 | 占负面 | 竞品差 pp |",
+            "| --- | --- | --- | ---: | ---: |",
+        ]
+        for i, row in enumerate(issues.head(3).itertuples(index=False), start=1):
+            lines.append(
+                f"| {i} | {row.label} | {row.aspect} | {row.share:.1%} | {row.vs_peer:+.1f} |"
+            )
+    else:
+        lines.append("- 当前筛选未形成可归因问题清单。")
+
+    lines += ["", "## 三个动作" + ("（AI 解读）" if ai_actions else ""), ""]
+    if ai_actions:
+        lines += ["| # | 动作 | 牵头 | 依据 |", "| --- | --- | --- | --- |"]
+        for i, a in enumerate(ai_actions[:3], start=1):
+            lines.append(
+                f"| {i} | {a['action']} | {a.get('owner') or '-'} | {a.get('based_on') or '-'} |"
+            )
+    elif issues is not None:
+        lines += [
+            "| # | 动作 | 牵头 | 验证指标（当前值） |",
+            "| --- | --- | --- | --- |",
+        ]
+        for i, row in enumerate(issues.head(3).itertuples(index=False), start=1):
+            priority = "优先" if row.severity >= 3 else "跟进"
+            metric = f"占负面文档比例（当前 {row.share:.1%}）、与竞品差（当前 {row.vs_peer:+.1f} pp）"
+            lines.append(f"| {i} | {priority}处理「{row.label}」 | {row.owner} | {metric} |")
+    else:
+        lines.append("- 暂无行动项。")
+
+    if ai_caveats:
+        lines += ["", "**边界说明**：" + "；".join(ai_caveats[:2])]
+
+    lines += [
+        "",
+        "---",
+        "",
+        f"完整分析见《{main}舆情决策简报》；本文所有指标与报告口径一致，"
+        "数值随顶部筛选条件变化。",
+    ]
+    return "\n".join(lines)
 
 st.set_page_config(page_title="新茶饮舆情看板", page_icon="🧋", layout="wide")
 
@@ -2708,7 +2985,10 @@ report_scope = (
 if st.session_state.get("_report_scope") != report_scope:
     st.session_state.pop("report_md", None)
     st.session_state.pop("report_final_md", None)
+    st.session_state.pop("brief_md", None)
     st.session_state.pop("_ai_insight_md", None)
+    st.session_state.pop("_ai_insight_data", None)
+    st.session_state.pop("_ai_insight_warnings", None)
     st.session_state.pop("_ai_insight_error", None)
     st.session_state["_report_scope"] = report_scope
 
@@ -2717,12 +2997,18 @@ def _report_from_current_filters(insight_md=None) -> str:
     benchmarks = {}
     for module, label in (("voice", "情感"), ("competitor", "比较句"), ("needs", "需求"), ("marketing", "营销")):
         benchmarks[label] = optional_json(f"modules/{module}/output/benchmark.json")
+    issue_bundle = issue_miner.analyze(docs_sel, sent, main_brand, competitors)
+    st.session_state["brief_md"] = build_brief(
+        docs_sel, main_brand, competitors, date_range, sent, pairs,
+        issue_bundle=issue_bundle,
+        insight=st.session_state.get("_ai_insight_data"),
+    )
     return build_report(
         {"valid_only": valid_only, "doc_type": doc_type},
         docs_sel, main_brand, competitors, date_range, categories,
         sent, pairs, (doc_needs, need_topics, opportunity, ideas),
         (events, impact, cases), quality, benchmarks, insight_md=insight_md,
-        aspect_net=aspect_net, brand_opinions=brand_opinions,
+        aspect_net=aspect_net, brand_opinions=brand_opinions, issue_bundle=issue_bundle,
     )
 
 
@@ -2735,8 +3021,12 @@ def _ai_insight_for(report_md: str) -> dict:
     key = hashlib.md5(report_md.encode("utf-8")).hexdigest()
     if key in cache:
         return cache[key]
-    evidence = ai_insight.build_evidence_block(docs_sel, main_brand, sent)
-    result = ai_insight.generate_insight(report_md, evidence, main_brand, competitors)
+    evidence, evidence_ids = ai_insight.build_evidence_pack(
+        docs_sel, main_brand, sent, pairs, doc_needs, need_topics, events,
+    )
+    result = ai_insight.generate_insight(
+        report_md, evidence, main_brand, competitors, evidence_ids=evidence_ids,
+    )
     if result.get("ok"):
         cache[key] = result
         # 只保留最近 5 条，避免无限增长
@@ -2761,6 +3051,17 @@ with bar_right:
         report_md = st.session_state.get("report_md")
         final_md = st.session_state.get("report_final_md") or report_md
         if report_md:
+            brief_md = st.session_state.get("brief_md")
+            if brief_md:
+                st.download_button(
+                    "下载简报",
+                    data=brief_md.encode("utf-8"),
+                    file_name=f"{main_brand}舆情简报_{date_range[1]}.md",
+                    mime="text/markdown",
+                    type="secondary",
+                    icon=":material/notes:",
+                    help="一页版：一句话结论 + 三个数字 + 三个问题 + 三个动作",
+                )
             st.download_button(
                 "下载 .md",
                 data=final_md.encode("utf-8"),
@@ -2772,17 +3073,20 @@ with bar_right:
             )
             with st.popover("预览", icon=":material/visibility:"):
                 st.markdown(final_md)
+            if brief_md:
+                with st.popover("简报", icon=":material/notes:"):
+                    st.markdown(brief_md)
             with st.popover("AI 解读", icon=":material/auto_awesome:"):
                 st.caption(
-                    "挖掘由本系统完成，AI 只把已算好的指标翻译成决策建议；"
-                    "每条结论都标注依据，不编造数字。"
+                    "挖掘由本系统完成，AI 只做跨模块比较和表达：找矛盾、排优先级、绑定证据；"
+                    "数字与证据编号会回查，找不到的标为待核。"
                 )
                 if ai_insight.is_configured():
                     if st.button(
                         "生成解读" if not st.session_state.get("_ai_insight_md") else "重新解读",
                         icon=":material/auto_awesome:",
                         type="tertiary",
-                        use_container_width=True,
+                        width="stretch",
                         key="gen_ai_insight",
                         help="调用 DeepSeek 生成决策简报（约一分钱）",
                     ):
@@ -2790,17 +3094,26 @@ with bar_right:
                         with st.spinner("正在生成决策解读…"):
                             result = _ai_insight_for(report_md)
                         if result.get("ok"):
-                            st.session_state["_ai_insight_md"] = result["text"]
-                            st.session_state["report_final_md"] = _report_from_current_filters(insight_md=result["text"])
+                            st.session_state["_ai_insight_data"] = result["data"]
+                            st.session_state["_ai_insight_md"] = result["markdown"]
+                            st.session_state["_ai_insight_warnings"] = result.get("warnings", [])
+                            st.session_state["report_final_md"] = _report_from_current_filters(
+                                insight_md=result["markdown"]
+                            )
                         else:
                             st.session_state["_ai_insight_error"] = result.get("error", "未知错误")
                 else:
                     st.info("未配置 API Key，AI 解读不可用；报告功能不受影响。")
 
+                ai_data = st.session_state.get("_ai_insight_data")
                 ai_md = st.session_state.get("_ai_insight_md")
-                if ai_md:
+                if ai_data:
                     st.divider()
-                    st.caption("已作为「决策摘要」置顶写入报告，点上方「预览」或「下载 .md」查看/导出完整版。")
+                    st.caption("已作为「决策摘要」置顶写入报告，点上方「预览」或「下载 .md」查看完整版。")
+                    st.html(ai_insight.render_html(
+                        ai_data, st.session_state.get("_ai_insight_warnings", [])
+                    ))
+                elif ai_md:
                     st.markdown(ai_md)
                 elif st.session_state.get("_ai_insight_error"):
                     st.warning(st.session_state["_ai_insight_error"])
@@ -2811,9 +3124,10 @@ with bar_right:
                 key="regen_report",
                 help="按当前筛选重新生成报告",
             ):
+                for key in ("report_final_md", "_ai_insight_md", "_ai_insight_data",
+                            "_ai_insight_warnings", "_ai_insight_error"):
+                    st.session_state.pop(key, None)
                 st.session_state["report_md"] = _report_from_current_filters()
-                st.session_state.pop("report_final_md", None)
-                st.session_state.pop("_ai_insight_md", None)
                 st.session_state["_report_flash"] = "报告已重新生成，请重新生成决策摘要"
                 st.rerun()
         elif st.button(
@@ -2824,8 +3138,9 @@ with bar_right:
             help="按当前筛选范围生成 Markdown 报告",
         ):
             st.session_state["report_md"] = _report_from_current_filters()
-            st.session_state.pop("report_final_md", None)
-            st.session_state.pop("_ai_insight_md", None)
+            for key in ("report_final_md", "_ai_insight_md", "_ai_insight_data",
+                        "_ai_insight_warnings", "_ai_insight_error"):
+                st.session_state.pop(key, None)
             st.session_state["_report_flash"] = "报告已生成"
             st.rerun()
 

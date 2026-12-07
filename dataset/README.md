@@ -36,7 +36,7 @@ dataset/
 │   ├── month_coverage.csv        ← 月度覆盖与头部品牌
 │   └── brand_comention.csv       ← 品牌共现（竞品推荐 / 替代网络底座）
 └── eval/
-    ├── recognition_sample_300.csv ← 300 条分层抽样，待人工标注
+    ├── recognition_sample_300.csv ← 300 条分层抽样，gold 已填（AI 预标注待抽检）
     └── eval_report.md / .json     ← 运行 scripts/eval_recognition.py 后生成
 ```
 
@@ -261,12 +261,13 @@ valid = docs.query("is_low_info == 0 and is_dup_text == 0")
   （如拿铁、珍珠奶茶），`brand_candidates` 列出可能品牌。
 - `dictionary/categories.csv`：品类关键词；咖啡规则排除"咖啡因"。
 - `eval/recognition_sample_300.csv`：按"5 品牌 + 未归属"× 50 分层，每层
-  10 条笔记 + 40 条评论，固定随机种子 42，可复现。人工填写
+  10 条笔记 + 40 条评论，固定随机种子 42，可复现。已填写
   `brands_gold / products_gold / categories_gold / annotator / notes`，多值用 `|`。
   `brands_pred` 是下游实际使用的最终品牌集合（评论含笔记继承），
   `brands_pred_text` 是评论纯文本识别结果，用于区分"识别能力"与"继承贡献"。
 - `scripts/eval_recognition.py`：计算品牌/产品/品类的 micro & macro P/R/F1、
-  完全匹配率、主品牌准确率，并按笔记/评论拆分。
+  完全匹配率、主品牌准确率，并按笔记/评论拆分；另给出产品 SKU 的词典覆盖率与
+  "词典内子集"指标，用来区分"词典没收录"和"规则没抽对"。
 
 **标注口径建议**：
 - `brands_gold`：文档实际讨论的品牌（评论结合 `note_title` 判断）；纯玩梗、

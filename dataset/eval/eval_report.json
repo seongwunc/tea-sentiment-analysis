@@ -1,0 +1,1991 @@
+{
+  "generated_at": "2026-12-07T14:33:34",
+  "sample": "dataset\\eval\\recognition_sample_300.csv",
+  "rows_total": 300,
+  "rows_annotated": 300,
+  "annotators": [
+    "Claude-AI预标注（待人工复核）"
+  ],
+  "by_type": {
+    "note": 60,
+    "comment": 240
+  },
+  "fields": {
+    "brands": {
+      "all": {
+        "tp": 201,
+        "fp": 84,
+        "fn": 5,
+        "precision": 0.7053,
+        "recall": 0.9757,
+        "f1": 0.8187,
+        "macro": {
+          "labels": 5,
+          "precision": 0.7065,
+          "recall": 0.9778,
+          "f1": 0.8183,
+          "per_label": [
+            {
+              "label": "一点点",
+              "support": 45,
+              "precision": 0.7407,
+              "recall": 0.8889,
+              "f1": 0.8081
+            },
+            {
+              "label": "喜茶",
+              "support": 38,
+              "precision": 0.623,
+              "recall": 1.0,
+              "f1": 0.7677
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 44,
+              "precision": 0.7719,
+              "recall": 1.0,
+              "f1": 0.8713
+            },
+            {
+              "label": "蜜雪冰城",
+              "support": 37,
+              "precision": 0.6727,
+              "recall": 1.0,
+              "f1": 0.8043
+            },
+            {
+              "label": "霸王茶姬",
+              "support": 42,
+              "precision": 0.7241,
+              "recall": 1.0,
+              "f1": 0.84
+            }
+          ]
+        },
+        "exact_match": 0.7367,
+        "docs": 300,
+        "gold_positive_docs": 197
+      },
+      "note": {
+        "tp": 59,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.8806,
+        "recall": 1.0,
+        "f1": 0.9365,
+        "macro": {
+          "labels": 5,
+          "precision": 0.8831,
+          "recall": 1.0,
+          "f1": 0.937,
+          "per_label": [
+            {
+              "label": "一点点",
+              "support": 12,
+              "precision": 0.9231,
+              "recall": 1.0,
+              "f1": 0.96
+            },
+            {
+              "label": "喜茶",
+              "support": 13,
+              "precision": 0.8667,
+              "recall": 1.0,
+              "f1": 0.9286
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 11,
+              "precision": 0.7857,
+              "recall": 1.0,
+              "f1": 0.88
+            },
+            {
+              "label": "蜜雪冰城",
+              "support": 11,
+              "precision": 0.9167,
+              "recall": 1.0,
+              "f1": 0.9565
+            },
+            {
+              "label": "霸王茶姬",
+              "support": 12,
+              "precision": 0.9231,
+              "recall": 1.0,
+              "f1": 0.96
+            }
+          ]
+        },
+        "exact_match": 0.9,
+        "docs": 60,
+        "gold_positive_docs": 50
+      },
+      "comment": {
+        "tp": 142,
+        "fp": 76,
+        "fn": 5,
+        "precision": 0.6514,
+        "recall": 0.966,
+        "f1": 0.7781,
+        "macro": {
+          "labels": 5,
+          "precision": 0.653,
+          "recall": 0.9697,
+          "f1": 0.7766,
+          "per_label": [
+            {
+              "label": "一点点",
+              "support": 33,
+              "precision": 0.6829,
+              "recall": 0.8485,
+              "f1": 0.7568
+            },
+            {
+              "label": "喜茶",
+              "support": 25,
+              "precision": 0.5435,
+              "recall": 1.0,
+              "f1": 0.7042
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 33,
+              "precision": 0.7674,
+              "recall": 1.0,
+              "f1": 0.8684
+            },
+            {
+              "label": "蜜雪冰城",
+              "support": 26,
+              "precision": 0.6047,
+              "recall": 1.0,
+              "f1": 0.7536
+            },
+            {
+              "label": "霸王茶姬",
+              "support": 30,
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8
+            }
+          ]
+        },
+        "exact_match": 0.6958,
+        "docs": 240,
+        "gold_positive_docs": 147
+      }
+    },
+    "brands_text": {
+      "all": {
+        "tp": 73,
+        "fp": 6,
+        "fn": 133,
+        "precision": 0.9241,
+        "recall": 0.3544,
+        "f1": 0.5123,
+        "macro": {
+          "labels": 5,
+          "precision": 0.9266,
+          "recall": 0.3561,
+          "f1": 0.5129,
+          "per_label": [
+            {
+              "label": "一点点",
+              "support": 45,
+              "precision": 0.8667,
+              "recall": 0.2889,
+              "f1": 0.4333
+            },
+            {
+              "label": "喜茶",
+              "support": 38,
+              "precision": 0.9375,
+              "recall": 0.3947,
+              "f1": 0.5556
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 44,
+              "precision": 0.9,
+              "recall": 0.4091,
+              "f1": 0.5625
+            },
+            {
+              "label": "蜜雪冰城",
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.3784,
+              "f1": 0.549
+            },
+            {
+              "label": "霸王茶姬",
+              "support": 42,
+              "precision": 0.9286,
+              "recall": 0.3095,
+              "f1": 0.4643
+            }
+          ]
+        },
+        "exact_match": 0.5433,
+        "docs": 300,
+        "gold_positive_docs": 197
+      },
+      "note": {
+        "tp": 58,
+        "fp": 5,
+        "fn": 1,
+        "precision": 0.9206,
+        "recall": 0.9831,
+        "f1": 0.9508,
+        "macro": {
+          "labels": 5,
+          "precision": 0.9229,
+          "recall": 0.9833,
+          "f1": 0.9513,
+          "per_label": [
+            {
+              "label": "一点点",
+              "support": 12,
+              "precision": 0.9167,
+              "recall": 0.9167,
+              "f1": 0.9167
+            },
+            {
+              "label": "喜茶",
+              "support": 13,
+              "precision": 0.9286,
+              "recall": 1.0,
+              "f1": 0.963
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 11,
+              "precision": 0.8462,
+              "recall": 1.0,
+              "f1": 0.9167
+            },
+            {
+              "label": "蜜雪冰城",
+              "support": 11,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "霸王茶姬",
+              "support": 12,
+              "precision": 0.9231,
+              "recall": 1.0,
+              "f1": 0.96
+            }
+          ]
+        },
+        "exact_match": 0.9333,
+        "docs": 60,
+        "gold_positive_docs": 50
+      },
+      "comment": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 132,
+        "precision": 0.9375,
+        "recall": 0.102,
+        "f1": 0.184,
+        "macro": {
+          "labels": 5,
+          "precision": 0.9333,
+          "recall": 0.1003,
+          "f1": 0.1761,
+          "per_label": [
+            {
+              "label": "一点点",
+              "support": 33,
+              "precision": 0.6667,
+              "recall": 0.0606,
+              "f1": 0.1111
+            },
+            {
+              "label": "喜茶",
+              "support": 25,
+              "precision": 1.0,
+              "recall": 0.08,
+              "f1": 0.1481
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 33,
+              "precision": 1.0,
+              "recall": 0.2121,
+              "f1": 0.35
+            },
+            {
+              "label": "蜜雪冰城",
+              "support": 26,
+              "precision": 1.0,
+              "recall": 0.1154,
+              "f1": 0.2069
+            },
+            {
+              "label": "霸王茶姬",
+              "support": 30,
+              "precision": 1.0,
+              "recall": 0.0333,
+              "f1": 0.0645
+            }
+          ]
+        },
+        "exact_match": 0.4458,
+        "docs": 240,
+        "gold_positive_docs": 147
+      }
+    },
+    "products": {
+      "all": {
+        "tp": 20,
+        "fp": 27,
+        "fn": 104,
+        "precision": 0.4255,
+        "recall": 0.1613,
+        "f1": 0.2339,
+        "macro": {
+          "labels": 92,
+          "precision": 0.11,
+          "recall": 0.1522,
+          "f1": 0.1216,
+          "per_label": [
+            {
+              "label": "Apple",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Champaca",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Cheese",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Jasmine",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Lapsang",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Matcha",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Milk",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Premium",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "QQ美莓",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "QQ美莓奶茶",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Salted",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Tea",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Tongmu",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "White",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "七里香",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "云漫可可",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "云漫普洱",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "伯牙绝弦",
+              "support": 3,
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571
+            },
+            {
+              "label": "冰激凌红茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "凤凰栖梧",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "可可芭蕾",
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            {
+              "label": "可可黑森林",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "咸酪抹茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "咸酪碎银子",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "四季奶青",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "多肉葡萄",
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            {
+              "label": "多肉葡萄蛋糕",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "多肉蜜瓜",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "大橘果粒茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "开心果茉莉椰",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "归云南·日照金山",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "手打米糯糯",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "抹茶玛奇朵",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "抹茶白兰",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "抹茶针王",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "拿铁",
+              "support": 1,
+              "precision": 0.2,
+              "recall": 1.0,
+              "f1": 0.3333
+            },
+            {
+              "label": "晚山红雾",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "木薯桃胶炖奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柚子香柠茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柠檬奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柠檬水",
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "栀子冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "栀子奶白",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "桃胶木薯炖奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "棒打鲜橙",
+              "support": 3,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "橘子奶青",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "橙巧可可",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "橙香四季",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "水牛乳双拼波波",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "波霸奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "波霸奶茶",
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            {
+              "label": "泰奶云朵粿粿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "浓巧冰淇淋",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "浓抹观音生布丁",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "浓抹香草籽",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "珍珠奶茶",
+              "support": 1,
+              "precision": 0.3333,
+              "recall": 1.0,
+              "f1": 0.5
+            },
+            {
+              "label": "生打椰拉面",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "白兰",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "白兰椰冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "白雾红尘",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "米麻薯草莓奶绿",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "粉芭乐",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "美式咖啡",
+              "support": 1,
+              "precision": 0.3333,
+              "recall": 1.0,
+              "f1": 0.5
+            },
+            {
+              "label": "芋圆葡萄",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芋泥奶麻薯",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芋泥麻薯炖奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芒椰糯米饭",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芝士乌龙玛奇朵",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芝士奶盖四季春",
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "芭乐茉莉",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "花田乌龙",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "苦巧咸酪碎银子",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉椰冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉熔岩榛巧Pro",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉绿茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "草莓A2牛乳绿茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "草莓摇摇奶昔",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "草莓麻薯",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "荔枝米酿冰奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "蔓越莓奶绿",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "薄荷奶绿",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "藏青盐奶绿",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "观音柠檬奶茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "起司咸乳酪小种",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "轻因·伯牙绝弦",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "针王冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "针王苹果",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "雾红尘柠檬奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "青芒黄皮冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "香草慕斯金骏眉",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "黔野山月亮",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "exact_match": 0.73,
+        "docs": 300,
+        "gold_positive_docs": 80
+      },
+      "note": {
+        "tp": 12,
+        "fp": 26,
+        "fn": 55,
+        "precision": 0.3158,
+        "recall": 0.1791,
+        "f1": 0.2286,
+        "macro": {
+          "labels": 61,
+          "precision": 0.1112,
+          "recall": 0.1639,
+          "f1": 0.1261,
+          "per_label": [
+            {
+              "label": "Apple",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Champaca",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Cheese",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Jasmine",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Lapsang",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Matcha",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Milk",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Premium",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Salted",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Tea",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "Tongmu",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "White",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "云漫可可",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "云漫普洱",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "伯牙绝弦",
+              "support": 3,
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571
+            },
+            {
+              "label": "可可芭蕾",
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            {
+              "label": "可可黑森林",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "多肉葡萄",
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            {
+              "label": "多肉葡萄蛋糕",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "大橘果粒茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "开心果茉莉椰",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "归云南·日照金山",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "抹茶白兰",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "抹茶针王",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "拿铁",
+              "support": 1,
+              "precision": 0.2,
+              "recall": 1.0,
+              "f1": 0.3333
+            },
+            {
+              "label": "木薯桃胶炖奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柚子香柠茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柠檬水",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "栀子冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "栀子奶白",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "桃胶木薯炖奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "棒打鲜橙",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "橙巧可可",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "橙香四季",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "水牛乳双拼波波",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "波霸奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "波霸奶茶",
+              "support": 1,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            {
+              "label": "浓抹香草籽",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "生打椰拉面",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "白兰椰冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "米麻薯草莓奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "粉芭乐",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "美式咖啡",
+              "support": 1,
+              "precision": 0.3333,
+              "recall": 1.0,
+              "f1": 0.5
+            },
+            {
+              "label": "芋圆葡萄",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芋泥麻薯炖奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芒椰糯米饭",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芭乐茉莉",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉奶白",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉椰冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉熔岩榛巧Pro",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "荔枝米酿冰奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "蔓越莓奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "薄荷奶绿",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "藏青盐奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "起司咸乳酪小种",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "轻因·伯牙绝弦",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "针王冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "雾红尘柠檬奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "青芒黄皮冰茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "香草慕斯金骏眉",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "黔野山月亮",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "exact_match": 0.4333,
+        "docs": 60,
+        "gold_positive_docs": 28
+      },
+      "comment": {
+        "tp": 8,
+        "fp": 1,
+        "fn": 49,
+        "precision": 0.8889,
+        "recall": 0.1404,
+        "f1": 0.2424,
+        "macro": {
+          "labels": 44,
+          "precision": 0.1364,
+          "recall": 0.1364,
+          "f1": 0.1364,
+          "per_label": [
+            {
+              "label": "QQ美莓",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "QQ美莓奶茶",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "七里香",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "冰激凌红茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "凤凰栖梧",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "可可黑森林",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "咸酪抹茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "咸酪碎银子",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "四季奶青",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "多肉蜜瓜",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "开心果茉莉椰",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "归云南·日照金山",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "手打米糯糯",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "抹茶玛奇朵",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "晚山红雾",
+              "support": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柠檬奶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "柠檬水",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "棒打鲜橙",
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "橘子奶青",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "泰奶云朵粿粿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "浓巧冰淇淋",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "浓抹观音生布丁",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "浓抹香草籽",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "珍珠奶茶",
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "生打椰拉面",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "白兰",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "白雾红尘",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "米麻薯草莓奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芋圆葡萄",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芋泥奶麻薯",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芒椰糯米饭",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芝士乌龙玛奇朵",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "芝士奶盖四季春",
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            {
+              "label": "花田乌龙",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "苦巧咸酪碎银子",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "茉莉绿茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "草莓A2牛乳绿茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "草莓摇摇奶昔",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "草莓麻薯",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "蔓越莓奶绿",
+              "support": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "薄荷奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "藏青盐奶绿",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "观音柠檬奶茶",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            {
+              "label": "针王苹果",
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          ]
+        },
+        "exact_match": 0.8042,
+        "docs": 240,
+        "gold_positive_docs": 52
+      }
+    },
+    "categories": {
+      "all": {
+        "tp": 109,
+        "fp": 244,
+        "fn": 22,
+        "precision": 0.3088,
+        "recall": 0.8321,
+        "f1": 0.4504,
+        "macro": {
+          "labels": 4,
+          "precision": 0.2258,
+          "recall": 0.8058,
+          "f1": 0.3415,
+          "per_label": [
+            {
+              "label": "咖啡",
+              "support": 4,
+              "precision": 0.1739,
+              "recall": 1.0,
+              "f1": 0.2963
+            },
+            {
+              "label": "奶茶",
+              "support": 96,
+              "precision": 0.3694,
+              "recall": 0.8542,
+              "f1": 0.5157
+            },
+            {
+              "label": "果茶",
+              "support": 26,
+              "precision": 0.274,
+              "recall": 0.7692,
+              "f1": 0.404
+            },
+            {
+              "label": "纯茶",
+              "support": 5,
+              "precision": 0.0857,
+              "recall": 0.6,
+              "f1": 0.15
+            }
+          ]
+        },
+        "exact_match": 0.3333,
+        "docs": 300,
+        "gold_positive_docs": 123
+      },
+      "note": {
+        "tp": 46,
+        "fp": 32,
+        "fn": 8,
+        "precision": 0.5897,
+        "recall": 0.8519,
+        "f1": 0.697,
+        "macro": {
+          "labels": 4,
+          "precision": 0.4401,
+          "recall": 0.8903,
+          "f1": 0.5291,
+          "per_label": [
+            {
+              "label": "咖啡",
+              "support": 3,
+              "precision": 0.3333,
+              "recall": 1.0,
+              "f1": 0.5
+            },
+            {
+              "label": "奶茶",
+              "support": 38,
+              "precision": 0.7556,
+              "recall": 0.8947,
+              "f1": 0.8193
+            },
+            {
+              "label": "果茶",
+              "support": 12,
+              "precision": 0.5714,
+              "recall": 0.6667,
+              "f1": 0.6154
+            },
+            {
+              "label": "纯茶",
+              "support": 1,
+              "precision": 0.1,
+              "recall": 1.0,
+              "f1": 0.1818
+            }
+          ]
+        },
+        "exact_match": 0.4833,
+        "docs": 60,
+        "gold_positive_docs": 47
+      },
+      "comment": {
+        "tp": 63,
+        "fp": 212,
+        "fn": 14,
+        "precision": 0.2291,
+        "recall": 0.8182,
+        "f1": 0.358,
+        "macro": {
+          "labels": 4,
+          "precision": 0.1565,
+          "recall": 0.7962,
+          "f1": 0.2521,
+          "per_label": [
+            {
+              "label": "咖啡",
+              "support": 1,
+              "precision": 0.0714,
+              "recall": 1.0,
+              "f1": 0.1333
+            },
+            {
+              "label": "奶茶",
+              "support": 58,
+              "precision": 0.2712,
+              "recall": 0.8276,
+              "f1": 0.4085
+            },
+            {
+              "label": "果茶",
+              "support": 14,
+              "precision": 0.2034,
+              "recall": 0.8571,
+              "f1": 0.3288
+            },
+            {
+              "label": "纯茶",
+              "support": 4,
+              "precision": 0.08,
+              "recall": 0.5,
+              "f1": 0.1379
+            }
+          ]
+        },
+        "exact_match": 0.2958,
+        "docs": 240,
+        "gold_positive_docs": 76
+      }
+    }
+  },
+  "primary": {
+    "all": {
+      "docs": 197,
+      "accuracy_in_gold_set": 0.9695,
+      "single_brand_docs": 191,
+      "single_brand_accuracy": 0.9738
+    },
+    "note": {
+      "docs": 50,
+      "accuracy_in_gold_set": 0.98,
+      "single_brand_docs": 44,
+      "single_brand_accuracy": 1.0
+    },
+    "comment": {
+      "docs": 147,
+      "accuracy_in_gold_set": 0.966,
+      "single_brand_docs": 147,
+      "single_brand_accuracy": 0.966
+    }
+  },
+  "notes": [
+    "brands_text 是评论纯文本识别结果，不含笔记继承；brands 是下游实际使用的最终品牌集合，两者差值即笔记继承贡献。",
+    "本次标注含 AI 预标注，尚未经人工复核；对外引用前建议按 10%–20% 抽检。"
+  ],
+  "products_vocab": {
+    "gold_labels": 92,
+    "in_dict_labels": 17,
+    "out_dict_labels": 75,
+    "label_coverage": 0.1848,
+    "docs_with_out_dict": 68,
+    "docs_with_gold": 80,
+    "in_dict_eval": {
+      "all": {
+        "tp": 20,
+        "fp": 27,
+        "fn": 3,
+        "precision": 0.4255,
+        "recall": 0.8696,
+        "f1": 0.5714,
+        "exact_match": 0.9267,
+        "docs": 300,
+        "gold_positive_docs": 16
+      },
+      "note": {
+        "tp": 12,
+        "fp": 26,
+        "fn": 0,
+        "precision": 0.3158,
+        "recall": 1.0,
+        "f1": 0.48,
+        "exact_match": 0.7,
+        "docs": 60,
+        "gold_positive_docs": 7
+      },
+      "comment": {
+        "tp": 8,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.8889,
+        "recall": 0.7273,
+        "f1": 0.8,
+        "exact_match": 0.9833,
+        "docs": 240,
+        "gold_positive_docs": 9
+      }
+    }
+  }
+}

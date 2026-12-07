@@ -3,6 +3,7 @@ streamlit>=1.60
 pandas>=2.0
 plotly>=5.0
 requests>=2.28
+jieba>=0.42
 
 # 以下仅 modules/voice/scripts/ 下的离线评测脚本需要，
 # 启动看板与生成报告/AI 解读均不需要，可按需安装：
