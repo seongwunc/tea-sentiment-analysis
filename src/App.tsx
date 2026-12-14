@@ -11,11 +11,12 @@ import {
 import { AiInsightData, BootstrapData, FilterState } from './types';
 import { AutoIframe } from './components/AutoIframe';
 import { CompetitorTab } from './components/CompetitorTab';
+import { CommentUploadPanel } from './components/CommentUploadPanel';
 import { NeedsSupportPanel } from './components/NeedsSupportPanel';
 import { VoiceArtifactsPanel } from './components/VoiceArtifactsPanel';
 import { ReportModal } from './components/ReportModal';
 
-type TabKey = 'voice' | 'competitor' | 'needs' | 'marketing';
+type TabKey = 'voice' | 'competitor' | 'needs' | 'marketing' | 'comments';
 
 interface LiveSummary {
   filteredCount: number;
@@ -297,6 +298,15 @@ export const App: React.FC = () => {
               onClick={() => setActiveTab('marketing')}
             >
               营销分析
+            </button>
+            <button
+              type="button"
+              role="tab"
+              className="nav-link-btn"
+              aria-selected={activeTab === 'comments'}
+              onClick={() => setActiveTab('comments')}
+            >
+              评论分析
             </button>
           </nav>
 
@@ -649,6 +659,9 @@ export const App: React.FC = () => {
             </div>
           </div>
         )}
+        <div hidden={activeTab !== 'comments'}>
+          <CommentUploadPanel />
+        </div>
       </main>
 
       <ReportModal

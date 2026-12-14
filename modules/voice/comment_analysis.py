@@ -6,7 +6,7 @@ from zipfile import BadZipFile
 import numpy as np
 import pandas as pd
 
-from scripts.build_dataset import STOP_TEXTS, clean_text
+from .text_cleaning import STOP_TEXTS, clean_text
 from .scripts.sentiment_model import I2S, predict_aspects
 
 MAX_FILE_MB = 50

@@ -18,6 +18,7 @@ import {
 } from './server/dataStore.js';
 import { analyzeIssues } from './server/issueMiner.js';
 import { buildBrief, buildReport } from './server/reportBuilder.js';
+import { makeCommentUploadRouter } from './server/commentUpload.js';
 import {
   buildEvidencePack,
   generateInsight,
@@ -71,6 +72,7 @@ function readCsvRows(relPath: string) {
 
 async function startServer() {
   const app = express();
+  app.use('/api/comments', makeCommentUploadRouter(ROOT));
   app.use(express.json({ limit: '2mb' }));
 
   app.get('/api/health', (_req, res) => {

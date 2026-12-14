@@ -826,6 +826,39 @@ body {
   margin-top: 16px;
 }
 
+.comment-upload { padding: 20px clamp(14px, 3vw, 26px); }
+.comment-upload h2, .comment-upload h3, .comment-upload p { margin: 0 0 10px; }
+.comment-upload p { color: var(--muted); }
+.comment-upload [role="alert"] { color: #9e342d; }
+.comment-controls {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin: 12px 0;
+}
+.comment-controls label { display: grid; gap: 4px; font-size: 13px; min-width: 0; }
+.comment-controls input, .comment-controls select {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  padding: 7px;
+  max-width: 100%;
+  min-width: 0;
+}
+.comment-metrics { display: flex; flex-wrap: wrap; gap: 10px; }
+.comment-metrics > div {
+  display: grid;
+  flex: 1 1 90px;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.comment-metrics strong { font-size: 22px; }
+.comment-review summary { cursor: pointer; font-weight: 600; }
+.comment-text { min-width: 12em; overflow-wrap: anywhere; white-space: pre-wrap; }
+
 .section-subhead {
   display: flex;
   align-items: baseline;
