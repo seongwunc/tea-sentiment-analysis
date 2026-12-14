@@ -1,0 +1,9 @@
+﻿trial,topic_id,citation,matched_ids,among_saved_representatives
+lda_k14_s42,10,D0216,D0216-01,True
+bertopic_m8_s42_zh,0,D0032,D0032-01,True
+bertopic_m8_s42_zh,0,D0034,D0034-01,True
+bertopic_m8_s42_zh,2,D0096,D0096-01,True
+bertopic_m8_s42_zh,5,N0027,N0027,True
+bertopic_m8_s42_zh,7,D0130,D0130-01,True
+bertopic_m8_s42_zh,8,D0160,D0160-01,True
+bertopic_m8_s42_zh,8,D0363,D0363-01,True

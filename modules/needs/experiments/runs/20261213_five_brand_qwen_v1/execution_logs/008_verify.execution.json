@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-bert\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\verify_five_brand_qwen.py"
+  ],
+  "action": "verify",
+  "returncode": 0,
+  "seconds": 20.15403309999965,
+  "stdout": "logs/008_verify.stdout.txt",
+  "stderr": "logs/008_verify.stderr.txt"
+}

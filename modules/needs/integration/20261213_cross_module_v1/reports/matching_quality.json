@@ -1,0 +1,93 @@
+{
+  "authority_document_rows": 77060,
+  "authority_unique_doc_ids": 77060,
+  "need_excerpts": 310,
+  "need_source_docs": 302,
+  "missing_A_docs": 0,
+  "source_docs_with_multiple_need_excerpts": 6,
+  "max_need_excerpts_per_doc": 4,
+  "B": {
+    "versions": 2,
+    "matched_docs_each": {
+      "B_output_csv": 302,
+      "B_experiment_gzip": 302
+    },
+    "matched_excerpt_versions": 620,
+    "full_67640_disagreements": 19725,
+    "disagreeing_excerpts": 96,
+    "disagreeing_docs": 93,
+    "official_version_selected": false,
+    "missing_docs_each": {
+      "B_output_csv": 0,
+      "B_experiment_gzip": 0
+    },
+    "missing_excerpt_versions": 0
+  },
+  "C": {
+    "source_rows": 13708,
+    "matched_opinion_rows": 319,
+    "matched_source_docs": 173,
+    "missing_docs": 129,
+    "matched_need_excerpts": 175,
+    "unmatched_need_excerpts": 135,
+    "excerpt_opinion_links": 321,
+    "source_docs_with_multiple_opinions": 95,
+    "max_opinions_per_doc": 8,
+    "identical_source_opinion_rows_global": 1267,
+    "identical_source_opinion_rows_matched": 91,
+    "matched_opinion_brand_not_doc_primary": 2,
+    "literal_in_A_text_clean": 319,
+    "naive_left_join_rows": 456,
+    "naive_left_join_inflation_over310": 146,
+    "direct_comparison_pairs": 0,
+    "unique_matched_opinion_equivalence_classes": 228,
+    "duplicate_equivalence_groups_gt1": 72
+  },
+  "E": {
+    "events": 6,
+    "observed_events": 4,
+    "public_context_events": 2,
+    "cases": 20,
+    "case_links": 2,
+    "links_by_scope": {
+      "same_note_id_different_doc": 2
+    },
+    "direct_matched_docs": 0,
+    "thread_matched_docs": 1,
+    "context_candidate_links": 47,
+    "context_candidate_excerpts": 47,
+    "context_candidate_docs": 46,
+    "context_event_mention_confirmed": 0,
+    "missing_direct_case_docs": 302
+  },
+  "D_review": {
+    "rows": 30,
+    "decision_counts": {
+      "(blank)": 14,
+      "需修改": 6,
+      "同意": 9,
+      "不确定": 1
+    },
+    "normalized_states": {
+      "incomplete_signoff_details": 14,
+      "reviewed_revision_pending_application": 6,
+      "reviewed_agree_with_comment_scope": 9,
+      "reviewed_uncertain_needs_more_evidence": 1
+    },
+    "substantive_review_rows": 16,
+    "review_date_provided": 0,
+    "only_status_changed_not_substantive": 14,
+    "changed_cells": 78,
+    "immutable_source_cell_changes": 0,
+    "T14_members": 8,
+    "T14_member_decisions_completed": 0,
+    "prior18_evidence_explicit_pending": 18
+  },
+  "frozen_model_assignment_rows": 5580,
+  "frozen_trials": 18,
+  "need_brand_confirmed_rows": 0,
+  "new_sentence_sentiment_gold_rows": 0,
+  "opportunity_scores_generated": false,
+  "frozen_topic_catalog_rows_including_outliers": 176,
+  "legacy26_fine_topic_comembership_rows": 83
+}

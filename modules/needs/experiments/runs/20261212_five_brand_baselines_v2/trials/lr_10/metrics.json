@@ -1,0 +1,110 @@
+{
+  "config": {
+    "candidate_id": "lr_10",
+    "ngram_range": [
+      2,
+      4
+    ],
+    "alpha": 1.0,
+    "equivalent_C": 1.0,
+    "class_weight": "balanced"
+  },
+  "train": {
+    "n": 601,
+    "positive_class": "1=has_need",
+    "precision": 0.9953488372093023,
+    "recall": 1.0,
+    "f1": 0.9976689976689977,
+    "macro_f1": 0.9981876683040978,
+    "accuracy": 0.9983361064891847,
+    "per_class": {
+      "0": {
+        "precision": 1.0,
+        "recall": 0.9974160206718347,
+        "f1": 0.9987063389391979,
+        "support": 387
+      },
+      "1": {
+        "precision": 0.9953488372093023,
+        "recall": 1.0,
+        "f1": 0.9976689976689977,
+        "support": 214
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          386,
+          1
+        ],
+        [
+          0,
+          214
+        ]
+      ],
+      "TN": 386,
+      "FP": 1,
+      "FN": 0,
+      "TP": 214
+    },
+    "zero_division_policy": 0
+  },
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.6833333333333333,
+    "recall": 0.5774647887323944,
+    "f1": 0.6259541984732825,
+    "macro_f1": 0.7245294458070384,
+    "accuracy": 0.7598039215686274,
+    "per_class": {
+      "0": {
+        "precision": 0.7916666666666666,
+        "recall": 0.8571428571428571,
+        "f1": 0.8231046931407942,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.6833333333333333,
+        "recall": 0.5774647887323944,
+        "f1": 0.6259541984732825,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          114,
+          19
+        ],
+        [
+          30,
+          41
+        ]
+      ],
+      "TN": 114,
+      "FP": 19,
+      "FN": 30,
+      "TP": 41
+    },
+    "zero_division_policy": 0
+  },
+  "seconds": 0.4790412000147626,
+  "vocabulary_size": 52572,
+  "iterations": [
+    17
+  ],
+  "warnings": []
+}

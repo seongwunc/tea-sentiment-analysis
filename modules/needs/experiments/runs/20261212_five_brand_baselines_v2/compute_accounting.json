@@ -1,0 +1,10 @@
+{
+  "formal_candidates": 12,
+  "verification_refits": 1,
+  "formal_trial_fit_predict_save_seconds_sum": 5.291081100003794,
+  "trial_time_excludes_process_imports_finalization_verification_and_reporting": true,
+  "paid_api_calls": 0,
+  "api_fee_cny": 0,
+  "electricity_hardware_cost_measured": false,
+  "new_model_downloads": false
+}

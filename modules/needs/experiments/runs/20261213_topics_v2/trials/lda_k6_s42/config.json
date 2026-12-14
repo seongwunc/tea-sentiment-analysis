@@ -1,0 +1,6 @@
+{
+  "id": "lda_k6_s42",
+  "method": "lda",
+  "k": 6,
+  "seed": 42
+}

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "id": "bertopic_m15_s2026_zh",
+    "method": "bertopic",
+    "min_cluster_size": 15,
+    "seed": 2026
+  },
+  "n": 310,
+  "topic_count": 5,
+  "topics_with_assigned_text": 5,
+  "empty_topic_count": 0,
+  "outlier_count": 52,
+  "outlier_ratio": 0.16774193548387098,
+  "assigned_coverage": 0.832258064516129,
+  "coherence_c_npmi": -0.573755696949289,
+  "topic_npmi": [
+    -0.43088234230380795,
+    -0.46213286519907787,
+    -0.643263908263965,
+    -0.6345285571215573,
+    -0.6979708118580368
+  ],
+  "topic_diversity": 0.9,
+  "coherence_reference_windows": 323,
+  "coherence_top_n": 10,
+  "coherence_window_size": 20,
+  "seconds_fit_save_excludes_import_and_evaluation": 19.45996710000327,
+  "cpu_peak_rss_bytes": 975917056,
+  "model_artifact": "model.pkl",
+  "model_artifact_bytes": 676982,
+  "embedding_shared_seconds": 2.7321554999798536,
+  "seed": 2026,
+  "fit_input_fields": "token_text only; BERTopic receives separately cached embeddings of model_text, no manual labels",
+  "independent_test_opened": false
+}

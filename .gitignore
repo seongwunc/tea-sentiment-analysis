@@ -28,3 +28,24 @@ Thumbs.db
 
 # ===== 工作记忆（本地协作记录，非项目交付）=====
 .workbuddy/
+
+# D experimental environments, pretrained weights and sealed evaluation data
+.venv-*/
+node_modules/
+dist/
+modules/needs/experiments/pretrained/
+modules/needs/experiments/**/last_training_state.pt
+modules/needs/experiments/**/*.safetensors
+modules/needs/experiments/**/*.bin
+modules/needs/experiments/**/*.pkl
+modules/needs/experiments/**/*.joblib
+modules/needs/experiments/**/*.npy
+modules/needs/experiments/**/*.npz
+annotation/needs_experiment_*/independent_test*/
+annotation/needs_experiment_*/test_reserved*/
+
+# Local delivery and blind-test return files
+modules/needs/experiments/**/*.pt
+.local/
+.local-test/
+annotation/needs_experiment_*/blind_test/

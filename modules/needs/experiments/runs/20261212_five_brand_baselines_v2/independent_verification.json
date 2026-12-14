@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "all12_train_and_dev_metrics_fraction_checked": true,
+  "same204_ids_text_gold_source_fields": true,
+  "selected_by_frozen_policy": true,
+  "selected_model_reloaded_predictions_probabilities_exact": true,
+  "fresh_train_only_refit_vocabulary_idf_weights_exact": true,
+  "rules_v1_replayed_exact": true,
+  "error_files_and_brand_metrics_checked": true,
+  "fraction_metrics": {
+    "rules_v1": {
+      "precision": "25/29",
+      "recall": "25/71",
+      "f1": "1/2",
+      "macro_f1": "103/154",
+      "accuracy": "77/102"
+    },
+    "tfidf_lr": {
+      "precision": "24/37",
+      "recall": "48/71",
+      "f1": "96/145",
+      "macro_f1": "28139/38135",
+      "accuracy": "155/204"
+    }
+  },
+  "historical_files_unchanged": 510,
+  "test_content_or_gold_opened": false,
+  "staging_manifest_post_capture_log_changes": [
+    "logs\\003_finalize.stdout.txt"
+  ],
+  "staging_manifest_note": "Finalization log stdout was completed after the staged manifest; final packaging manifest records the closed log, no prediction or metric changed."
+}

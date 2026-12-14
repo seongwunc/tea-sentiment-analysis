@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "authority_docs": 77060,
+  "excerpts": 310,
+  "docs": 302,
+  "brandCounts": {
+    "喜茶": 51,
+    "蜜雪冰城": 69,
+    "霸王茶姬": 58,
+    "茉莉奶白": 61,
+    "一点点": 71
+  },
+  "categoryCounts": {
+    "奶茶": 216,
+    "果茶": 102,
+    "纯茶": 35,
+    "咖啡": 16
+  },
+  "valid_excerpts": 310,
+  "topic_counts_by_trial": {
+    "lda_k10_s42": 10,
+    "bertopic_m25_s42_zh": 4,
+    "bertopic_m8_s42_zh": 16
+  },
+  "sentiment_conflict_docs": 93,
+  "checked_fields_per_document": 11,
+  "independent_test_read": false,
+  "date_range": [
+    "2025-01-19",
+    "2026-11-22"
+  ]
+}

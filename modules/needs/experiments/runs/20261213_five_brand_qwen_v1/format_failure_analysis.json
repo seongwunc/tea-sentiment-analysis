@@ -1,0 +1,72 @@
+{
+  "n": 204,
+  "successful_parses": 148,
+  "failures": 56,
+  "format_failure_count": 56,
+  "format_failure_rate": 0.27450980392156865,
+  "total_failure_rate": 0.27450980392156865,
+  "status_counts": {
+    "ok": 148,
+    "schema_error": 55,
+    "parse_error": 1
+  },
+  "raw_invalid_output_counts": {
+    "1": 36,
+    "```json\n{\n  \"has_need\": 0\n}\n```": 1,
+    "0": 19
+  },
+  "fallback_strategy": "invalid_output_to_0, unchanged from original frozen protocol",
+  "fallback_count": 56,
+  "format_repair_count": 0,
+  "retry_count": 0,
+  "fallback_TN": 48,
+  "fallback_FN": 8,
+  "valid_only_is_diagnostic_not_four_method_score": true,
+  "by_source_brand": [
+    {
+      "brand_primary": "一点点",
+      "n": 22,
+      "failures": 9,
+      "format_failure_rate": 0.4090909090909091,
+      "fallback_to_0": 9,
+      "fallback_TN": 8,
+      "fallback_FN": 1
+    },
+    {
+      "brand_primary": "喜茶",
+      "n": 19,
+      "failures": 2,
+      "format_failure_rate": 0.10526315789473684,
+      "fallback_to_0": 2,
+      "fallback_TN": 2,
+      "fallback_FN": 0
+    },
+    {
+      "brand_primary": "茉莉奶白",
+      "n": 19,
+      "failures": 3,
+      "format_failure_rate": 0.15789473684210525,
+      "fallback_to_0": 3,
+      "fallback_TN": 2,
+      "fallback_FN": 1
+    },
+    {
+      "brand_primary": "蜜雪冰城",
+      "n": 25,
+      "failures": 3,
+      "format_failure_rate": 0.12,
+      "fallback_to_0": 3,
+      "fallback_TN": 3,
+      "fallback_FN": 0
+    },
+    {
+      "brand_primary": "霸王茶姬",
+      "n": 119,
+      "failures": 39,
+      "format_failure_rate": 0.3277310924369748,
+      "fallback_to_0": 39,
+      "fallback_TN": 33,
+      "fallback_FN": 6
+    }
+  ]
+}

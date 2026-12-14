@@ -1,0 +1,1 @@
+EMBEDDINGS_COMPLETE {'rows': 310, 'shape': [310, 384], 'native_max_length': 128, 'encoded_chunks': 310, 'chunked_rows': 0, 'seconds_including_load': 2.7321554999798536, 'peak_gpu_allocated_bytes': 540476928, 'dtype': 'float32', 'model_revision': 'e8f8c211226b894fcb81acc59f3b34ba3efd5f42', 'no_truncation': True}

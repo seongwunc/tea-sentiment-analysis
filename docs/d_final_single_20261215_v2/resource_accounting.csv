@@ -1,0 +1,5 @@
+﻿method,n_inputs,invocations,load_seconds,total_seconds_including_reloads,max_sampled_process_rss_bytes,peak_gpu_allocated_bytes,peak_gpu_reserved_bytes,api_charge_cny,electricity,device
+rules,250,1,0.0012582999770529568,0.24030170001788065,26091520,0,0,0,not metered,cpu
+tfidf,250,1,1.864383599953726,2.354530899960082,133038080,0,0,0,not metered,cpu
+bert,250,2,16.73451749997912,19.00468210002873,1168625664,596576768,752877568,0,not metered,cuda
+qwen,250,4,37.450736900034826,137.61313309997786,1663143936,3229906432,3447717888,0,not metered,cuda

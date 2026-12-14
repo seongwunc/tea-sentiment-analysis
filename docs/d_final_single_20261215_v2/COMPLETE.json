@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "scope": "250 holdout inputs,235 single-human AI-assisted reviewed labels; not250 full binary gold",
+  "files_sha256": {
+    "by_brand_holdout235.csv": "696228036dd7fbdcfc6112ca0bec1a72896d5e8c9000c4dd5dffb15c72d868b9",
+    "four_methods_holdout235.csv": "eb1e578b36f1825ba25110b642477c0102df84bce26266a1eeb25dac1c4bc980",
+    "independent_verification.json": "5bc98ea48ee5e4392d19f1ee83454f36b363242b0d37062bb861d21a2a565314",
+    "label_counts_by_brand.csv": "55d8ff5bc3f8d2cdaa3debcdd8670da6faf5d759dfdf3838ea1c605db8d3f13f",
+    "metrics_by_method.json": "c92e56739b8fdd497084b07598364bec16d9aea91c4c3cd9ec2002d3606cda77",
+    "protocol.json": "724c72c62018f2b0165f6151c2706b3d3ccc4c09116a165d9bb9be35d99505bb",
+    "qwen_format_audit.json": "7160fc8557a4425dbe48e859f20e4f88f4fc27570bdb29776ec40431b3abc641",
+    "release_summary.json": "66f976aa3b21a75a5e2cd8a3020b39d54d124351d3dbdda724c0fba4bc781b6b",
+    "resource_accounting.csv": "598c14bf511fa834311d7ceed2b4709c5988d9516f04e3909dcb37651edf164e"
+  }
+}

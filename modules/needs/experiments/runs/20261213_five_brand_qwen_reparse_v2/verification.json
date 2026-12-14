@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "exact_fraction_scores": {
+    "precision": "63/158",
+    "recall": "63/71",
+    "f1": "126/229",
+    "macro_f1": "19979/40991",
+    "accuracy": "101/204"
+  },
+  "strict_files_unchanged": 295,
+  "raw_sources": 204,
+  "parser_tests": 13,
+  "no_new_generation": true
+}

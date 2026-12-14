@@ -1,0 +1,22 @@
+﻿sentence_id,doc_id,note_id,trial,model_topic_id,doc_primary_brand,raw_excerpt_complete_stored,source_full_text_raw_A,source_full_text_clean_A,historical_source_full_text,legacy_topic,legacy_need_type,stored_excerpt_contains_ellipsis,scope_note,human_member_decision,human_member_reviewer,human_member_comment,human_member_review_date
+D0010-01,n_6afbe766000000002b02abea,6afbe766000000002b02abea,bertopic_m8_s42_zh,14,喜茶,好难喝，这个拉面布丁一点味都没有#奶茶测评[话题]#,"喜茶新品
+好难喝，这个拉面布丁一点味都没有#奶茶测评[话题]#",喜茶新品 好难喝，这个拉面布丁一点味都没有,"喜茶新品
+好难喝，这个拉面布丁一点味都没有#奶茶测评[话题]#
+[标签] 奶茶测评",口味改进,痛点,false,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+D0099-01,c_6aba05f80000000006010522,6ab9d490000000001c02e89f,bertopic_m8_s42_zh,14,喜茶,我今天刚喝，我觉得挺好喝的，就是后面冰化了还是很甜，建议可以选少少甜，奶盖超级厚，很喜欢[哇R][偷笑R],我今天刚喝，我觉得挺好喝的，就是后面冰化了还是很甜，建议可以选少少甜，奶盖超级厚，很喜欢[哇R][偷笑R],我今天刚喝，我觉得挺好喝的，就是后面冰化了还是很甜，建议可以选少少甜，奶盖超级厚，很喜欢[哇R][偷笑R],我今天刚喝，我觉得挺好喝的，就是后面冰化了还是很甜，建议可以选少少甜，奶盖超级厚，很喜欢[哇R][偷笑R],甜度可选,建议,false,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+D0130-01,n_6a7f31760000000028031056,6a7f31760000000028031056,bertopic_m8_s42_zh,14,蜜雪冰城,五分糖我真的敲爱[喝奶茶R][喝奶茶R][喝奶茶R][喝奶茶R]（但是喝之前要摇晃一下🫨，不然第一口真的很齁甜🍭…,"有没有人懂这杯的好喝程度……
+真的ju好喝…谁来懂一下我们小雪的满杯百香果🥤！！五分糖我真的敲爱[喝奶茶R][喝奶茶R][喝奶茶R][喝奶茶R]（但是喝之前要摇晃一下🫨，不然第一口真的很齁甜🍭…
+	
+#好喝到爆炸[话题]# #喝一口就爱上[话题]# #蜜雪[话题]##生活[话题]##日常[话题]##美食[话题]##宝宝辅食[话题]##测评[话题]##奶茶[话题]##宝藏饮品[话题]#",有没有人懂这杯的好喝程度…… 真的ju好喝…谁来懂一下我们小雪的满杯百香果 ！！五分糖我真的敲爱[喝奶茶R][喝奶茶R][喝奶茶R][喝奶茶R]（但是喝之前要摇晃一下 ，不然第一口真的很齁甜 …,"有没有人懂这杯的好喝程度……
+真的ju好喝…谁来懂一下我们小雪的满杯百香果🥤！！五分糖我真的敲爱[喝奶茶R][喝奶茶R][喝奶茶R][喝奶茶R]（但是喝之前要摇晃一下🫨，不然第一口真的很齁甜🍭…
+	
+#好喝到爆炸[话题]# #喝一口就爱上[话题]# #蜜雪[话题]##生活[话题]##日常[话题]##美食[话题]##宝宝辅食[话题]##测评[话题]##奶茶[话题]##宝藏饮品[话题]#
+[标签] 好喝到爆炸,喝一口就爱上,蜜雪,生活,日常,美食,宝宝辅食,测评,奶茶,宝藏饮品",减少甜度,痛点,true,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+D0155-01,c_6a1803c90000000029026b8e,6a17fe77000000000603414f,bertopic_m8_s42_zh,14,蜜雪冰城,不敢点7分怕太甜结果5分淡如水啊简直[生气R],不敢点7分怕太甜结果5分淡如水啊简直[生气R],不敢点7分怕太甜结果5分淡如水啊简直[生气R],不敢点7分怕太甜结果5分淡如水啊简直[生气R],甜度可选,痛点,false,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+D0234-01,c_6ad4ba28000000001103c4e1,6ab12ad70000000038035a2b,bertopic_m8_s42_zh,14,蜜雪冰城,难喝 8块钱一个中杯的小甜水,难喝 8块钱一个中杯的小甜水,难喝 8块钱一个中杯的小甜水,难喝 8块钱一个中杯的小甜水,口味改进,痛点,false,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+D0342-01,c_6af18033000000000a01e20f,6af171fa000000003300e1ec,bertopic_m8_s42_zh,14,霸王茶姬,真的难喝，味道很奇怪，喝不出来果香，还睡不着,真的难喝，味道很奇怪，喝不出来果香，还睡不着,真的难喝，味道很奇怪，喝不出来果香，还睡不着,真的难喝，味道很奇怪，喝不出来果香，还睡不着,口味改进,痛点,false,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+D0373-01,n_6acf7f8c0000000014032e83,6acf7f8c0000000014032e83,bertopic_m8_s42_zh,14,茉莉奶白,茉莉奶白真心难喝，既没有奶味，也没有花香味，喝完没一会儿就去洗手间了，万幸没腹泻……[汗颜R][汗颜R]#茉莉奶白[话题]#,"难喝的茉莉奶白
+茉莉奶白真心难喝，既没有奶味，也没有花香味，喝完没一会儿就去洗手间了，万幸没腹泻……[汗颜R][汗颜R]#茉莉奶白[话题]#",难喝的茉莉奶白 茉莉奶白真心难喝，既没有奶味，也没有花香味，喝完没一会儿就去洗手间了，万幸没腹泻……[汗颜R][汗颜R],"难喝的茉莉奶白
+茉莉奶白真心难喝，既没有奶味，也没有花香味，喝完没一会儿就去洗手间了，万幸没腹泻……[汗颜R][汗颜R]#茉莉奶白[话题]#
+[标签] 茉莉奶白",奶香调整,痛点,true,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,
+N0038,c_6ab869980000000008033636,6ab53e52000000001501570f,bertopic_m8_s42_zh,14,蜜雪冰城,这杯我真吸不来 太甜了 不加糖也甜到发麻,这杯我真吸不来 太甜了 不加糖也甜到发麻,这杯我真吸不来 太甜了 不加糖也甜到发麻,这杯我真吸不来 太甜了 不加糖也甜到发麻,减少甜度,痛点,false,Full stored excerpt plus authoritative A full context; historical ellipsis is not silently reconstructed,,,,

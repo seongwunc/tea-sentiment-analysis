@@ -1,0 +1,24 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-topics\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "bertopic": "0.17.4",
+    "sentence-transformers": "3.4.1",
+    "umap-learn": "0.6.0",
+    "hdbscan": "0.8.44",
+    "numba": "0.68.1",
+    "jieba": "0.42.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "matplotlib": "3.11.2",
+    "plotly": "7.2.0",
+    "psutil": "7.2.2"
+  },
+  "isolated_topics_venv": true,
+  "read_only_shared_torch_path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-bert\\Lib\\site-packages",
+  "LDA_implementation": "sklearn LatentDirichletAllocation, not gensim"
+}

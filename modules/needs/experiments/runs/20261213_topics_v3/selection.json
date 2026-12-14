@@ -1,0 +1,88 @@
+{
+  "selected": {
+    "lda": "lda_k10_s42",
+    "bertopic": "bertopic_m25_s42_zh"
+  },
+  "rule": "seed42 configurations per method: max mean top10 sliding-window NPMI, then diversity, then assigned coverage, then first config. Other seeds stability only; no classification F1 used. All configurations retained.",
+  "selected_metrics": {
+    "lda": {
+      "config": {
+        "id": "lda_k10_s42",
+        "method": "lda",
+        "k": 10,
+        "seed": 42
+      },
+      "n": 310,
+      "topic_count": 10,
+      "topics_with_assigned_text": 10,
+      "empty_topic_count": 0,
+      "outlier_count": 0,
+      "outlier_ratio": 0.0,
+      "assigned_coverage": 1.0,
+      "coherence_c_npmi": -0.5686620617514546,
+      "topic_npmi": [
+        -0.5270213932810823,
+        -0.5875461751036609,
+        -0.7148216197278796,
+        -0.4765476249830251,
+        -0.6646165168001841,
+        -0.5640938182228135,
+        -0.500168668658854,
+        -0.5584450414348118,
+        -0.47800994987178647,
+        -0.6153498094304488
+      ],
+      "topic_diversity": 0.72,
+      "coherence_reference_windows": 323,
+      "coherence_top_n": 10,
+      "coherence_window_size": 20,
+      "seconds_fit_save_excludes_import_and_evaluation": 0.7947544000053313,
+      "cpu_peak_rss_bytes": 133795840,
+      "model_artifact": "model.joblib",
+      "model_artifact_bytes": 131590,
+      "embedding_shared_seconds": 0,
+      "seed": 42,
+      "fit_input_fields": "token_text only; BERTopic receives separately cached embeddings of model_text, no manual labels",
+      "independent_test_opened": false
+    },
+    "bertopic": {
+      "config": {
+        "id": "bertopic_m25_s42_zh",
+        "method": "bertopic",
+        "min_cluster_size": 25,
+        "seed": 42
+      },
+      "n": 310,
+      "topic_count": 4,
+      "topics_with_assigned_text": 4,
+      "empty_topic_count": 0,
+      "outlier_count": 79,
+      "outlier_ratio": 0.25483870967741934,
+      "assigned_coverage": 0.7451612903225806,
+      "coherence_c_npmi": -0.49975396620462353,
+      "topic_npmi": [
+        -0.274129909059954,
+        -0.4155900740226549,
+        -0.6651504081075057,
+        -0.6441454736283796
+      ],
+      "topic_diversity": 0.95,
+      "coherence_reference_windows": 323,
+      "coherence_top_n": 10,
+      "coherence_window_size": 20,
+      "seconds_fit_save_excludes_import_and_evaluation": 19.675514900009148,
+      "cpu_peak_rss_bytes": 972869632,
+      "model_artifact": "model.pkl",
+      "model_artifact_bytes": 675110,
+      "embedding_shared_seconds": 2.7321554999798536,
+      "seed": 42,
+      "fit_input_fields": "token_text only; BERTopic receives separately cached embeddings of model_text, no manual labels",
+      "independent_test_opened": false
+    }
+  },
+  "exploratory_fine_grain_view": "bertopic_m8_s42_zh",
+  "fine_grain_selection_reason": "predeclared smallest cluster parameter provides detail; auxiliary review only, does not replace metric-selected primary",
+  "successful_models": 18,
+  "failed_model_attempts": [],
+  "classification_results_unchanged": true
+}

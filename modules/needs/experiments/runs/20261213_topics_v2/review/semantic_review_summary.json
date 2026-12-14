@@ -1,0 +1,22 @@
+{
+  "reviewer": "AI assistant; qualitative only, not human gold",
+  "human_signoff": "pending",
+  "by_model": {
+    "bertopic_m25_s42_zh": {
+      "混杂": 2,
+      "部分明确": 1
+    },
+    "bertopic_m8_s42_zh": {
+      "部分明确": 5,
+      "混杂": 6,
+      "较明确": 5
+    },
+    "lda_k14_s42": {
+      "混杂": 10,
+      "部分明确": 4
+    }
+  },
+  "not_interpretability_accuracy": true,
+  "reserved_metadata_group_count": 250,
+  "source_excerpt_reserved_overlap": 0
+}

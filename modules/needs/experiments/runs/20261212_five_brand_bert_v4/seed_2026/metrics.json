@@ -1,0 +1,960 @@
+{
+  "seed": 2026,
+  "selected_epoch": 4,
+  "train": {
+    "n": 601,
+    "positive_class": "1=has_need",
+    "precision": 0.9812206572769953,
+    "recall": 0.9766355140186916,
+    "f1": 0.9789227166276346,
+    "macro_f1": 0.983654906700914,
+    "accuracy": 0.9850249584026622,
+    "per_class": {
+      "0": {
+        "precision": 0.9871134020618557,
+        "recall": 0.9896640826873385,
+        "f1": 0.9883870967741935,
+        "support": 387
+      },
+      "1": {
+        "precision": 0.9812206572769953,
+        "recall": 0.9766355140186916,
+        "f1": 0.9789227166276346,
+        "support": 214
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          383,
+          4
+        ],
+        [
+          5,
+          209
+        ]
+      ],
+      "TN": 383,
+      "FP": 4,
+      "FN": 5,
+      "TP": 209
+    },
+    "zero_division_policy": 0,
+    "loss": 0.042628864666288985
+  },
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.7796610169491526,
+    "recall": 0.647887323943662,
+    "f1": 0.7076923076923076,
+    "macro_f1": 0.7855008301051467,
+    "accuracy": 0.8137254901960784,
+    "per_class": {
+      "0": {
+        "precision": 0.8275862068965517,
+        "recall": 0.9022556390977443,
+        "f1": 0.8633093525179857,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.7796610169491526,
+        "recall": 0.647887323943662,
+        "f1": 0.7076923076923076,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          120,
+          13
+        ],
+        [
+          25,
+          46
+        ]
+      ],
+      "TN": 120,
+      "FP": 13,
+      "FN": 25,
+      "TP": 46
+    },
+    "zero_division_policy": 0,
+    "loss": 0.634596674173486
+  },
+  "final_epoch": {
+    "seed": 2026,
+    "epoch": 5,
+    "online_training_loss": 0.05167268635627632,
+    "train": {
+      "n": 601,
+      "positive_class": "1=has_need",
+      "precision": 0.9813953488372092,
+      "recall": 0.985981308411215,
+      "f1": 0.9836829836829836,
+      "macro_f1": 0.9873136781286845,
+      "accuracy": 0.9883527454242929,
+      "per_class": {
+        "0": {
+          "precision": 0.9922279792746114,
+          "recall": 0.9896640826873385,
+          "f1": 0.9909443725743855,
+          "support": 387
+        },
+        "1": {
+          "precision": 0.9813953488372092,
+          "recall": 0.985981308411215,
+          "f1": 0.9836829836829836,
+          "support": 214
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            383,
+            4
+          ],
+          [
+            3,
+            211
+          ]
+        ],
+        "TN": 383,
+        "FP": 4,
+        "FN": 3,
+        "TP": 211
+      },
+      "zero_division_policy": 0,
+      "loss": 0.031879913898652884
+    },
+    "dev": {
+      "n": 204,
+      "positive_class": "1=has_need",
+      "precision": 0.7083333333333334,
+      "recall": 0.7183098591549296,
+      "f1": 0.7132867132867133,
+      "macro_f1": 0.7792848660773188,
+      "accuracy": 0.7990196078431373,
+      "per_class": {
+        "0": {
+          "precision": 0.8484848484848485,
+          "recall": 0.8421052631578947,
+          "f1": 0.8452830188679245,
+          "support": 133
+        },
+        "1": {
+          "precision": 0.7083333333333334,
+          "recall": 0.7183098591549296,
+          "f1": 0.7132867132867133,
+          "support": 71
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            112,
+            21
+          ],
+          [
+            20,
+            51
+          ]
+        ],
+        "TN": 112,
+        "FP": 21,
+        "FN": 20,
+        "TP": 51
+      },
+      "zero_division_policy": 0,
+      "loss": 0.7215001492249761
+    },
+    "train_dev_f1_gap": 0.27039627039627023,
+    "seconds": 26.162476600002265,
+    "optimizer_steps": 188,
+    "gpu_max_memory_allocated_bytes": 1492383232
+  },
+  "train_dev_f1_gap": 0.271230408935327,
+  "by_source_brand": {
+    "一点点": {
+      "n": 22,
+      "positive_class": "1=has_need",
+      "precision": 0.7142857142857143,
+      "recall": 0.625,
+      "f1": 0.6666666666666666,
+      "macro_f1": 0.7471264367816093,
+      "accuracy": 0.7727272727272727,
+      "per_class": {
+        "0": {
+          "precision": 0.8,
+          "recall": 0.8571428571428571,
+          "f1": 0.8275862068965518,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.7142857142857143,
+          "recall": 0.625,
+          "f1": 0.6666666666666666,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            12,
+            2
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "TN": 12,
+        "FP": 2,
+        "FN": 3,
+        "TP": 5
+      },
+      "zero_division_policy": 0
+    },
+    "喜茶": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "f1": 0.7272727272727272,
+      "macro_f1": 0.8080808080808081,
+      "accuracy": 0.8421052631578947,
+      "per_class": {
+        "0": {
+          "precision": 0.8571428571428571,
+          "recall": 0.9230769230769231,
+          "f1": 0.888888888888889,
+          "support": 13
+        },
+        "1": {
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727272,
+          "support": 6
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            12,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "TN": 12,
+        "FP": 1,
+        "FN": 2,
+        "TP": 4
+      },
+      "zero_division_policy": 0
+    },
+    "茉莉奶白": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6666666666666665,
+      "macro_f1": 0.7816091954022988,
+      "accuracy": 0.8421052631578947,
+      "per_class": {
+        "0": {
+          "precision": 0.8666666666666667,
+          "recall": 0.9285714285714286,
+          "f1": 0.896551724137931,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666665,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            13,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "TN": 13,
+        "FP": 1,
+        "FN": 2,
+        "TP": 3
+      },
+      "zero_division_policy": 0
+    },
+    "蜜雪冰城": {
+      "n": 25,
+      "positive_class": "1=has_need",
+      "precision": 0.7777777777777778,
+      "recall": 0.6363636363636364,
+      "f1": 0.7000000000000001,
+      "macro_f1": 0.75,
+      "accuracy": 0.76,
+      "per_class": {
+        "0": {
+          "precision": 0.75,
+          "recall": 0.8571428571428571,
+          "f1": 0.7999999999999999,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.7777777777777778,
+          "recall": 0.6363636363636364,
+          "f1": 0.7000000000000001,
+          "support": 11
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            12,
+            2
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "TN": 12,
+        "FP": 2,
+        "FN": 4,
+        "TP": 7
+      },
+      "zero_division_policy": 0
+    },
+    "霸王茶姬": {
+      "n": 119,
+      "positive_class": "1=has_need",
+      "precision": 0.7941176470588235,
+      "recall": 0.6585365853658537,
+      "f1": 0.72,
+      "macro_f1": 0.7955828220858896,
+      "accuracy": 0.8235294117647058,
+      "per_class": {
+        "0": {
+          "precision": 0.8352941176470589,
+          "recall": 0.9102564102564102,
+          "f1": 0.8711656441717791,
+          "support": 78
+        },
+        "1": {
+          "precision": 0.7941176470588235,
+          "recall": 0.6585365853658537,
+          "f1": 0.72,
+          "support": 41
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            71,
+            7
+          ],
+          [
+            14,
+            27
+          ]
+        ],
+        "TN": 71,
+        "FP": 7,
+        "FN": 14,
+        "TP": 27
+      },
+      "zero_division_policy": 0
+    }
+  },
+  "dev_actual_counts": {
+    "0": 133,
+    "1": 71
+  },
+  "dev_prediction_counts": {
+    "0": 145,
+    "1": 59
+  },
+  "checkpoint_reload_verified": true,
+  "epochs": [
+    {
+      "seed": 2026,
+      "epoch": 1,
+      "online_training_loss": 0.6262048603889351,
+      "train": {
+        "n": 601,
+        "positive_class": "1=has_need",
+        "precision": 0.7217741935483871,
+        "recall": 0.8364485981308412,
+        "f1": 0.774891774891775,
+        "macro_f1": 0.8171756171756173,
+        "accuracy": 0.826955074875208,
+        "per_class": {
+          "0": {
+            "precision": 0.9008498583569405,
+            "recall": 0.8217054263565892,
+            "f1": 0.8594594594594595,
+            "support": 387
+          },
+          "1": {
+            "precision": 0.7217741935483871,
+            "recall": 0.8364485981308412,
+            "f1": 0.774891774891775,
+            "support": 214
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              318,
+              69
+            ],
+            [
+              35,
+              179
+            ]
+          ],
+          "TN": 318,
+          "FP": 69,
+          "FN": 35,
+          "TP": 179
+        },
+        "zero_division_policy": 0,
+        "loss": 0.43495254255769256
+      },
+      "dev": {
+        "n": 204,
+        "positive_class": "1=has_need",
+        "precision": 0.6329113924050633,
+        "recall": 0.704225352112676,
+        "f1": 0.6666666666666666,
+        "macro_f1": 0.7364341085271318,
+        "accuracy": 0.7549019607843137,
+        "per_class": {
+          "0": {
+            "precision": 0.832,
+            "recall": 0.7819548872180451,
+            "f1": 0.8062015503875969,
+            "support": 133
+          },
+          "1": {
+            "precision": 0.6329113924050633,
+            "recall": 0.704225352112676,
+            "f1": 0.6666666666666666,
+            "support": 71
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              104,
+              29
+            ],
+            [
+              21,
+              50
+            ]
+          ],
+          "TN": 104,
+          "FP": 29,
+          "FN": 21,
+          "TP": 50
+        },
+        "zero_division_policy": 0,
+        "loss": 0.4937976312403585
+      },
+      "train_dev_f1_gap": 0.10822510822510834,
+      "seconds": 31.282373699970776,
+      "optimizer_steps": 38,
+      "gpu_max_memory_allocated_bytes": 1492383232
+    },
+    {
+      "seed": 2026,
+      "epoch": 2,
+      "online_training_loss": 0.35549142237709286,
+      "train": {
+        "n": 601,
+        "positive_class": "1=has_need",
+        "precision": 0.8613445378151261,
+        "recall": 0.9579439252336449,
+        "f1": 0.9070796460176992,
+        "macro_f1": 0.9255398230088496,
+        "accuracy": 0.930116472545757,
+        "per_class": {
+          "0": {
+            "precision": 0.9752066115702479,
+            "recall": 0.9147286821705426,
+            "f1": 0.944,
+            "support": 387
+          },
+          "1": {
+            "precision": 0.8613445378151261,
+            "recall": 0.9579439252336449,
+            "f1": 0.9070796460176992,
+            "support": 214
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              354,
+              33
+            ],
+            [
+              9,
+              205
+            ]
+          ],
+          "TN": 354,
+          "FP": 33,
+          "FN": 9,
+          "TP": 205
+        },
+        "zero_division_policy": 0,
+        "loss": 0.21992075961461283
+      },
+      "dev": {
+        "n": 204,
+        "positive_class": "1=has_need",
+        "precision": 0.6590909090909091,
+        "recall": 0.8169014084507042,
+        "f1": 0.729559748427673,
+        "macro_f1": 0.7784344926877321,
+        "accuracy": 0.7892156862745098,
+        "per_class": {
+          "0": {
+            "precision": 0.8879310344827587,
+            "recall": 0.7744360902255639,
+            "f1": 0.8273092369477912,
+            "support": 133
+          },
+          "1": {
+            "precision": 0.6590909090909091,
+            "recall": 0.8169014084507042,
+            "f1": 0.729559748427673,
+            "support": 71
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              103,
+              30
+            ],
+            [
+              13,
+              58
+            ]
+          ],
+          "TN": 103,
+          "FP": 30,
+          "FN": 13,
+          "TP": 58
+        },
+        "zero_division_policy": 0,
+        "loss": 0.5212735485504655
+      },
+      "train_dev_f1_gap": 0.17751989759002618,
+      "seconds": 31.746279100014362,
+      "optimizer_steps": 75,
+      "gpu_max_memory_allocated_bytes": 1492383232
+    },
+    {
+      "seed": 2026,
+      "epoch": 3,
+      "online_training_loss": 0.18647069185228396,
+      "train": {
+        "n": 601,
+        "positive_class": "1=has_need",
+        "precision": 0.9411764705882353,
+        "recall": 0.9719626168224299,
+        "f1": 0.9563218390804599,
+        "macro_f1": 0.9657750003746498,
+        "accuracy": 0.9683860232945092,
+        "per_class": {
+          "0": {
+            "precision": 0.9842105263157894,
+            "recall": 0.9664082687338501,
+            "f1": 0.9752281616688397,
+            "support": 387
+          },
+          "1": {
+            "precision": 0.9411764705882353,
+            "recall": 0.9719626168224299,
+            "f1": 0.9563218390804599,
+            "support": 214
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              374,
+              13
+            ],
+            [
+              6,
+              208
+            ]
+          ],
+          "TN": 374,
+          "FP": 13,
+          "FN": 6,
+          "TP": 208
+        },
+        "zero_division_policy": 0,
+        "loss": 0.09679246530209523
+      },
+      "dev": {
+        "n": 204,
+        "positive_class": "1=has_need",
+        "precision": 0.6626506024096386,
+        "recall": 0.7746478873239436,
+        "f1": 0.7142857142857142,
+        "macro_f1": 0.7705286839145107,
+        "accuracy": 0.7843137254901961,
+        "per_class": {
+          "0": {
+            "precision": 0.8677685950413223,
+            "recall": 0.7894736842105263,
+            "f1": 0.8267716535433072,
+            "support": 133
+          },
+          "1": {
+            "precision": 0.6626506024096386,
+            "recall": 0.7746478873239436,
+            "f1": 0.7142857142857142,
+            "support": 71
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              105,
+              28
+            ],
+            [
+              16,
+              55
+            ]
+          ],
+          "TN": 105,
+          "FP": 28,
+          "FN": 16,
+          "TP": 55
+        },
+        "zero_division_policy": 0,
+        "loss": 0.5560244502244043
+      },
+      "train_dev_f1_gap": 0.24203612479474568,
+      "seconds": 31.30617820000043,
+      "optimizer_steps": 113,
+      "gpu_max_memory_allocated_bytes": 1492383232
+    },
+    {
+      "seed": 2026,
+      "epoch": 4,
+      "online_training_loss": 0.09882472795178608,
+      "train": {
+        "n": 601,
+        "positive_class": "1=has_need",
+        "precision": 0.9812206572769953,
+        "recall": 0.9766355140186916,
+        "f1": 0.9789227166276346,
+        "macro_f1": 0.983654906700914,
+        "accuracy": 0.9850249584026622,
+        "per_class": {
+          "0": {
+            "precision": 0.9871134020618557,
+            "recall": 0.9896640826873385,
+            "f1": 0.9883870967741935,
+            "support": 387
+          },
+          "1": {
+            "precision": 0.9812206572769953,
+            "recall": 0.9766355140186916,
+            "f1": 0.9789227166276346,
+            "support": 214
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              383,
+              4
+            ],
+            [
+              5,
+              209
+            ]
+          ],
+          "TN": 383,
+          "FP": 4,
+          "FN": 5,
+          "TP": 209
+        },
+        "zero_division_policy": 0,
+        "loss": 0.042628864666288985
+      },
+      "dev": {
+        "n": 204,
+        "positive_class": "1=has_need",
+        "precision": 0.7796610169491526,
+        "recall": 0.647887323943662,
+        "f1": 0.7076923076923076,
+        "macro_f1": 0.7855008301051467,
+        "accuracy": 0.8137254901960784,
+        "per_class": {
+          "0": {
+            "precision": 0.8275862068965517,
+            "recall": 0.9022556390977443,
+            "f1": 0.8633093525179857,
+            "support": 133
+          },
+          "1": {
+            "precision": 0.7796610169491526,
+            "recall": 0.647887323943662,
+            "f1": 0.7076923076923076,
+            "support": 71
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              120,
+              13
+            ],
+            [
+              25,
+              46
+            ]
+          ],
+          "TN": 120,
+          "FP": 13,
+          "FN": 25,
+          "TP": 46
+        },
+        "zero_division_policy": 0,
+        "loss": 0.634596674173486
+      },
+      "train_dev_f1_gap": 0.271230408935327,
+      "seconds": 31.194113699981244,
+      "optimizer_steps": 151,
+      "gpu_max_memory_allocated_bytes": 1492383232
+    },
+    {
+      "seed": 2026,
+      "epoch": 5,
+      "online_training_loss": 0.05167268635627632,
+      "train": {
+        "n": 601,
+        "positive_class": "1=has_need",
+        "precision": 0.9813953488372092,
+        "recall": 0.985981308411215,
+        "f1": 0.9836829836829836,
+        "macro_f1": 0.9873136781286845,
+        "accuracy": 0.9883527454242929,
+        "per_class": {
+          "0": {
+            "precision": 0.9922279792746114,
+            "recall": 0.9896640826873385,
+            "f1": 0.9909443725743855,
+            "support": 387
+          },
+          "1": {
+            "precision": 0.9813953488372092,
+            "recall": 0.985981308411215,
+            "f1": 0.9836829836829836,
+            "support": 214
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              383,
+              4
+            ],
+            [
+              3,
+              211
+            ]
+          ],
+          "TN": 383,
+          "FP": 4,
+          "FN": 3,
+          "TP": 211
+        },
+        "zero_division_policy": 0,
+        "loss": 0.031879913898652884
+      },
+      "dev": {
+        "n": 204,
+        "positive_class": "1=has_need",
+        "precision": 0.7083333333333334,
+        "recall": 0.7183098591549296,
+        "f1": 0.7132867132867133,
+        "macro_f1": 0.7792848660773188,
+        "accuracy": 0.7990196078431373,
+        "per_class": {
+          "0": {
+            "precision": 0.8484848484848485,
+            "recall": 0.8421052631578947,
+            "f1": 0.8452830188679245,
+            "support": 133
+          },
+          "1": {
+            "precision": 0.7083333333333334,
+            "recall": 0.7183098591549296,
+            "f1": 0.7132867132867133,
+            "support": 71
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "0",
+            "1"
+          ],
+          "row": "gold",
+          "column": "prediction",
+          "matrix": [
+            [
+              112,
+              21
+            ],
+            [
+              20,
+              51
+            ]
+          ],
+          "TN": 112,
+          "FP": 21,
+          "FN": 20,
+          "TP": 51
+        },
+        "zero_division_policy": 0,
+        "loss": 0.7215001492249761
+      },
+      "train_dev_f1_gap": 0.27039627039627023,
+      "seconds": 26.162476600002265,
+      "optimizer_steps": 188,
+      "gpu_max_memory_allocated_bytes": 1492383232
+    }
+  ]
+}

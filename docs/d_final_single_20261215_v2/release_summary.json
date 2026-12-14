@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "n_inputs": 250,
+  "n_scored": 235,
+  "uncertain": 15,
+  "coverage": 0.94,
+  "annotation": "single human reviewed, AI-assisted, user confirmed; no second independent annotation",
+  "source_integrity_and_leakage_audit_passed": true,
+  "all_overlap_counts": {
+    "sentence_id": 0,
+    "doc_id": 0,
+    "note_id": 0,
+    "group_id": 0,
+    "experiment_group_id": 0
+  },
+  "near_duplicates": 0,
+  "exact_duplicates": 0,
+  "test_scores_not_yet_generated": true,
+  "confirmation": {
+    "date": "2026-12-15",
+    "user_statement": "是",
+    "confirmed_question": "这235条0／1标签是否都已经由你逐句看过原句、独立作出最终判断，而不是直接照抄AI建议？",
+    "scope": "235 binary labels personally reviewed; remaining15uncertain preserved",
+    "annotator_count": 1,
+    "annotator": "黄俊乐",
+    "ai_assistance": true,
+    "A_B_are_not_independent_annotators": true,
+    "blind_AI_free_gold_claimed": false
+  }
+}

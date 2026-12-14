@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "fraction_metrics": {
+    "precision": "55/122",
+    "recall": "55/71",
+    "f1": "110/193",
+    "macro_f1": "24563/41495",
+    "accuracy": "121/204"
+  },
+  "confusion_matrix": [
+    [
+      66,
+      67
+    ],
+    [
+      16,
+      55
+    ]
+  ],
+  "same_204_ids_text_gold": true,
+  "all_204_prompt_and_token_ids_recomputed": true,
+  "raw_responses_strict_parser_recomputed": true,
+  "token_and_cost_sums_verified": true,
+  "deterministic_replay_count": 5,
+  "replayed_sentence_ids": [
+    "DEV_n_6a5353640000000020038193_152_168",
+    "DEV_n_694fa5dd000000001f009258_0_25",
+    "BW_SENT_V1_0173",
+    "BW_SENT_V1_0430",
+    "BW_SENT_V1_0501"
+  ],
+  "replay_generated_token_ids_exactly_equal": true,
+  "replay_extra_local_input_tokens": 1514,
+  "replay_extra_local_output_tokens": 27,
+  "replay_generation_seconds": 2.808886899991194,
+  "replay_api_fee_cny": 0,
+  "baseline_files_unchanged": {
+    "rules_and_data": 29,
+    "tfidf": 128,
+    "bert": 229,
+    "legacy_qwen": 169
+  },
+  "UI_and_candidate_workbook_unchanged": true,
+  "test_inputs_or_gold_opened": false,
+  "candidate_gold_used": false
+}

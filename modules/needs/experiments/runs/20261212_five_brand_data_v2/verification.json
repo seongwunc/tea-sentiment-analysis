@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "all866_rows_roundtrip_equal": true,
+  "allocation_replay_identical": true,
+  "all_five_brands_both_classes_in_train_dev": true,
+  "cross_split_leakage_checks_zero": true,
+  "old_artifacts_unchanged": 449,
+  "sealed_test_inputs_or_gold_read": false
+}

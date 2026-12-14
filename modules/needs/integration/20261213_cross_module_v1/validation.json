@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 1545,
+  "failed_checks": [],
+  "data_tables": 23,
+  "source_dependencies": 51,
+  "forbidden_test_content_opened": false,
+  "model_training_performed": false,
+  "B_official_selected": false
+}

@@ -1,0 +1,15 @@
+{
+  "data\\corpus.csv": "1660b8a2aa6bf728e6a2a95cac8745de3f8926f18c2455bf658948c65f6ae19b",
+  "data\\corpus_audit_all400.csv": "a34d8f5f7d5e4a9a6ac2066d1afe15c9f80eeebba5174645d41e0d3bdf0738e4",
+  "data\\counts.npz": "96f2684e52f4f477547becac87d02f2ed94b04284aeb7801660acf34712a8c51",
+  "data\\excluded.csv": "ea757c848f31b2f04cf4fe966400436a233d5dbf878016e75a2858a9369c21f2",
+  "data\\legacy400_snapshot.csv": "d063444f1a0ccd19650f4c9ac1d596667e4bd54806551806e98ae498cee33d60",
+  "data\\manual26_snapshot.csv": "30da3b0539979f2257d459698ad35f47a8ae83802318ed7db4f70f42a2a6179f",
+  "data\\near_duplicate_pairs.csv": "702067cae0c227ed33f7a5b5afd3020a28adb13de7a1f7c713c620f094134308",
+  "data\\original399_dashboard_snapshot.csv": "a9c9845c0ce5558f9278973e4cf847924de17f7241fe197a9f1cc41f6a403be4",
+  "data\\original400_to399_mapping.csv": "efb35fe3d3cf46a067025c70ad567838db690b8501bce3e39a51780760b19df2",
+  "data\\revision_log.csv": "527c0f18a4aad5d7fe989dd5619178d88adbd1c89f61f8fecaf0a26b03fc482e",
+  "data\\source_documents.csv": "fa5fd6a4785e1452a84cb236fe7a026ff8fab592682b18335330be0ff932fd38",
+  "data\\stopwords.txt": "bec3735a7f547986a941ac3aa1e10b0e23ded30c5ad3f867209797fd5aa6dbd7",
+  "data\\vocabulary.json": "2bb31dae87ac2515618ea97b59d4f27341b8b17fe834ca57fe6eac79a025b10f"
+}

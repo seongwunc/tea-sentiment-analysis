@@ -1,0 +1,22 @@
+{
+  "data_summary.json": "b70925a4e055be7c3df89a6d61d7002d48c1f4f50b15a6213e63ef1054cac1ff",
+  "protocol.json": "f410bfe1fb942550b1e286266c4869bc40b8b0fdcdd8a268418b628a0368e083",
+  "verification.json": "1ea09183df2d1120dc9cb9ade75f1b851e323c368b6ef1ef8fb68441feb3382c",
+  "audit\\additional_group_edges.csv": "a50079e33df0584541d0024649293ee78eeeec950bb97a0868cfe034fa33c781",
+  "audit\\bridge_subset_audit.json": "f4cae92bd15189987f649ef6877cf61adc05a81353a789aa7b30994669567ed2",
+  "audit\\duplicate_pairs.csv": "5a56474454b27ee50ade462e5fd784c82a9b5130612c8f743369f4382447dbec",
+  "audit\\group_assignments.csv": "4dd007455213c1d25c87303ea3a7f035e7163ae3c2ed5a6f0545d22d2707bcff",
+  "audit\\leakage_checks.json": "ea392348546148a5a457bbdeffb164918872001c6f75edb230517819c2479452",
+  "audit\\old_to_new_split.csv": "d1dd6dd12cc490f65bf47131ddc1c411d5381fa2f951d1b417cee1e9e6d929fb",
+  "audit\\original_corpus_grouping_diagnostics.json": "71ebfd02a6be2cb2df0a6644916ffda08b478bcffb9b7d453c792fca6031ca93",
+  "code\\build_five_brand_v2.py": "ae716dc603a78243d963636266537f214cbae73f7ef36607715a79ee152e3b66",
+  "code\\collect_annotations.py": "851d3760ac7e8ae964bb8be0ddbce235a33f9efa2db402aa5e70c50799a65435",
+  "code\\integrate_experiment_data.py": "156ee4bb7338173141742a09d44d55a0ace5f7b0ee098bb47ce618b4482ef158",
+  "code\\prepare_annotation.py": "ada15c5416b0bdfdc646f3d4f4475df830476ad2c9b102f223e678966fb4c653",
+  "data\\all866_with_provenance.csv": "e28ec35daf2cf5281b5ad98b2337e16e27226d44ff36060355f5804c6ffa67f4",
+  "data\\counts_by_brand_split.csv": "afe81d9caa9d877c2ca665b7c05ac9b2db8581f1c628d0798bb033e058374704",
+  "data\\dev.csv": "36e04f49d562f86227d4cb8b4ca8709fd7c32b74b6c502f5037462134c4621c4",
+  "data\\excluded.csv": "b7525041c344306828768a94d6f723ff8a3bf9badd1c1d4a579e98bb2aca2863",
+  "data\\train.csv": "415f8a80571439b5987565a74ad621a3abfe1d722e93b4b42d789d2258e730c9",
+  "provenance\\execution.json": "4126394183abe70deb30725728cc8fff56454ccf3fecae2013d671b925913101"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "INTERFACE_DRAFT_VALIDATED_NOT_FORMAL_MERGE",
+  "source_dependencies": 51,
+  "data_tables": 23,
+  "mapped_fields": 289,
+  "validation_checks_passed": 1545,
+  "protected_files_unchanged": 1294,
+  "handoff_sha256": "d0c38e622c5c3b988c4a5eac9ec3d9c7e33ab189da1f26f62f285e973b21d83d",
+  "completed_at": "2026-12-13T19:09:35.329963+08:00"
+}

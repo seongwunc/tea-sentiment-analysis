@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\train_five_brand_bert_chunked.py", line 262, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\train_five_brand_bert_chunked.py", line 75, in main
+    assert sha(Path(__file__))==sha(out/'code'/Path(__file__).name),'Resume code must match snapshot'
+                                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\prepare_annotation.py", line 30, in sha
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                          ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wongc\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wongc\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261212_five_brand_bert_v4\\code\\train_five_brand_bert_chunked.py'

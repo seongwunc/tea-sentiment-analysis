@@ -1,0 +1,10 @@
+{
+  "audit_provenance_and_frontend.py": "0e40d7e17ee2e26bb94fdefbe5a87aa5e25c5f3c07d3d4af971dc3839ce8f8d6",
+  "audit_shared_data.py": "347424d123e991ed51208d03121ae74d246967eb8f11fb8755c1f458bf32da03",
+  "data_audit.json": "fc4c0cc95c38e1409b0b816474f2e3e0af09200f6edfd203099e2fe27c9d96a3",
+  "finalize_audit.py": "01b96c6d3d2b195619ddf7240ff04fff5ead7283080d5449a9eeb8830423806a",
+  "source_file_sha256.json": "1c70bd24ff082d828b751259ec5c5d255e9e39824f1daa5eb66f4c4e6376757d",
+  "v3_frontend_metadata_differences.csv": "f4bc3370cea80df0cdb77921771dbecfb0cf2bbd737c098e26f116d2d097d25a",
+  "verification.json": "88955d876a7a77a245263dd55af1708582952c3f2ac602067c6b2c3807a72554",
+  "其他组员数据与D模块衔接审查.md": "971b852bda0fe6af9f7cc70ce0254131f6cef5f976cdfc5d8b655912d5c0c0cb"
+}

@@ -1,0 +1,25 @@
+{
+  "source_full_text_has_complete_emoji": true,
+  "historical400_excerpt_already_truncated": true,
+  "legacy_snapshot_excerpt": "点了那个a2牛乳什么重醅乌龙，特别特别难喝，小料还很难吃[哭惹R",
+  "display_sentence": "点了那个a2牛乳什么重醅乌龙，特别特别难喝，小料还很难吃[哭惹R",
+  "display_preserves_excerpt": true,
+  "old_model_text": "点了那个a2牛乳什么重醅乌龙,特别特别难喝,小料还很难吃[哭惹R",
+  "counterfactual_repaired_excerpt": "点了那个a2牛乳什么重醅乌龙，特别特别难喝，小料还很难吃[哭惹R]",
+  "counterfactual_model_text": "点了那个a2牛乳什么重醅乌龙,特别特别难喝,小料还很难吃",
+  "old_tokens": [
+    "牛乳",
+    "乌龙",
+    "难吃"
+  ],
+  "repaired_tokens": [
+    "牛乳",
+    "乌龙",
+    "难吃"
+  ],
+  "tokens_unchanged": true,
+  "same_existing_vocabulary_count_vector": true,
+  "raw_model_text_changed": true,
+  "source_to_excerpt_conclusion": "Earliest observed defect is historical annotation need_sentence field; no evidence to attribute exact editing operation/person. Topic preprocessing preserves broken unmatched marker; complete repaired marker is removed by clean regex. Display preserves rather than creates defect.",
+  "repaired_normalized_excerpt_in_source": true
+}

@@ -1,0 +1,20 @@
+{
+  "primary_input_tokens": 64679,
+  "primary_output_tokens_including_eos": 1284,
+  "verification_replay_input_tokens": 1514,
+  "verification_replay_output_tokens": 27,
+  "combined_local_input_tokens": 66193,
+  "combined_local_output_tokens": 1311,
+  "primary_inference_seconds_excluding_loads": 90.23218710019137,
+  "mean_primary_ms_per_row": 442.3146426479969,
+  "primary_model_loads": 5,
+  "primary_total_model_load_seconds": 16.01729839996551,
+  "primary_invocation_wall_seconds_excluding_interpreter_start": 107.12283130001742,
+  "replay_generation_seconds_excluding_load": 2.808886899991194,
+  "peak_gpu_allocated_bytes": 3223041536,
+  "peak_gpu_reserved_bytes": 3443523584,
+  "api_calls": 0,
+  "api_fee_cny": 0,
+  "electricity_fee_cny": null,
+  "note": "Electricity and hardware depreciation not measured; split invocations reload model five times. Verification replay is extra compute, never selected predictions."
+}

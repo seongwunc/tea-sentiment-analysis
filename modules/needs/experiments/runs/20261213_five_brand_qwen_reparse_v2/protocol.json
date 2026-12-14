@@ -1,0 +1,17 @@
+{
+  "status": "posthoc_parser_candidate_not_independent_test",
+  "frozen_before_scoring": true,
+  "policy": [
+    "original strict parser first",
+    "whole stripped bare 0 or1 only",
+    "whole fenced json or unlabeled codeblock; newline delimiters; schema exact and duplicate keys forbidden",
+    "otherwise fallback0; no explanatory text extraction"
+  ],
+  "paid_calls": 0,
+  "new_generated_tokens": 0,
+  "original_generation_unchanged": true,
+  "source_parser_sha256": "b5a77b4bfab243c2e3d5dbddba57283e80ac239ae6c8054b773f8e5d15b96302",
+  "dev_n": 204,
+  "no_prompt_change": true,
+  "no_test_access": true
+}

@@ -1,0 +1,13 @@
+{
+  "corpus_connected_group_count": 1525,
+  "largest_group_id": "67ca93220000000029008fce",
+  "largest_group_doc_count": 57103,
+  "largest_group_rows_by_source": {
+    "new365": 2,
+    "legacy400": 266,
+    "bawang300": 189
+  },
+  "legacy400_connected_groups": 117,
+  "bawang300_connected_groups": 82,
+  "explanation": "Transitive exact-sentence duplicates can merge many discussions conservatively. Same connected group is not proof of semantic duplicate pairs; 51283 cross-source relationship pairs are not 51283 label conflicts. Retain conservative v1 grouping; do not regroup to improve the observed dev score. Revisit boilerplate bridges before a future version with legacy inclusion."
+}

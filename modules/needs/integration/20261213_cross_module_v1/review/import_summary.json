@@ -1,0 +1,21 @@
+{
+  "source_workbook": "C:\\Users\\wongc\\Downloads\\topics_v3_16个细粒度主题.xlsx",
+  "source_sha256": "b364202c7ea84646344c3bcf5a893930d3796461c125820d55f5083569700d67",
+  "source_user_statement": "这个是标注好了的",
+  "source_is_user_returned": true,
+  "no_human_date_inferred": true,
+  "changed_cells": 78,
+  "only_allowed_review_fields_changed": true,
+  "states": {
+    "incomplete_signoff_details": 14,
+    "reviewed_revision_pending_application": 6,
+    "reviewed_agree_with_comment_scope": 9,
+    "reviewed_uncertain_needs_more_evidence": 1
+  },
+  "human_decisions": {
+    "(blank)": 14,
+    "需修改": 6,
+    "同意": 9,
+    "不确定": 1
+  }
+}

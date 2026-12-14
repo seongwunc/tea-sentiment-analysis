@@ -1,0 +1,21 @@
+{
+  "build_command": [
+    ".venv-bert/Scripts/python.exe",
+    "-X",
+    "utf8",
+    "modules/needs/experiments/build_five_brand_v2.py"
+  ],
+  "build_exitcode": 0,
+  "verification_command": [
+    ".venv-bert/Scripts/python.exe",
+    "-X",
+    "utf8",
+    "modules/needs/experiments/verify_five_brand_v2.py"
+  ],
+  "verification_exitcode": 0,
+  "tests_exitcode": 0,
+  "tests_passed": 9,
+  "compile_passed": true,
+  "handoff_section": 37,
+  "model_training": false
+}

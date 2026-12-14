@@ -1,0 +1,16 @@
+{
+  "recorded": "2026-12-13T01:35:53.075276",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "compiled_cuda": "12.8",
+  "cuda_available": true,
+  "no_model_run_for_hardware_query": true,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "total_vram_bytes": 6438780928,
+  "compute_capability": [
+    8,
+    9
+  ],
+  "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 591.62, 6141 MiB",
+  "nvidia_smi_returncode": 0
+}

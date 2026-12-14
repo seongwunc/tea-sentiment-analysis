@@ -11,6 +11,7 @@ import {
 import { AiInsightData, BootstrapData, FilterState } from './types';
 import { AutoIframe } from './components/AutoIframe';
 import { CompetitorTab } from './components/CompetitorTab';
+import { NeedsExperimentPanel } from './components/NeedsExperimentPanel';
 import { NeedsSupportPanel } from './components/NeedsSupportPanel';
 import { VoiceArtifactsPanel } from './components/VoiceArtifactsPanel';
 import { ReportModal } from './components/ReportModal';
@@ -627,6 +628,8 @@ export const App: React.FC = () => {
 
         {activeTab === 'needs' && (
           <div className="module-stage" key="needs">
+            <NeedsExperimentPanel filters={filters} />
+            <details className="needs-history"><summary>历史26类需求报告与机会建议（静态归档，不随顶部筛选变化）</summary>
             <div className="module-frame-shell">
               <AutoIframe
                 src="/api/modules/needs/html"
@@ -635,6 +638,7 @@ export const App: React.FC = () => {
               />
             </div>
             <NeedsSupportPanel filters={filters} />
+            </details>
           </div>
         )}
 

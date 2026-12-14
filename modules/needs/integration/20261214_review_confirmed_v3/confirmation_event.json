@@ -1,0 +1,16 @@
+{
+  "confirmation_id": "USER_CONFIRMATION_20261214_REVIEW_V3",
+  "user_statement": "我已经核对 帮我改",
+  "confirmation_date": "2026-12-14",
+  "recorded_at": "2026-12-14T18:37:53+08:00",
+  "scope": "Confirm previously pending15 topic review records and all8 T14 member review records; preserve substantive decisions/comments including uncertainty",
+  "reviewer": "本人（用户）",
+  "confirmation_source": "explicit user message in current conversation",
+  "not_confirmed_by_this_event": [
+    "original18 evidence rows",
+    "need target brand annotations",
+    "B official sentiment version",
+    "model/topic membership or formal26 changes"
+  ],
+  "parent_review_version": "20261214_review_followup_v2"
+}

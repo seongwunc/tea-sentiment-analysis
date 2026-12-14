@@ -1,0 +1,93 @@
+Collecting bertopic==0.17.4
+  Using cached bertopic-0.17.4-py3-none-any.whl.metadata (24 kB)
+Collecting sentence-transformers==3.4.1
+  Downloading sentence_transformers-3.4.1-py3-none-any.whl.metadata (10 kB)
+Collecting scikit-learn==1.10.0
+  Using cached scikit_learn-1.10.0-cp314-cp314-win_amd64.whl.metadata (9.3 kB)
+Collecting scipy==1.18.1
+  Using cached scipy-1.18.1-cp314-cp314-win_amd64.whl.metadata (61 kB)
+Collecting pandas==3.1.2
+  Using cached pandas-3.1.2-cp314-cp314-win_amd64.whl.metadata (16 kB)
+Collecting plotly==7.2.0
+  Using cached plotly-7.2.0-py3-none-any.whl.metadata (9.2 kB)
+Collecting umap-learn==0.6.0
+  Using cached umap_learn-0.6.0-py3-none-any.whl.metadata (24 kB)
+Collecting hdbscan==0.8.44
+  Using cached hdbscan-0.8.44-cp314-cp314-win_amd64.whl.metadata (15 kB)
+Collecting numba==0.68.1
+  Using cached numba-0.68.1-cp314-cp314-win_amd64.whl.metadata (2.9 kB)
+Collecting llvmlite==0.50.0
+  Using cached llvmlite-0.50.0-cp314-cp314-win_amd64.whl.metadata (5.2 kB)
+Collecting pynndescent==0.8.0
+  Using cached pynndescent-0.8.0-py3-none-any.whl.metadata (7.5 kB)
+Collecting joblib==1.6.0
+  Using cached joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting cloudpickle==3.1.3
+  Using cached cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting threadpoolctl==3.8.0
+  Using cached threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting narwhals==2.31.0
+  Using cached narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Collecting python-dateutil==4.0.0
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting six==1.17.0
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting tzdata==2026.6
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting matplotlib==3.11.2
+  Using cached matplotlib-3.11.2-cp314-cp314-win_amd64.whl.metadata (80 kB)
+Collecting contourpy==1.4.0
+  Using cached contourpy-1.4.0-cp314-cp314-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler==0.12.1
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools==4.69.1
+  Using cached fonttools-4.69.1-cp314-cp314-win_amd64.whl.metadata (150 kB)
+Collecting kiwisolver==1.5.1
+  Using cached kiwisolver-1.5.1-cp314-cp314-win_amd64.whl.metadata (5.2 kB)
+Collecting pillow==13.0.0
+  Using cached pillow-13.0.0-cp314-cp314-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing==3.3.3
+  Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting psutil==7.2.2
+  Using cached psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Collecting jieba==0.42.1
+  Downloading jieba-0.42.1.tar.gz (19.2 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Downloading bertopic-0.17.4-py3-none-any.whl (154 kB)
+Downloading sentence_transformers-3.4.1-py3-none-any.whl (275 kB)
+Using cached scikit_learn-1.10.0-cp314-cp314-win_amd64.whl (8.7 MB)
+Using cached scipy-1.18.1-cp314-cp314-win_amd64.whl (37.4 MB)
+Using cached pandas-3.1.2-cp314-cp314-win_amd64.whl (10.8 MB)
+Using cached plotly-7.2.0-py3-none-any.whl (9.7 MB)
+Downloading umap_learn-0.6.0-py3-none-any.whl (136 kB)
+Downloading hdbscan-0.8.44-cp314-cp314-win_amd64.whl (2.0 MB)
+Downloading numba-0.68.1-cp314-cp314-win_amd64.whl (2.8 MB)
+Downloading llvmlite-0.50.0-cp314-cp314-win_amd64.whl (43.0 MB)
+Downloading pynndescent-0.8.0-py3-none-any.whl (157 kB)
+Using cached joblib-1.6.0-py3-none-any.whl (306 kB)
+Using cached cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Using cached threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Using cached narwhals-2.31.0-py3-none-any.whl (510 kB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading matplotlib-3.11.2-cp314-cp314-win_amd64.whl (9.5 MB)
+Downloading contourpy-1.4.0-cp314-cp314-win_amd64.whl (240 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp314-cp314-win_amd64.whl (3.0 MB)
+Downloading kiwisolver-1.5.1-cp314-cp314-win_amd64.whl (72 kB)
+Using cached pillow-13.0.0-cp314-cp314-win_amd64.whl (7.3 MB)
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Building wheels for collected packages: jieba
+  Building wheel for jieba (pyproject.toml): started
+  Building wheel for jieba (pyproject.toml): finished with status 'done'
+  Created wheel for jieba: filename=jieba-0.42.1-py3-none-any.whl size=19504651 sha256=8401d46226d56c531911f7c673afcc481034f9f26a3eaca908284219a809d170
+  Stored in directory: c:\users\wongc\appdata\local\pip\cache\wheels\fc\d2\e8\38a7b8cf89a2e2b7090040509760116bb0a96c540cd1d7ce9f
+Successfully built jieba
+Installing collected packages: jieba, umap-learn, tzdata, threadpoolctl, six, sentence-transformers, scipy, scikit-learn, python-dateutil, pyparsing, pynndescent, psutil, plotly, pillow, pandas, numba, narwhals, matplotlib, llvmlite, kiwisolver, joblib, hdbscan, fonttools, cycler, contourpy, cloudpickle, bertopic

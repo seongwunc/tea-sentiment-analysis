@@ -1,0 +1,70 @@
+[
+  {
+    "exclude_D0216": false,
+    "repair_N0091": false,
+    "raw_excerpt_pool_if_approved": 400,
+    "model_rows": 311,
+    "source_docs": 303,
+    "prior89_short_exclusions_unchanged": 89,
+    "task_scope_exclusions": 0,
+    "vocab_size": 788,
+    "removed_vocab": [],
+    "added_vocab": [],
+    "coherence_reference_windows": 324,
+    "topic_model_fit_called": false
+  },
+  {
+    "exclude_D0216": false,
+    "repair_N0091": true,
+    "raw_excerpt_pool_if_approved": 400,
+    "model_rows": 311,
+    "source_docs": 303,
+    "prior89_short_exclusions_unchanged": 89,
+    "task_scope_exclusions": 0,
+    "vocab_size": 788,
+    "removed_vocab": [],
+    "added_vocab": [],
+    "coherence_reference_windows": 324,
+    "topic_model_fit_called": false
+  },
+  {
+    "exclude_D0216": true,
+    "repair_N0091": false,
+    "raw_excerpt_pool_if_approved": 399,
+    "model_rows": 310,
+    "source_docs": 302,
+    "prior89_short_exclusions_unchanged": 89,
+    "task_scope_exclusions": 1,
+    "vocab_size": 783,
+    "removed_vocab": [
+      "性骚扰",
+      "职场",
+      "违法",
+      "骚扰",
+      "黄腔"
+    ],
+    "added_vocab": [],
+    "coherence_reference_windows": 323,
+    "topic_model_fit_called": false
+  },
+  {
+    "exclude_D0216": true,
+    "repair_N0091": true,
+    "raw_excerpt_pool_if_approved": 399,
+    "model_rows": 310,
+    "source_docs": 302,
+    "prior89_short_exclusions_unchanged": 89,
+    "task_scope_exclusions": 1,
+    "vocab_size": 783,
+    "removed_vocab": [
+      "性骚扰",
+      "职场",
+      "违法",
+      "骚扰",
+      "黄腔"
+    ],
+    "added_vocab": [],
+    "coherence_reference_windows": 323,
+    "topic_model_fit_called": false
+  }
+]

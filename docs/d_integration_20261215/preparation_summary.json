@@ -1,0 +1,20 @@
+{
+  "status": "LOCAL_D_ARTIFACT_INTEGRATION_PREPARED_NOT_PUSHED",
+  "base_commit": "de29092cd5d505eb7346e302fefad3323c2b90d8",
+  "branch": "integration/d-needs-20261215",
+  "included_files": 1610,
+  "included_bytes": 93210647,
+  "omitted_binary_or_cache_files": 97,
+  "omitted_bytes": 4942619651,
+  "secret_pattern_findings": [],
+  "teammate_tracked_files_modified": [
+    ".gitignore"
+  ],
+  "desktop_content_matches_remote": true,
+  "independent250_read_or_copied": false,
+  "runtime_frontend_changed": false,
+  "B_official_version_selected": false,
+  "model_training_performed": false,
+  "push_performed": false,
+  "copied_python_syntax_validated": 147
+}

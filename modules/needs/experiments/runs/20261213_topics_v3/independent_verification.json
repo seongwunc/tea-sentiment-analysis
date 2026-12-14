@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "models_verified": [
+    {
+      "id": "lda_k6_s42",
+      "n": 310,
+      "coherence_independent": -0.5759021936013698,
+      "diversity_independent": 0.7666666666666667,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k6_s2026",
+      "n": 310,
+      "coherence_independent": -0.5797023725977173,
+      "diversity_independent": 0.7166666666666667,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k6_s20261212",
+      "n": 310,
+      "coherence_independent": -0.572250695861675,
+      "diversity_independent": 0.7333333333333333,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k10_s42",
+      "n": 310,
+      "coherence_independent": -0.5686620617514546,
+      "diversity_independent": 0.72,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k10_s2026",
+      "n": 310,
+      "coherence_independent": -0.5439211041611356,
+      "diversity_independent": 0.74,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k10_s20261212",
+      "n": 310,
+      "coherence_independent": -0.559084240450144,
+      "diversity_independent": 0.76,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k14_s42",
+      "n": 310,
+      "coherence_independent": -0.6444021139676757,
+      "diversity_independent": 0.6571428571428571,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k14_s2026",
+      "n": 310,
+      "coherence_independent": -0.6019457159450157,
+      "diversity_independent": 0.6285714285714286,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "lda_k14_s20261212",
+      "n": 310,
+      "coherence_independent": -0.6168672024561932,
+      "diversity_independent": 0.6928571428571428,
+      "outliers": 0,
+      "model_check": "reloaded LDA transform reproduces all 310 probabilities and labels"
+    },
+    {
+      "id": "bertopic_m8_s42_zh",
+      "n": 310,
+      "coherence_independent": -0.5801093790194042,
+      "diversity_independent": 0.95625,
+      "outliers": 51,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m8_s2026_zh",
+      "n": 310,
+      "coherence_independent": -0.5412391502140939,
+      "diversity_independent": 0.95,
+      "outliers": 69,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m8_s20261212_zh",
+      "n": 310,
+      "coherence_independent": -0.6314714606599862,
+      "diversity_independent": 0.9285714285714286,
+      "outliers": 53,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m15_s42_zh",
+      "n": 310,
+      "coherence_independent": -0.5333480259238174,
+      "diversity_independent": 0.9285714285714286,
+      "outliers": 61,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m15_s2026_zh",
+      "n": 310,
+      "coherence_independent": -0.573755696949289,
+      "diversity_independent": 0.9,
+      "outliers": 52,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m15_s20261212_zh",
+      "n": 310,
+      "coherence_independent": -0.5931823304902866,
+      "diversity_independent": 0.9142857142857143,
+      "outliers": 67,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m25_s42_zh",
+      "n": 310,
+      "coherence_independent": -0.49975396620462353,
+      "diversity_independent": 0.95,
+      "outliers": 79,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m25_s2026_zh",
+      "n": 310,
+      "coherence_independent": -0.542701918222102,
+      "diversity_independent": 0.875,
+      "outliers": 73,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    },
+    {
+      "id": "bertopic_m25_s20261212_zh",
+      "n": 310,
+      "coherence_independent": -0.5481646603967473,
+      "diversity_independent": 0.875,
+      "outliers": 37,
+      "model_check": "reloaded fitted BERTopic: labels, topic weights, cTFIDF, UMAP, vocab checked; no fresh transform claim"
+    }
+  ],
+  "stability_all_seed_pairs_verified": true,
+  "NPMI_synthetic_checks": 2,
+  "reference_windows": 323,
+  "frozen_classification_files_unchanged": 681,
+  "protected_files_unchanged": 16,
+  "model_source_hashes_verified": 13,
+  "corpus_source_rows": 400,
+  "included": 310,
+  "excluded": 90,
+  "same_vocabulary_both_methods": 783,
+  "reserved_group_overlap": 0,
+  "independent_test_opened": false,
+  "no_additional_fit": true,
+  "protocol_metric_note": "Actual UMAP metric=cosine; HDBSCAN metric=euclidean, verified in all9 models; protocol generic metric key refers to HDBSCAN."
+}

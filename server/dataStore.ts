@@ -278,111 +278,29 @@ export function getDataStore(): DataStore {
     营销: readJson('modules/marketing/output/benchmark.json'),
   };
 
-  // Build in-memory documents collection from notes.csv + comment evidence in brand_opinions.csv & doc_needs.csv
-  const docs: DocRecord[] = [];
+  // A is the sole document authority. Never synthesize metadata from B/C/D excerpts.
+  const authorityPath = 'dataset/processed/documents.csv';
+  if (!fs.existsSync(path.join(ROOT, authorityPath))) throw new Error(`Missing authority: ${authorityPath}`);
   const docMap = new Map<string, DocRecord>();
-  const seenTexts = new Set<string>();
-
-  const rawNotes = readCsv<any>('notes.csv');
-  for (const r of rawNotes) {
-    const docId = `n_${r.note_id}`;
-    const rawText = [r.title, r.desc || r.text].filter(Boolean).join(' ');
-    const textClean = cleanText(rawText);
-    const dateStr = (r.publish_time || '').slice(0, 10);
-    const monthStr = r.month || (dateStr ? dateStr.slice(0, 7) : '');
-    const brandPrimary = pickPrimaryBrand(r.brands || '', textClean);
-    const norm = textClean.toLowerCase().replace(/[\s\W_]+/g, '');
-    const isDup = norm && seenTexts.has(norm) ? 1 : 0;
-    if (norm) seenTexts.add(norm);
-    const isLow = textClean.length < 4 ? 1 : 0;
-
+  const docs: DocRecord[] = readCsv<Record<string, string>>(authorityPath).map((r) => {
+    if (!r.doc_id || docMap.has(r.doc_id)) throw new Error(`Invalid/duplicate A doc_id: ${r.doc_id}`);
+    if (r.doc_type !== 'note' && r.doc_type !== 'comment') throw new Error(`Invalid doc_type: ${r.doc_id}`);
     const doc: DocRecord = {
-      doc_id: docId,
-      doc_type: 'note',
-      date: /^\d{4}-\d{2}-\d{2}$/.test(dateStr) ? dateStr : '',
-      month: /^\d{4}-\d{2}$/.test(monthStr) ? monthStr : '',
-      brand_primary: brandPrimary,
-      brands: r.brands || brandPrimary,
-      products: r.products || '',
-      categories: r.categories || '',
-      likes: parseCount(r.likes),
-      ip_region: r.ip_region || '',
-      text_clean: textClean,
-      is_low_info: isLow,
-      is_dup_text: isDup,
+      doc_id: r.doc_id, doc_type: r.doc_type, date: r.date || '', month: r.month || '',
+      brand_primary: r.brand_primary || '', brands: r.brands_all || '', products: r.products || '',
+      categories: r.categories || '', likes: Number(r.likes || 0), ip_region: r.ip_region || '',
+      text_clean: r.text_clean || '', is_low_info: Number(r.is_low_info), is_dup_text: Number(r.is_dup_text),
     };
-    docs.push(doc);
-    docMap.set(docId, doc);
-  }
-
-  // Enrich with comment-level (and missing note) documents from brand_opinions.csv
-  const commentTexts = new Map<string, { texts: string[]; brand: string; date: string; docType: 'note' | 'comment' }>();
-  for (const op of brandOpinions) {
-    if (!op.doc_id || docMap.has(op.doc_id)) continue;
-    let entry = commentTexts.get(op.doc_id);
-    if (!entry) {
-      entry = {
-        texts: [],
-        brand: op.brand,
-        date: op.date,
-        docType: op.doc_id.startsWith('n_') ? 'note' : 'comment',
-      };
-      commentTexts.set(op.doc_id, entry);
-    }
-    if (op.evidence && !entry.texts.includes(op.evidence)) {
-      entry.texts.push(op.evidence);
-    }
-  }
-
-  for (const [docId, entry] of commentTexts.entries()) {
-    const textClean = entry.texts.join('；');
-    const dateStr = /^\d{4}-\d{2}-\d{2}$/.test(entry.date) ? entry.date : '2026-10-15';
-    const doc: DocRecord = {
-      doc_id: docId,
-      doc_type: entry.docType,
-      date: dateStr,
-      month: dateStr.slice(0, 7),
-      brand_primary: pickPrimaryBrand(entry.brand, textClean),
-      brands: entry.brand,
-      products: '',
-      categories: '',
-      likes: 1,
-      ip_region: '',
-      text_clean: textClean,
-      is_low_info: textClean.length < 4 ? 1 : 0,
-      is_dup_text: 0,
-    };
-    docs.push(doc);
-    docMap.set(docId, doc);
-  }
-
-  // Enrich with any missing doc_ids from doc_needs.csv so all 399 need records link cleanly
-  for (const dn of docNeeds) {
-    if (!dn.doc_id || docMap.has(dn.doc_id)) continue;
-    const brandPrimary = pickPrimaryBrand('', dn.sentence) || '喜茶';
-    const doc: DocRecord = {
-      doc_id: dn.doc_id,
-      doc_type: dn.doc_id.startsWith('n_') ? 'note' : 'comment',
-      date: '2026-11-01',
-      month: '2026-11',
-      brand_primary: brandPrimary,
-      brands: brandPrimary,
-      products: '',
-      categories: '',
-      likes: 1,
-      ip_region: '',
-      text_clean: dn.sentence,
-      is_low_info: 0,
-      is_dup_text: 0,
-    };
-    docs.push(doc);
-    docMap.set(dn.doc_id, doc);
-  }
+    if (![0, 1].includes(doc.is_low_info) || ![0, 1].includes(doc.is_dup_text)) throw new Error(`Invalid A quality flags: ${r.doc_id}`);
+    docMap.set(doc.doc_id, doc);
+    return doc;
+  });
 
   // Compute min/max dates across docs
   const validDates = docs.map((d) => d.date).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
-  const minDate = validDates[0] || '2025-01-01';
-  const maxDate = validDates[validDates.length - 1] || '2026-11-22';
+  if (!validDates.length) throw new Error('A documents have no valid dates');
+  const minDate = validDates[0];
+  const maxDate = validDates[validDates.length - 1];
 
   const maxDt = new Date(maxDate + 'T00:00:00Z');
   const defStartDt = new Date(maxDt.getTime() - 180 * 86400 * 1000);

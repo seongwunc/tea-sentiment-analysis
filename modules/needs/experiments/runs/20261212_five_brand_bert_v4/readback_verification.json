@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "baseline_frozen_files": {
+    "rules_and_data": 29,
+    "tfidf": 128
+  },
+  "primary_seed_fixed_before_training": true,
+  "verified_seeds": [
+    {
+      "seed": 42,
+      "selected_epoch": 1,
+      "manual_fraction_metrics": {
+        "precision": "23/28",
+        "recall": "46/71",
+        "f1": "92/127",
+        "macro_f1": "28547/35687",
+        "accuracy": "169/204"
+      },
+      "full_checkpoint_replay_verified": true,
+      "training_step_attempts": 190,
+      "skipped_amp_steps": 3,
+      "encoder_weight_max_changes": {
+        "bert.embeddings.word_embeddings.weight": 0.0003678128123283386,
+        "bert.encoder.layer.0.attention.self.query.weight": 0.0003930386155843735,
+        "bert.encoder.layer.11.output.dense.weight": 0.0004838639870285988
+      },
+      "last_training_state_bytes": 1227522900
+    },
+    {
+      "seed": 2026,
+      "selected_epoch": 4,
+      "manual_fraction_metrics": {
+        "precision": "46/59",
+        "recall": "46/71",
+        "f1": "46/65",
+        "macro_f1": "7097/9035",
+        "accuracy": "83/102"
+      },
+      "full_checkpoint_replay_verified": true,
+      "training_step_attempts": 190,
+      "skipped_amp_steps": 2,
+      "encoder_weight_max_changes": {
+        "bert.embeddings.word_embeddings.weight": 0.000785335898399353,
+        "bert.encoder.layer.0.attention.self.query.weight": 0.0008455825736746192,
+        "bert.encoder.layer.11.output.dense.weight": 0.0012026575859636068
+      },
+      "last_training_state_bytes": 1227522900
+    },
+    {
+      "seed": 20261212,
+      "selected_epoch": 5,
+      "manual_fraction_metrics": {
+        "precision": "53/72",
+        "recall": "53/71",
+        "f1": "106/143",
+        "macro_f1": "30347/37895",
+        "accuracy": "167/204"
+      },
+      "full_checkpoint_replay_verified": true,
+      "training_step_attempts": 190,
+      "skipped_amp_steps": 2,
+      "encoder_weight_max_changes": {
+        "bert.embeddings.word_embeddings.weight": 0.0008417554199695587,
+        "bert.encoder.layer.0.attention.self.query.weight": 0.0008755922317504883,
+        "bert.encoder.layer.11.output.dense.weight": 0.0014654910191893578
+      },
+      "last_training_state_bytes": 1227522964
+    }
+  ],
+  "all_15_epoch_metrics_recomputed": true,
+  "optimizer_attempts_unique_complete_all_epochs": true,
+  "same_204_ids_text_gold": true,
+  "independent_test_opened": false,
+  "candidate501_used": false,
+  "reviewed_bawang465_used": true,
+  "loss_and_gradients_scope": "training loop only loads Encoded(train); dev evaluated under torch.inference_mode; protocol and snapshotted code retained"
+}

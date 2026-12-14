@@ -1,0 +1,282 @@
+{
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.8620689655172413,
+    "recall": 0.352112676056338,
+    "f1": 0.5,
+    "macro_f1": 0.6688311688311688,
+    "accuracy": 0.7549019607843137,
+    "per_class": {
+      "0": {
+        "precision": 0.7371428571428571,
+        "recall": 0.9699248120300752,
+        "f1": 0.8376623376623377,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.8620689655172413,
+        "recall": 0.352112676056338,
+        "f1": 0.5,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          129,
+          4
+        ],
+        [
+          46,
+          25
+        ]
+      ],
+      "TN": 129,
+      "FP": 4,
+      "FN": 46,
+      "TP": 25
+    },
+    "zero_division_policy": 0
+  },
+  "by_source_brand": {
+    "一点点": {
+      "n": 22,
+      "positive_class": "1=has_need",
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1": 0.5454545454545454,
+      "macro_f1": 0.6969696969696969,
+      "accuracy": 0.7727272727272727,
+      "per_class": {
+        "0": {
+          "precision": 0.7368421052631579,
+          "recall": 1.0,
+          "f1": 0.8484848484848484,
+          "support": 14
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.375,
+          "f1": 0.5454545454545454,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            14,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "TN": 14,
+        "FP": 0,
+        "FN": 5,
+        "TP": 3
+      },
+      "zero_division_policy": 0
+    },
+    "喜茶": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.6666666666666666,
+      "recall": 0.3333333333333333,
+      "f1": 0.4444444444444444,
+      "macro_f1": 0.6360153256704981,
+      "accuracy": 0.7368421052631579,
+      "per_class": {
+        "0": {
+          "precision": 0.75,
+          "recall": 0.9230769230769231,
+          "f1": 0.8275862068965517,
+          "support": 13
+        },
+        "1": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3333333333333333,
+          "f1": 0.4444444444444444,
+          "support": 6
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            12,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "TN": 12,
+        "FP": 1,
+        "FN": 4,
+        "TP": 2
+      },
+      "zero_division_policy": 0
+    },
+    "茉莉奶白": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.33333333333333337,
+      "macro_f1": 0.6041666666666667,
+      "accuracy": 0.7894736842105263,
+      "per_class": {
+        "0": {
+          "precision": 0.7777777777777778,
+          "recall": 1.0,
+          "f1": 0.8750000000000001,
+          "support": 14
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            14,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "TN": 14,
+        "FP": 0,
+        "FN": 4,
+        "TP": 1
+      },
+      "zero_division_policy": 0
+    },
+    "蜜雪冰城": {
+      "n": 25,
+      "positive_class": "1=has_need",
+      "precision": 0.8,
+      "recall": 0.36363636363636365,
+      "f1": 0.5000000000000001,
+      "macro_f1": 0.6323529411764707,
+      "accuracy": 0.68,
+      "per_class": {
+        "0": {
+          "precision": 0.65,
+          "recall": 0.9285714285714286,
+          "f1": 0.7647058823529412,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "f1": 0.5000000000000001,
+          "support": 11
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            13,
+            1
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "TN": 13,
+        "FP": 1,
+        "FN": 7,
+        "TP": 4
+      },
+      "zero_division_policy": 0
+    },
+    "霸王茶姬": {
+      "n": 119,
+      "positive_class": "1=has_need",
+      "precision": 0.8823529411764706,
+      "recall": 0.36585365853658536,
+      "f1": 0.5172413793103449,
+      "macro_f1": 0.6808429118773947,
+      "accuracy": 0.7647058823529411,
+      "per_class": {
+        "0": {
+          "precision": 0.7450980392156863,
+          "recall": 0.9743589743589743,
+          "f1": 0.8444444444444443,
+          "support": 78
+        },
+        "1": {
+          "precision": 0.8823529411764706,
+          "recall": 0.36585365853658536,
+          "f1": 0.5172413793103449,
+          "support": 41
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            76,
+            2
+          ],
+          [
+            26,
+            15
+          ]
+        ],
+        "TN": 76,
+        "FP": 2,
+        "FN": 26,
+        "TP": 15
+      },
+      "zero_division_policy": 0
+    }
+  },
+  "fit_performed": false,
+  "independent_test_used": false
+}

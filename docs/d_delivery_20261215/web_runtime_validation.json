@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "check": "HTTP brand 喜茶",
+      "rows": 51,
+      "status": "PASS"
+    },
+    {
+      "check": "HTTP brand 蜜雪冰城",
+      "rows": 69,
+      "status": "PASS"
+    },
+    {
+      "check": "HTTP brand 霸王茶姬",
+      "rows": 58,
+      "status": "PASS"
+    },
+    {
+      "check": "HTTP brand 茉莉奶白",
+      "rows": 61,
+      "status": "PASS"
+    },
+    {
+      "check": "HTTP brand 一点点",
+      "rows": 71,
+      "status": "PASS"
+    },
+    {
+      "check": "/api/summary",
+      "status": "PASS"
+    },
+    {
+      "check": "/api/needs/data",
+      "status": "PASS"
+    },
+    {
+      "check": "/api/competitor/data",
+      "status": "PASS"
+    },
+    {
+      "check": "/api/report",
+      "status": "PASS"
+    },
+    {
+      "check": "/",
+      "status": "PASS"
+    },
+    {
+      "check": "/api/modules/voice/html",
+      "status": "PASS"
+    },
+    {
+      "check": "/api/modules/needs/html",
+      "status": "PASS"
+    },
+    {
+      "check": "/api/modules/marketing/html",
+      "status": "PASS"
+    },
+    {
+      "check": "Chrome real UI, 4 methods, topic switch, screenshot, no runtime exception",
+      "status": "PASS",
+      "default_selected_excerpts": "139"
+    }
+  ],
+  "paid_api_calls": 0,
+  "independent_test_read": false
+}

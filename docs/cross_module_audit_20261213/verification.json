@@ -1,0 +1,11 @@
+{
+  "verified_at": "2026-12-13T18:49:46.045233+08:00",
+  "status": "PASS",
+  "independent_recount_disagreeing_sentiment_docs": 19725,
+  "bert_supplied_fold_mean_arithmetic_only": 0.6535357955618968,
+  "no_training": true,
+  "no_paid_api": true,
+  "full_web_server_not_started": true,
+  "sealed_independent_test_not_opened": true,
+  "handoff_sha256": "323f0ddb3376b03357502fb5a0c5367a7d5ccec9494b8a9d0f2d49c4373907d3"
+}

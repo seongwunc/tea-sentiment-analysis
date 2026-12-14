@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-bert\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_five_brand_qwen.py",
+    "infer",
+    "--count",
+    "40"
+  ],
+  "action": "infer",
+  "returncode": 0,
+  "seconds": 24.94469720000052,
+  "stdout": "logs/003_infer.stdout.txt",
+  "stderr": "logs/003_infer.stderr.txt"
+}

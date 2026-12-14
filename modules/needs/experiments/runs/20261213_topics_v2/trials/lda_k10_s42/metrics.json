@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "lda_k10_s42",
+    "method": "lda",
+    "k": 10,
+    "seed": 42
+  },
+  "n": 311,
+  "topic_count": 10,
+  "topics_with_assigned_text": 10,
+  "empty_topic_count": 0,
+  "outlier_count": 0,
+  "outlier_ratio": 0.0,
+  "assigned_coverage": 1.0,
+  "coherence_c_npmi": -0.584593848131664,
+  "topic_npmi": [
+    -0.5077606440830437,
+    -0.566111857460239,
+    -0.6889697753341935,
+    -0.6138781339235317,
+    -0.47544081660548854,
+    -0.7345460541125205,
+    -0.563996951931874,
+    -0.5999881017575264,
+    -0.6811520908074838,
+    -0.41409405530073884
+  ],
+  "topic_diversity": 0.66,
+  "coherence_reference_windows": 324,
+  "coherence_top_n": 10,
+  "coherence_window_size": 20,
+  "seconds_fit_save_excludes_import_and_evaluation": 0.8127527999749873,
+  "cpu_peak_rss_bytes": 134787072,
+  "model_artifact": "model.joblib",
+  "model_artifact_bytes": 132390,
+  "embedding_shared_seconds": 0,
+  "seed": 42,
+  "fit_input_fields": "token_text only; BERTopic receives separately cached embeddings of model_text, no manual labels",
+  "independent_test_opened": false
+}

@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "original_D_files_unchanged": 1610,
+  "shared_module_and_A_files_unchanged": 74,
+  "frozen_original_assets_verified": 29,
+  "frozen_new_scripts_verified": 3,
+  "original_COMPLETE_hashes_valid": true,
+  "same_ID_text_metadata_order_all_four_methods": true,
+  "n_inputs": 250,
+  "n_scored": 235,
+  "n_uncertain": 15,
+  "coverage": 0.94,
+  "positive": 70,
+  "negative": 165,
+  "metrics_from_prediction_files_recomputed": {
+    "rules": {
+      "TN": 163,
+      "FP": 2,
+      "FN": 55,
+      "TP": 15,
+      "precision": 0.8823529411764706,
+      "recall": 0.21428571428571427,
+      "f1": 0.3448275862068966,
+      "macro_f1": 0.5980012604663726,
+      "accuracy": 0.7574468085106383
+    },
+    "tfidf": {
+      "TN": 122,
+      "FP": 43,
+      "FN": 21,
+      "TP": 49,
+      "precision": 0.532608695652174,
+      "recall": 0.7,
+      "f1": 0.6049382716049383,
+      "macro_f1": 0.6985730319063652,
+      "accuracy": 0.7276595744680852
+    },
+    "bert": {
+      "TN": 149,
+      "FP": 16,
+      "FN": 31,
+      "TP": 39,
+      "precision": 0.7090909090909091,
+      "recall": 0.5571428571428572,
+      "f1": 0.624,
+      "macro_f1": 0.7438840579710144,
+      "accuracy": 0.8
+    },
+    "qwen": {
+      "TN": 69,
+      "FP": 96,
+      "FN": 19,
+      "TP": 51,
+      "precision": 0.3469387755102041,
+      "recall": 0.7285714285714285,
+      "f1": 0.4700460829493088,
+      "macro_f1": 0.5077503142019271,
+      "accuracy": 0.5106382978723404
+    }
+  },
+  "by_brand_metrics_recomputed": 20,
+  "qwen_raw_files_present": 250,
+  "qwen_format_failures": 63,
+  "private_workbook_readback": "PASS",
+  "private_files_gitignored": true,
+  "staged_private_files": 0,
+  "public_HTTP_and_Chrome_verification": "PASS",
+  "training_or_parameter_change": false,
+  "paid_api_calls": 0,
+  "commit_or_push": false
+}

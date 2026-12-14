@@ -1,0 +1,20 @@
+{
+  "frozen_at_before_split": "2026-12-12T19:46:53.569736",
+  "seed": 20261212,
+  "dev_fraction_target": 0.25,
+  "allocation": "original allocate_groups deterministic size-first brand/label balance, no model predictions or score search",
+  "group_policy": "retain every original conservative corpus group; additionally union same doc/note and normalized exact/char-trigram Jaccard>=.8 targets; no corpus bridge removed",
+  "max_group_policy": "keep entire giant group intact, do not optimize grouping by model scores",
+  "exclusions": "uncertain; explicit existing long-fragment exclusion; reserved test group; duplicate conflicting binary labels; duplicate copies keep first",
+  "old_dev_policy": "not anchored: new development split, prior exposure recorded, not independent test",
+  "sealed_test_targets_opened": false,
+  "model_training_or_prediction": false,
+  "input_hashes": {
+    "modules\\needs\\experiments\\runs\\20261211_v1\\data\\all365_with_provenance.csv": "d1cea3edc3c7a0782a817ae6209d85a855d04a0bb0d352aff14b1d9fe9c8f6ab",
+    "annotation\\review\\霸王茶姬501句_20261212_直接修订回收_v2\\all501_revised_with_provenance.csv": "eef0a094a72a0d01911f64b73a6a1c5b3c374cea8c98398d056165054fb9da93",
+    "annotation\\needs_bawang_sentence_review_20261212_v1\\management\\candidate_master.csv": "80ff1343eebe0fc805f3930eb12cf48a082ff97177e11d103d5565e753227ad3",
+    "annotation\\needs_experiment_20261209\\management\\group_reservations.csv": "18482e91caef1f429c49ab4c5ec2c3c430022e82df14507fc21f1976afa23d07"
+  },
+  "source_limitations": "single-human AI-assisted development labels; Bawang source brand is not per-sentence target brand; no independent double annotation",
+  "bridge_audit_boundary": "Only exposed legacy700 canonical texts may be inspected; full corpus graph cannot be reconstructed from this subset. Existing giant group retained."
+}

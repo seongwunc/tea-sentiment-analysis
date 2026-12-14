@@ -1,0 +1,6 @@
+﻿{
+    "prior_attempt":  "v2 interrupted before durable epoch; retained",
+    "pid":  14792,
+    "arguments":  "-u -X utf8 modules/needs/experiments/train_five_brand_bert.py --out modules/needs/experiments/runs/20261212_five_brand_bert_v3 --max-new-epochs 15",
+    "started":  "2026-12-12T23:31:28.6961510+08:00"
+}

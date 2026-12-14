@@ -1,0 +1,27 @@
+{
+  "scanned": [
+    {
+      "path": "modules\\needs\\experiments\\runs\\20261212_five_brand_data_v2\\data\\train.csv",
+      "n": 601,
+      "sha256": "415f8a80571439b5987565a74ad621a3abfe1d722e93b4b42d789d2258e730c9"
+    },
+    {
+      "path": "modules\\needs\\experiments\\runs\\20261212_five_brand_data_v2\\data\\dev.csv",
+      "n": 204,
+      "sha256": "36e04f49d562f86227d4cb8b4ca8709fd7c32b74b6c502f5037462134c4621c4"
+    },
+    {
+      "path": "modules\\needs\\experiments\\runs\\20261212_five_brand_data_v2\\data\\excluded.csv",
+      "n": 61,
+      "sha256": "b7525041c344306828768a94d6f723ff8a3bf9badd1c1d4a579e98bb2aca2863"
+    }
+  ],
+  "formal805_direct_ID_doc_or_exact_normalized_text_matches": 0,
+  "excluded61_direct_matches": 0,
+  "related_records": 4,
+  "D0216_connected_group_related_train_records": 3,
+  "N0091_same_actual_note_related_train_records": 1,
+  "all866_is_not_an_additional_dataset": "601+204+61 union; not double-counted",
+  "independent250_opened": false,
+  "note": "Connected canonical group equivalence is not the same as actual note thread. Never propagate labels from these links."
+}

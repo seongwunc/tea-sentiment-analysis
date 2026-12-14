@@ -1,0 +1,12 @@
+[
+  {
+    "path": ".local-test\\annotation\\独立测试_标注员A.xlsx",
+    "sha256": "b38f14a2094bd6425779156079ace5b5f9f16b698d90aa904735047127f59492",
+    "content_inspection": "only header/gold status previously inspected; target texts not used"
+  },
+  {
+    "path": ".local-test\\annotation\\独立测试_标注员B.xlsx",
+    "sha256": "1f1fb8a1a111122bceee85fd5442cc4520a9833ee118fb4350a04b646ea8e63b",
+    "content_inspection": "only header/gold status previously inspected; target texts not used"
+  }
+]

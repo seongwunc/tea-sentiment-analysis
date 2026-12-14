@@ -1,0 +1,14 @@
+test_all_negative_predictions (test_experiment_pipeline.ExperimentTests.test_all_negative_predictions) ... ok
+test_exact_short_and_near_long_detected (test_experiment_pipeline.ExperimentTests.test_exact_short_and_near_long_detected) ... ok
+test_full_corpus_duplicate_links_threads (test_experiment_pipeline.ExperimentTests.test_full_corpus_duplicate_links_threads) ... ok
+test_group_split_deterministic_and_no_shared_group (test_experiment_pipeline.ExperimentTests.test_group_split_deterministic_and_no_shared_group) ... ok
+test_hand_calculated_confusion_and_macro (test_experiment_pipeline.ExperimentTests.test_hand_calculated_confusion_and_macro) ... ok
+test_invalid_or_empty_labels_fail (test_experiment_pipeline.ExperimentTests.test_invalid_or_empty_labels_fail) ... ok
+test_negation_local_not_whole_sentence (test_experiment_pipeline.ExperimentTests.test_negation_local_not_whole_sentence) ... ok
+test_pain_not_only_explicit_hope (test_experiment_pipeline.ExperimentTests.test_pain_not_only_explicit_hope) ... ok
+test_workforce_context (test_experiment_pipeline.ExperimentTests.test_workforce_context) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK

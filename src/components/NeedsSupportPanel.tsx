@@ -63,7 +63,7 @@ export const NeedsSupportPanel: React.FC<NeedsSupportPanelProps> = ({ filters })
       <div className="needs-support-intro">
         <span>动态联动分析 · 需求洞察</span>
         <h2>按筛选条件细看需求分布</h2>
-        <p>实时联动顶部主品牌、时间窗口与品类过滤条件，或查阅口径定义与计算方法。</p>
+        <p>需求分布、趋势与原句按主品牌、时间及品类筛选；机会分数和新品建议保留历史全量口径，尚未用正式B情感结果重算。</p>
       </div>
 
       <div className="panel-stack">

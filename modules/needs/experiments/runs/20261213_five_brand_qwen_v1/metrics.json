@@ -1,0 +1,350 @@
+{
+  "scope": "five-source-brand dev204, zero-shot one frozen prompt; not independent test",
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.45081967213114754,
+    "recall": 0.7746478873239436,
+    "f1": 0.5699481865284973,
+    "macro_f1": 0.5919508374502952,
+    "accuracy": 0.5931372549019608,
+    "per_class": {
+      "0": {
+        "precision": 0.8048780487804879,
+        "recall": 0.49624060150375937,
+        "f1": 0.6139534883720931,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.45081967213114754,
+        "recall": 0.7746478873239436,
+        "f1": 0.5699481865284973,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          66,
+          67
+        ],
+        [
+          16,
+          55
+        ]
+      ],
+      "TN": 66,
+      "FP": 67,
+      "FN": 16,
+      "TP": 55
+    },
+    "zero_division_policy": 0
+  },
+  "coverage": 0.7254901960784313,
+  "successful_parses": 148,
+  "failures": 56,
+  "parse_status_counts": {
+    "ok": 148,
+    "schema_error": 55,
+    "parse_error": 1
+  },
+  "full204_invalid_output_policy": "retain failed row and reason; operational all204 score maps invalid/no-response to 0 fixed in advance; also report coverage and valid-only diagnostic, never silently drop failures",
+  "valid_only_diagnostic": {
+    "n": 148,
+    "positive_class": "1=has_need",
+    "precision": 0.45081967213114754,
+    "recall": 0.873015873015873,
+    "f1": 0.5945945945945946,
+    "macro_f1": 0.4594594594594595,
+    "accuracy": 0.49324324324324326,
+    "per_class": {
+      "0": {
+        "precision": 0.6923076923076923,
+        "recall": 0.21176470588235294,
+        "f1": 0.32432432432432434,
+        "support": 85
+      },
+      "1": {
+        "precision": 0.45081967213114754,
+        "recall": 0.873015873015873,
+        "f1": 0.5945945945945946,
+        "support": 63
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          18,
+          67
+        ],
+        [
+          8,
+          55
+        ]
+      ],
+      "TN": 18,
+      "FP": 67,
+      "FN": 8,
+      "TP": 55
+    },
+    "zero_division_policy": 0
+  },
+  "by_source_brand": {
+    "一点点": {
+      "n": 22,
+      "positive_class": "1=has_need",
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7000000000000001,
+      "macro_f1": 0.7250000000000001,
+      "accuracy": 0.7272727272727273,
+      "per_class": {
+        "0": {
+          "precision": 0.9,
+          "recall": 0.6428571428571429,
+          "f1": 0.75,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.5833333333333334,
+          "recall": 0.875,
+          "f1": 0.7000000000000001,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            9,
+            5
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "TN": 9,
+        "FP": 5,
+        "FN": 1,
+        "TP": 7
+      },
+      "zero_division_policy": 0
+    },
+    "喜茶": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.38461538461538464,
+      "recall": 0.8333333333333334,
+      "f1": 0.5263157894736842,
+      "macro_f1": 0.5263157894736842,
+      "accuracy": 0.5263157894736842,
+      "per_class": {
+        "0": {
+          "precision": 0.8333333333333334,
+          "recall": 0.38461538461538464,
+          "f1": 0.5263157894736842,
+          "support": 13
+        },
+        "1": {
+          "precision": 0.38461538461538464,
+          "recall": 0.8333333333333334,
+          "f1": 0.5263157894736842,
+          "support": 6
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            5,
+            8
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "TN": 5,
+        "FP": 8,
+        "FN": 1,
+        "TP": 5
+      },
+      "zero_division_policy": 0
+    },
+    "茉莉奶白": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.2857142857142857,
+      "recall": 0.8,
+      "f1": 0.4210526315789473,
+      "macro_f1": 0.4210526315789473,
+      "accuracy": 0.42105263157894735,
+      "per_class": {
+        "0": {
+          "precision": 0.8,
+          "recall": 0.2857142857142857,
+          "f1": 0.4210526315789473,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.2857142857142857,
+          "recall": 0.8,
+          "f1": 0.4210526315789473,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            4,
+            10
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "TN": 4,
+        "FP": 10,
+        "FN": 1,
+        "TP": 4
+      },
+      "zero_division_policy": 0
+    },
+    "蜜雪冰城": {
+      "n": 25,
+      "positive_class": "1=has_need",
+      "precision": 0.55,
+      "recall": 1.0,
+      "f1": 0.7096774193548387,
+      "macro_f1": 0.6179966044142615,
+      "accuracy": 0.64,
+      "per_class": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.35714285714285715,
+          "f1": 0.5263157894736842,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.55,
+          "recall": 1.0,
+          "f1": 0.7096774193548387,
+          "support": 11
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            5,
+            9
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "TN": 5,
+        "FP": 9,
+        "FN": 0,
+        "TP": 11
+      },
+      "zero_division_policy": 0
+    },
+    "霸王茶姬": {
+      "n": 119,
+      "positive_class": "1=has_need",
+      "precision": 0.4444444444444444,
+      "recall": 0.6829268292682927,
+      "f1": 0.5384615384615384,
+      "macro_f1": 0.5901262916188289,
+      "accuracy": 0.5966386554621849,
+      "per_class": {
+        "0": {
+          "precision": 0.7678571428571429,
+          "recall": 0.5512820512820513,
+          "f1": 0.6417910447761194,
+          "support": 78
+        },
+        "1": {
+          "precision": 0.4444444444444444,
+          "recall": 0.6829268292682927,
+          "f1": 0.5384615384615384,
+          "support": 41
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            43,
+            35
+          ],
+          [
+            13,
+            28
+          ]
+        ],
+        "TN": 43,
+        "FP": 35,
+        "FN": 13,
+        "TP": 28
+      },
+      "zero_division_policy": 0
+    }
+  },
+  "dev_actual_counts": {
+    "0": 133,
+    "1": 71
+  },
+  "dev_prediction_counts": {
+    "1": 122,
+    "0": 82
+  },
+  "train_score": null,
+  "train_score_reason": "zero-shot instruction inference, no task-specific model fitting or train examples; no train/dev fitting gap is claimed",
+  "independent_test_used": false,
+  "candidate501_used": false,
+  "reviewed_bawang465_in_frozen_splits": true,
+  "paid_api_calls": 0
+}

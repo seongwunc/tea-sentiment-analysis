@@ -1,0 +1,337 @@
+{
+  "scope": "five-source-brand dev204 selected from12 fixed trials, not independent test",
+  "train": {
+    "n": 601,
+    "positive_class": "1=has_need",
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "macro_f1": 1.0,
+    "accuracy": 1.0,
+    "per_class": {
+      "0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 387
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 214
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          387,
+          0
+        ],
+        [
+          0,
+          214
+        ]
+      ],
+      "TN": 387,
+      "FP": 0,
+      "FN": 0,
+      "TP": 214
+    },
+    "zero_division_policy": 0
+  },
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.6486486486486487,
+    "recall": 0.676056338028169,
+    "f1": 0.6620689655172414,
+    "macro_f1": 0.7378785892224989,
+    "accuracy": 0.7598039215686274,
+    "per_class": {
+      "0": {
+        "precision": 0.823076923076923,
+        "recall": 0.8045112781954887,
+        "f1": 0.8136882129277565,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.6486486486486487,
+        "recall": 0.676056338028169,
+        "f1": 0.6620689655172414,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          107,
+          26
+        ],
+        [
+          23,
+          48
+        ]
+      ],
+      "TN": 107,
+      "FP": 26,
+      "FN": 23,
+      "TP": 48
+    },
+    "zero_division_policy": 0
+  },
+  "train_dev_f1_gap": 0.33793103448275863,
+  "by_source_brand": {
+    "一点点": {
+      "n": 22,
+      "positive_class": "1=has_need",
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1": 0.6,
+      "macro_f1": 0.6333333333333333,
+      "accuracy": 0.6363636363636364,
+      "per_class": {
+        "0": {
+          "precision": 0.8,
+          "recall": 0.5714285714285714,
+          "f1": 0.6666666666666666,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1": 0.6,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            8,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "TN": 8,
+        "FP": 6,
+        "FN": 2,
+        "TP": 6
+      },
+      "zero_division_policy": 0
+    },
+    "喜茶": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "f1": 0.7692307692307692,
+      "macro_f1": 0.8246153846153845,
+      "accuracy": 0.8421052631578947,
+      "per_class": {
+        "0": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8461538461538461,
+          "f1": 0.8799999999999999,
+          "support": 13
+        },
+        "1": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1": 0.7692307692307692,
+          "support": 6
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            11,
+            2
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "TN": 11,
+        "FP": 2,
+        "FN": 1,
+        "TP": 5
+      },
+      "zero_division_policy": 0
+    },
+    "茉莉奶白": {
+      "n": 19,
+      "positive_class": "1=has_need",
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "macro_f1": 0.8642857142857143,
+      "accuracy": 0.8947368421052632,
+      "per_class": {
+        "0": {
+          "precision": 0.9285714285714286,
+          "recall": 0.9285714285714286,
+          "f1": 0.9285714285714286,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8000000000000002,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            13,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "TN": 13,
+        "FP": 1,
+        "FN": 1,
+        "TP": 4
+      },
+      "zero_division_policy": 0
+    },
+    "蜜雪冰城": {
+      "n": 25,
+      "positive_class": "1=has_need",
+      "precision": 0.5333333333333333,
+      "recall": 0.7272727272727273,
+      "f1": 0.6153846153846153,
+      "macro_f1": 0.5993589743589743,
+      "accuracy": 0.6,
+      "per_class": {
+        "0": {
+          "precision": 0.7,
+          "recall": 0.5,
+          "f1": 0.5833333333333334,
+          "support": 14
+        },
+        "1": {
+          "precision": 0.5333333333333333,
+          "recall": 0.7272727272727273,
+          "f1": 0.6153846153846153,
+          "support": 11
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "TN": 7,
+        "FP": 7,
+        "FN": 3,
+        "TP": 8
+      },
+      "zero_division_policy": 0
+    },
+    "霸王茶姬": {
+      "n": 119,
+      "positive_class": "1=has_need",
+      "precision": 0.7142857142857143,
+      "recall": 0.6097560975609756,
+      "f1": 0.6578947368421052,
+      "macro_f1": 0.7487004548408057,
+      "accuracy": 0.7815126050420168,
+      "per_class": {
+        "0": {
+          "precision": 0.8095238095238095,
+          "recall": 0.8717948717948718,
+          "f1": 0.8395061728395062,
+          "support": 78
+        },
+        "1": {
+          "precision": 0.7142857142857143,
+          "recall": 0.6097560975609756,
+          "f1": 0.6578947368421052,
+          "support": 41
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "0",
+          "1"
+        ],
+        "row": "gold",
+        "column": "prediction",
+        "matrix": [
+          [
+            68,
+            10
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "TN": 68,
+        "FP": 10,
+        "FN": 16,
+        "TP": 25
+      },
+      "zero_division_policy": 0
+    }
+  },
+  "dev_actual_counts": {
+    "0": 133,
+    "1": 71
+  },
+  "dev_prediction_counts": {
+    "0": 130,
+    "1": 74
+  },
+  "independent_test_used": false
+}

@@ -1,0 +1,14 @@
+# D frozen experiment and review snapshots preserve their original bytes.
+modules/needs/experiments/** -text
+modules/needs/integration/** -text
+docs/cross_module_audit_20261213/** -text
+
+# Preserve protocol/code hashes across Windows and Linux checkouts.
+docs/d_delivery_20261215/** -text
+docs/d_final_single_20261215_v2/** -text
+scripts/d_final_test_gate.py -text
+scripts/d_predict_frozen.py -text
+scripts/d_compare_final_test.py -text
+scripts/d_release_single_v2.py -text
+scripts/d_predict_single_v2.py -text
+scripts/d_score_single_v2.py -text

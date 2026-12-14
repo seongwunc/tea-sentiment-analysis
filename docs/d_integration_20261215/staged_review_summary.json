@@ -1,0 +1,13 @@
+{
+  "branch": "integration/d-needs-20261215",
+  "base_commit": "de29092cd5d505eb7346e302fefad3323c2b90d8",
+  "staged_files_before_this_summary": 1623,
+  "new_files_before_this_summary": 1622,
+  "modified_existing_files": [
+    ".gitignore"
+  ],
+  "deleted_files": 0,
+  "copied1610_index_hashes_match": true,
+  "commit_created": false,
+  "pushed": false
+}

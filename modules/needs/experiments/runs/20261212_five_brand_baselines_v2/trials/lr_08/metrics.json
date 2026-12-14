@@ -1,0 +1,110 @@
+{
+  "config": {
+    "candidate_id": "lr_08",
+    "ngram_range": [
+      2,
+      4
+    ],
+    "alpha": 0.1,
+    "equivalent_C": 10.0,
+    "class_weight": "balanced"
+  },
+  "train": {
+    "n": 601,
+    "positive_class": "1=has_need",
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "macro_f1": 1.0,
+    "accuracy": 1.0,
+    "per_class": {
+      "0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 387
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 214
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          387,
+          0
+        ],
+        [
+          0,
+          214
+        ]
+      ],
+      "TN": 387,
+      "FP": 0,
+      "FN": 0,
+      "TP": 214
+    },
+    "zero_division_policy": 0
+  },
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.6964285714285714,
+    "recall": 0.5492957746478874,
+    "f1": 0.6141732283464568,
+    "macro_f1": 0.7198980020735843,
+    "accuracy": 0.7598039215686274,
+    "per_class": {
+      "0": {
+        "precision": 0.7837837837837838,
+        "recall": 0.8721804511278195,
+        "f1": 0.8256227758007118,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.6964285714285714,
+        "recall": 0.5492957746478874,
+        "f1": 0.6141732283464568,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          116,
+          17
+        ],
+        [
+          32,
+          39
+        ]
+      ],
+      "TN": 116,
+      "FP": 17,
+      "FN": 32,
+      "TP": 39
+    },
+    "zero_division_policy": 0
+  },
+  "seconds": 0.6431664999981876,
+  "vocabulary_size": 52572,
+  "iterations": [
+    36
+  ],
+  "warnings": []
+}

@@ -1,0 +1,17 @@
+C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Building prefix dict from the default dictionary ...
+Dumping model to file cache C:\Users\wongc\AppData\Local\Temp\jieba.cache
+Loading model cost 0.534 seconds.
+Prefix dict has been built successfully.
+Traceback (most recent call last):
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topic_experiments.py", line 210, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topic_experiments.py", line 207, in main
+    if a.action=='init':init()
+                        ~~~~^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topic_experiments.py", line 75, in init
+    assert np.all(np.asarray(X.sum(axis=1)).ravel()>0),'Some rows empty in shared min_df2 vocabulary'
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Some rows empty in shared min_df2 vocabulary

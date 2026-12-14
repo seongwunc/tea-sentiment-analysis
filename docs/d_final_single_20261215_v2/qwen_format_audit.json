@@ -1,0 +1,89 @@
+[
+  {
+    "scope": "all250",
+    "n": 250,
+    "format_or_generation_failures": 63,
+    "failure_rate": 0.252,
+    "fallback_count": 63,
+    "parse_status_counts": {
+      "ok": 187,
+      "schema_error": 59,
+      "parse_error": 4
+    },
+    "input_tokens": 78581,
+    "output_tokens": 1637
+  },
+  {
+    "scope": "scorable235",
+    "n": 235,
+    "format_or_generation_failures": 62,
+    "failure_rate": 0.26382978723404255,
+    "fallback_count": 62,
+    "parse_status_counts": {
+      "ok": 173,
+      "schema_error": 58,
+      "parse_error": 4
+    },
+    "input_tokens": 74003,
+    "output_tokens": 1525
+  },
+  {
+    "scope": "brand:一点点",
+    "n": 50,
+    "format_or_generation_failures": 13,
+    "failure_rate": 0.26,
+    "fallback_count": 13,
+    "parse_status_counts": {
+      "ok": 37,
+      "schema_error": 12,
+      "parse_error": 1
+    }
+  },
+  {
+    "scope": "brand:喜茶",
+    "n": 50,
+    "format_or_generation_failures": 17,
+    "failure_rate": 0.34,
+    "fallback_count": 17,
+    "parse_status_counts": {
+      "ok": 33,
+      "schema_error": 16,
+      "parse_error": 1
+    }
+  },
+  {
+    "scope": "brand:茉莉奶白",
+    "n": 50,
+    "format_or_generation_failures": 9,
+    "failure_rate": 0.18,
+    "fallback_count": 9,
+    "parse_status_counts": {
+      "ok": 41,
+      "schema_error": 9
+    }
+  },
+  {
+    "scope": "brand:蜜雪冰城",
+    "n": 50,
+    "format_or_generation_failures": 13,
+    "failure_rate": 0.26,
+    "fallback_count": 13,
+    "parse_status_counts": {
+      "ok": 37,
+      "schema_error": 12,
+      "parse_error": 1
+    }
+  },
+  {
+    "scope": "brand:霸王茶姬",
+    "n": 50,
+    "format_or_generation_failures": 11,
+    "failure_rate": 0.22,
+    "fallback_count": 11,
+    "parse_status_counts": {
+      "ok": 39,
+      "schema_error": 10,
+      "parse_error": 1
+    }
+  }
+]

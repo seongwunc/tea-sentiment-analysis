@@ -1254,3 +1254,16 @@ body {
     border-top: 0;
   }
 }
+
+/* D evidence layer: independent of the frozen HTML reports. */
+.needs-experiment-panel { background: white; border: 1px solid #dce6df; border-radius: 14px; padding: 24px; color: #15211c; }
+.needs-experiment-panel h2 { margin-top: 0; }
+.needs-experiment-panel h3 { margin-top: 28px; }
+.needs-experiment-panel details, .needs-history { margin: 18px 0; }
+.needs-experiment-panel summary, .needs-history summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
+.needs-experiment-panel select, .needs-experiment-panel input { padding: 8px; border: 1px solid #b9c8bc; border-radius: 6px; max-width: 100%; }
+.needs-experiment-panel button { cursor: pointer; padding: 6px 10px; border: 1px solid #d5dfd6; background: #f3f7f3; color: #144030; border-radius: 5px; text-align: left; }
+.needs-experiment-panel .topic-selected { background: #144030; color: white; }
+.needs-evidence-card { padding: 16px; margin: 14px 0; border: 1px solid #dde5df; border-radius: 8px; overflow-wrap: anywhere; }
+.needs-evidence-card p { line-height: 1.7; white-space: pre-wrap; }
+.needs-experiment-panel progress { width: 90px; accent-color: #144030; }

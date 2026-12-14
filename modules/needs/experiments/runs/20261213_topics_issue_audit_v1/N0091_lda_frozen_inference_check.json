@@ -1,0 +1,10 @@
+{
+  "operation": "transform only; no fit",
+  "selected_model": "lda_k14_s42",
+  "old_topic": 5,
+  "repaired_topic": 5,
+  "probability_max_abs_diff": 0.0,
+  "matches_saved_original_probability": true,
+  "all9_LDA_models_bag_of_words_input_identical": true,
+  "no_new_LDA_score_reported": true
+}

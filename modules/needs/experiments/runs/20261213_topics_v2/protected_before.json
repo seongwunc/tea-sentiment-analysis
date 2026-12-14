@@ -1,0 +1,18 @@
+{
+  "app.py": "ff991881a5cffdccd0983828949288ab6576fa249a73d6b4b23343e75ee46a07",
+  "scripts\\build_needs_output.py": "ddc345a19e503ac6deda9f1d337748d68a5f698d60d782d8e7397a6dfd6dde0a",
+  "scripts\\build_needs_report.py": "975c09750314376a624124431d03b8e0fe9e644ecc54e710efcd161b754b0ac0",
+  "annotation\\need_sentences_400_confirmed.csv": "d063444f1a0ccd19650f4c9ac1d596667e4bd54806551806e98ae498cee33d60",
+  "modules\\needs\\output\\artifacts.json": "25fbba642b837e650e91d8ad3b047fe118310bcbe2628e5bb59c516391f99902",
+  "modules\\needs\\output\\benchmark.json": "7a46f32299fd73b10059a4ae32f005b0820ab3cd8131089dbf125347ae8b42b9",
+  "modules\\needs\\output\\doc_needs.csv": "a9c9845c0ce5558f9278973e4cf847924de17f7241fe197a9f1cc41f6a403be4",
+  "modules\\needs\\output\\need_topics.csv": "30da3b0539979f2257d459698ad35f47a8ae83802318ed7db4f70f42a2a6179f",
+  "modules\\needs\\output\\new_product_ideas.csv": "729e4cc61cdb702c1ca59a015156eb16ebf8c762238b402efdcd38cff68728aa",
+  "modules\\needs\\output\\opportunity.csv": "7b6e8e56c58fe65ec7a3f888e66fad6aeb591c15e8410c89ee1192900556c5d2",
+  "modules\\needs\\output\\summary.json": "4b553390cbc319d6f22b5dd97e6f1af9e51a7ede286bd9574f1179ed9963ce1d",
+  "modules\\needs\\output\\topic_ids.json": "4f1f7e5e327856f2a4e5cf8bd6e22a429d220d01946263795772c6f4437fc398",
+  "modules\\needs\\output\\assets\\needs_report_style.css": "cc12e45f2289caab6e93e37a4a82d542c6d0033c6cb9954fedf3937d30de0436",
+  "modules\\needs\\output\\assets\\needs_support_style.css": "0d003258cff9317cf3b53c235ad7f482a0e407844b744341a21785bd795bcd00",
+  "modules\\needs\\output\\assets\\数据口径与结果.md": "364081e70966cc07f299b130623ebd20e3b1f60c737f550cd20d805f3b75fdee",
+  "modules\\needs\\output\\assets\\需求洞察报告.html": "a265d2b79cbf9fcbbef0fcb0b25df49cb0b12c2c8f5e36bca688db1f3303cc79"
+}

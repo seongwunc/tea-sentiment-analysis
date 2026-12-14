@@ -1,0 +1,13 @@
+{
+  "method": "tfidf",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "input_sha256": "36e04f49d562f86227d4cb8b4ca8709fd7c32b74b6c502f5037462134c4621c4",
+  "input_scope": "dev204_replay",
+  "model_fitted": false,
+  "external_api_calls": 0,
+  "n": 204,
+  "seconds": 15.206940199946985,
+  "script_sha256": "7340a4dc43db05b6d28dd705aa2f785e432c038ce406e2bca33e4767993858ae",
+  "differences_from_frozen_predictions": [],
+  "all_frozen_predictions_reproduced": true
+}

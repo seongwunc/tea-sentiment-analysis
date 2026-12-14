@@ -1,0 +1,832 @@
+{
+  "main": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main",
+  "other": "C:\\Users\\wongc\\Desktop\\tea-sentiment-analysis-main2\\tea-sentiment-analysis-main",
+  "profiles": {
+    "dataset/processed/documents.csv": {
+      "rows": 77060,
+      "fields": [
+        "doc_id",
+        "doc_type",
+        "platform",
+        "source_id",
+        "note_id",
+        "parent_comment_id",
+        "author",
+        "author_id",
+        "publish_time",
+        "date",
+        "month",
+        "week",
+        "time_source",
+        "title",
+        "text_raw",
+        "text_clean",
+        "text_len",
+        "emoji_count",
+        "tags",
+        "likes",
+        "likes_raw",
+        "collects",
+        "comment_count",
+        "share_count",
+        "brands_text",
+        "brands_note",
+        "brands_raw",
+        "brands_all",
+        "brand_primary",
+        "brand_attribution",
+        "brand_suspect",
+        "products",
+        "products_legacy",
+        "categories",
+        "categories_legacy",
+        "category_source",
+        "ip_region",
+        "city",
+        "is_official",
+        "is_ad",
+        "is_reply",
+        "is_dup_text",
+        "dup_group_size",
+        "is_low_info",
+        "note_title",
+        "relevance",
+        "note_type",
+        "image_count"
+      ],
+      "sha256": "02ad8f3bfe50d63f349ebe7f49dc870381b84a9781ece39f41b9fd579c5e9fd6",
+      "unique_doc_ids": 77060,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 0,
+      "brand_primary": {
+        "一点点": 19950,
+        "喜茶": 15109,
+        "茉莉奶白": 12634,
+        "蜜雪冰城": 15839,
+        "": 767,
+        "霸王茶姬": 12761
+      },
+      "doc_type": {
+        "note": 2592,
+        "comment": 74468
+      }
+    },
+    "notes.csv": {
+      "rows": 2592,
+      "fields": [
+        "note_id",
+        "url",
+        "platform",
+        "author",
+        "author_id",
+        "publish_time",
+        "month",
+        "title",
+        "desc",
+        "tags",
+        "ocr_text",
+        "text",
+        "likes",
+        "collects",
+        "comment_count",
+        "share_count",
+        "ip_region",
+        "note_type",
+        "brands",
+        "products",
+        "categories",
+        "is_official",
+        "is_ad",
+        "relevance",
+        "image_count"
+      ],
+      "sha256": "446b262dcada2cf6ba52917e488b73c4a917734b58d4c4a45cd66877c85bc435"
+    },
+    "comments.csv": {
+      "rows": 74468,
+      "fields": [
+        "comment_id",
+        "note_id",
+        "note_url",
+        "parent_comment_id",
+        "user",
+        "user_id",
+        "content",
+        "text",
+        "likes",
+        "create_time",
+        "month",
+        "ip_region",
+        "note_ip_region",
+        "note_is_official",
+        "note_is_ad",
+        "brands",
+        "products",
+        "categories",
+        "note_brands",
+        "brand_primary",
+        "brand_all",
+        "is_reply"
+      ],
+      "sha256": "8f2e0f4e052de5788ad9c45df5741bd5cbcbbc788aa90d28c673d885f6b22ae3",
+      "brand_primary": {
+        "一点点": 17067,
+        "喜茶": 14619,
+        "": 3424,
+        "蜜雪冰城": 15225,
+        "茉莉奶白": 12033,
+        "霸王茶姬": 12100
+      }
+    },
+    "annotation/need_sentences_400_confirmed.csv": {
+      "rows": 400,
+      "fields": [
+        "sentence_id",
+        "candidate_id",
+        "doc_id",
+        "brand_primary",
+        "doc_type",
+        "month",
+        "text",
+        "need_sentence",
+        "need_type_gold",
+        "topic_label_gold",
+        "source_kind",
+        "annotator",
+        "review_status",
+        "notes"
+      ],
+      "sha256": "d063444f1a0ccd19650f4c9ac1d596667e4bd54806551806e98ae498cee33d60",
+      "unique_doc_ids": 391,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 9,
+      "review_status": {
+        "原表标签；人工确认范围以原文件为准": 293,
+        "用户已确认该条标签": 2,
+        "用户已复核（依据本次对话声明）": 100,
+        "用户已确认保留现状（2026-12-04）": 4,
+        "用户已确认（2026-12-04）": 1
+      },
+      "brand_primary": {
+        "喜茶": 69,
+        "蜜雪冰城": 91,
+        "霸王茶姬": 71,
+        "茉莉奶白": 77,
+        "一点点": 92
+      },
+      "doc_type": {
+        "note": 109,
+        "comment": 291
+      }
+    },
+    "modules/needs/output/doc_needs.csv": {
+      "rows": 399,
+      "fields": [
+        "doc_id",
+        "need_type",
+        "topic_id",
+        "sentence",
+        "intensity",
+        "sentiment"
+      ],
+      "sha256": "a9c9845c0ce5558f9278973e4cf847924de17f7241fe197a9f1cc41f6a403be4",
+      "unique_doc_ids": 391,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 8,
+      "sentiment": {
+        "": 399
+      },
+      "need_type": {
+        "痛点": 311,
+        "期望": 42,
+        "未满足": 41,
+        "建议": 5
+      }
+    },
+    "modules/needs/output/need_topics.csv": {
+      "rows": 26,
+      "fields": [
+        "topic_id",
+        "topic_label",
+        "keywords",
+        "doc_count",
+        "share_pct"
+      ],
+      "sha256": "30da3b0539979f2257d459698ad35f47a8ae83802318ed7db4f70f42a2a6179f"
+    },
+    "modules/needs/output/opportunity.csv": {
+      "rows": 26,
+      "fields": [
+        "topic_id",
+        "frequency",
+        "dissatisfaction",
+        "opportunity_score",
+        "suggestion"
+      ],
+      "sha256": "7b6e8e56c58fe65ec7a3f888e66fad6aeb591c15e8410c89ee1192900556c5d2"
+    },
+    "modules/voice/output/doc_sentiment.csv": {
+      "rows": 67640,
+      "fields": [
+        "doc_id",
+        "sentiment",
+        "sentiment_score",
+        "confidence",
+        "aspects",
+        "aspect_sentiments",
+        "is_analyzed"
+      ],
+      "sha256": "ae0a0130cc9a47e271f370f0edd59d8fe8011a3f03877d02b8d590d5082c4cbe",
+      "unique_doc_ids": 67640,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 0,
+      "sentiment": {
+        "neg": 10146,
+        "pos": 11974,
+        "neu": 45520
+      }
+    },
+    "modules/voice/experiment/labels_v2.csv": {
+      "rows": 1500,
+      "fields": [
+        "doc_id",
+        "text",
+        "brand_primary",
+        "sentiment_gold",
+        "口味",
+        "价格",
+        "健康",
+        "包装",
+        "服务",
+        "门店",
+        "其他",
+        "label_source"
+      ],
+      "sha256": "1749b2613cd30fe05ab3cdda0db4a1962af49bb427ae06be16af44f4106a4257",
+      "unique_doc_ids": 1500,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 0,
+      "sentiment_gold": {
+        "neu": 746,
+        "neg": 409,
+        "pos": 345
+      },
+      "label_source": {
+        "human_annotated_v1": 1500
+      },
+      "brand_primary": {
+        "蜜雪冰城": 300,
+        "喜茶": 300,
+        "霸王茶姬": 300,
+        "一点点": 300,
+        "茉莉奶白": 300
+      }
+    },
+    "modules/voice/experiment/doc_sentiment_joined.csv.gz": {
+      "rows": 67640,
+      "fields": [
+        "doc_id",
+        "sentiment",
+        "sentiment_score",
+        "confidence",
+        "aspects",
+        "aspect_sentiments",
+        "is_analyzed",
+        "brand_primary",
+        "month",
+        "date",
+        "doc_type",
+        "is_official",
+        "brand_attribution",
+        "likes",
+        "text_clean"
+      ],
+      "sha256": "387e4d38a667b0c4342c2b7808bbe054d96110a62c9c63800ef51eabaeb06ef7",
+      "unique_doc_ids": 67640,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 0,
+      "sentiment": {
+        "neg": 16024,
+        "pos": 15516,
+        "neu": 36100
+      },
+      "brand_primary": {
+        "一点点": 17487,
+        "喜茶": 13422,
+        "茉莉奶白": 10797,
+        "蜜雪冰城": 14264,
+        "": 605,
+        "霸王茶姬": 11065
+      },
+      "doc_type": {
+        "note": 2575,
+        "comment": 65065
+      }
+    },
+    "modules/competitor/output/brand_opinions.csv": {
+      "rows": 13708,
+      "fields": [
+        "doc_id",
+        "brand",
+        "dimension",
+        "sentiment",
+        "evidence",
+        "doc_type",
+        "date"
+      ],
+      "sha256": "d62ec2f3591d4da432d4e9568193dd5c14ce7e9e0167fce02cc038deebc42317",
+      "unique_doc_ids": 11381,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 2327,
+      "sentiment": {
+        "pos": 9199,
+        "neg": 4508,
+        "neu": 1
+      },
+      "dimension": {
+        "口味": 12723,
+        "健康": 576,
+        "价格": 389,
+        "包装": 13,
+        "门店": 4,
+        "服务": 3
+      },
+      "brand": {
+        "一点点": 3923,
+        "茶百道": 46,
+        "茉莉奶白": 2692,
+        "喜茶": 2303,
+        "霸王茶姬": 1760,
+        "古茗": 86,
+        "阿嬷手作": 8,
+        "蜜雪冰城": 2863,
+        "茶瀑布": 7,
+        "沪上阿姨": 20
+      },
+      "doc_type": {
+        "note": 1751,
+        "comment": 11957
+      }
+    },
+    "modules/competitor/output/comparison_pairs.csv": {
+      "rows": 19,
+      "fields": [
+        "pair_id",
+        "doc_id",
+        "sentence",
+        "brand_a",
+        "brand_b",
+        "dimension",
+        "winner",
+        "confidence",
+        "source"
+      ],
+      "sha256": "dfa8b1b11cf45c24ed96105b14bfa0c715de5b7c55b21bf522da9e4b37868329",
+      "unique_doc_ids": 19,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 0,
+      "source": {
+        "competitor_html/brand_pairs": 19
+      },
+      "dimension": {
+        "口味": 17,
+        "价格": 2
+      },
+      "winner": {
+        "a": 9,
+        "b": 1,
+        "": 9
+      }
+    },
+    "modules/competitor/output/substitution_edges.csv": {
+      "rows": 14,
+      "fields": [
+        "source_brand",
+        "target_brand",
+        "weight",
+        "doc_count",
+        "evidence_doc_ids"
+      ],
+      "sha256": "422f7b34555fdc9956f353c3acdfeac96822ada43c2755a0eea41d2e55b67c53"
+    },
+    "modules/marketing/output/events.csv": {
+      "rows": 6,
+      "fields": [
+        "event_id",
+        "brand",
+        "event_name",
+        "start_date",
+        "end_date",
+        "event_type",
+        "channel",
+        "source_url",
+        "notes"
+      ],
+      "sha256": "e702052cb1e9a82dd3145a9ddc1d95ec669ed64843c0f84a6a0ff6c3e3ee42f8",
+      "event_type": {
+        "联名": 3,
+        "促销": 1,
+        "新品": 1,
+        "其他": 1
+      },
+      "brand": {
+        "喜茶": 2,
+        "霸王茶姬": 1,
+        "茉莉奶白": 1,
+        "一点点": 1,
+        "蜜雪冰城": 1
+      }
+    },
+    "modules/marketing/output/event_impact.csv": {
+      "rows": 12,
+      "fields": [
+        "event_id",
+        "window_days",
+        "metric",
+        "pre_value",
+        "post_value",
+        "lift_pct",
+        "p_value",
+        "conclusion"
+      ],
+      "sha256": "93346855b0cff18a8bda8a63842c09a5ba1ac80a8213b7dac8b161d966f91cda",
+      "metric": {
+        "活动笔记（日均）": 3,
+        "活动帖关联评论（日均）": 3,
+        "直接提及活动的评论（日均）": 3,
+        "活动笔记占同期品牌笔记（%）": 3
+      }
+    },
+    "modules/marketing/output/event_cases.csv": {
+      "rows": 20,
+      "fields": [
+        "event_id",
+        "doc_id",
+        "case_type",
+        "reason"
+      ],
+      "sha256": "eca39d6e2bbe3a65bf00f7575bd3ccf9473ac0aadb52aa640d7ac0b81ae06a3f",
+      "unique_doc_ids": 20,
+      "empty_doc_ids": 0,
+      "duplicate_doc_rows": 0
+    },
+    "modules/marketing/output/event_daily.csv": {
+      "rows": 82,
+      "fields": [
+        "event_id",
+        "brand",
+        "date",
+        "mode",
+        "notes",
+        "notes_coverage",
+        "comments",
+        "comments_coverage",
+        "direct_comments",
+        "direct_comments_coverage"
+      ],
+      "sha256": "0f1ffd7052efeb09551c2b636a17f5281bcd3b50176a3b6f273ea58b734d554e",
+      "brand": {
+        "喜茶": 22,
+        "一点点": 25,
+        "霸王茶姬": 19,
+        "茉莉奶白": 16
+      }
+    }
+  },
+  "same_as_main": {
+    "dataset/processed/documents.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "notes.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "comments.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "annotation/need_sentences_400_confirmed.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/needs/output/doc_needs.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/needs/output/need_topics.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/needs/output/opportunity.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/voice/output/doc_sentiment.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/voice/experiment/labels_v2.csv": {
+      "main_exists": true,
+      "identical_bytes": false
+    },
+    "modules/voice/experiment/doc_sentiment_joined.csv.gz": {
+      "main_exists": true,
+      "identical_bytes": false
+    },
+    "modules/competitor/output/brand_opinions.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/competitor/output/comparison_pairs.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/competitor/output/substitution_edges.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/marketing/output/events.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/marketing/output/event_impact.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/marketing/output/event_cases.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/marketing/output/event_daily.csv": {
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "dataset/processed/data_quality.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "dataset/MANIFEST.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "dataset/dictionary/brands.csv": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "dataset/dictionary/products.csv": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "dataset/dictionary/categories.csv": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/voice/output/summary.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/voice/output/benchmark.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/marketing/output/summary.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/marketing/output/benchmark.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/needs/output/summary.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    },
+    "modules/needs/output/benchmark.json": {
+      "other_exists": true,
+      "main_exists": true,
+      "identical_bytes": true
+    }
+  },
+  "documents_comparison": {
+    "main_rows": 77060,
+    "other_rows": 77060,
+    "only_main_ids": 0,
+    "only_other_ids": 0,
+    "changed_fields": {}
+  },
+  "sentiment_coverage": {
+    "valid_documents": 67640,
+    "prediction_ids_outside_documents": 0,
+    "valid_missing_prediction": 0,
+    "prediction_outside_valid": 0
+  },
+  "v3_corpus_fields": [
+    "sentence_id",
+    "doc_id",
+    "note_id",
+    "corpus_group_id",
+    "brand_primary",
+    "raw_excerpt",
+    "model_text",
+    "tokens_json",
+    "token_text",
+    "token_count",
+    "clause_count",
+    "legacy_type",
+    "legacy_topic",
+    "legacy_annotator",
+    "legacy_review_status",
+    "source_kind",
+    "source_original_contains_excerpt",
+    "current_clean_contains_normalized_excerpt",
+    "source_brand_matches_current",
+    "is_low_info_current",
+    "is_dup_text_current",
+    "included",
+    "excluded_reasons",
+    "original_raw_excerpt",
+    "corpus_version",
+    "revision_status",
+    "revision_reason"
+  ],
+  "v3_joins": {
+    "excerpts": 310,
+    "unique_docs": 302,
+    "missing_source_ids": 0,
+    "sentiment_matched_excerpts": 310,
+    "sentiment_matched_docs": 302,
+    "sentiment_unmatched_doc_ids": [],
+    "matched_sentiment_distribution_excerpts": {
+      "neg": 183,
+      "neu": 74,
+      "pos": 53
+    }
+  },
+  "module_source_joins": {
+    "modules/needs/output/doc_needs.csv": {
+      "rows": 399,
+      "unique_docs": 391,
+      "missing_documents": 0,
+      "overlap_v3_docs": 302,
+      "missing_id_field_or_empty_rows": 0
+    },
+    "modules/competitor/output/brand_opinions.csv": {
+      "rows": 13708,
+      "unique_docs": 11381,
+      "missing_documents": 0,
+      "overlap_v3_docs": 173,
+      "missing_id_field_or_empty_rows": 0
+    },
+    "modules/competitor/output/comparison_pairs.csv": {
+      "rows": 19,
+      "unique_docs": 19,
+      "missing_documents": 0,
+      "overlap_v3_docs": 0,
+      "missing_id_field_or_empty_rows": 0
+    },
+    "modules/marketing/output/event_cases.csv": {
+      "rows": 20,
+      "unique_docs": 20,
+      "missing_documents": 0,
+      "overlap_v3_docs": 0,
+      "missing_id_field_or_empty_rows": 0
+    }
+  },
+  "sentiment_joined_consistency": {
+    "id_sets_equal": true,
+    "different_common_field_counts": {
+      "sentiment_score": 67513,
+      "confidence": 67457,
+      "sentiment": 19725
+    },
+    "different_text_from_documents": 0
+  },
+  "frontend_membership_static_reproduction": {
+    "rows_unique_ids": 13176,
+    "source_counts": {
+      "raw_note": 2592,
+      "opinion_evidence": 10466,
+      "need_fallback": 118
+    },
+    "documents_absent": 63884,
+    "unknown_ids": 0,
+    "sentiment_ids_absent": 55553,
+    "v3_docs_by_frontend_source": {
+      "raw_note": 80,
+      "opinion_evidence": 123,
+      "need_fallback": 99
+    }
+  },
+  "frontend_missing_data_files": [
+    "modules/competitor/output/benchmark.json"
+  ],
+  "reproducibility_missing_inputs": {
+    "docs_slim.csv.gz": true,
+    "app.py": true,
+    "requirements.txt": true
+  },
+  "label_provenance": {
+    "new_rows": 1500,
+    "old_rows": 583,
+    "new_fields": [
+      "doc_id",
+      "text",
+      "brand_primary",
+      "sentiment_gold",
+      "口味",
+      "价格",
+      "健康",
+      "包装",
+      "服务",
+      "门店",
+      "其他",
+      "label_source"
+    ],
+    "old_label_source": {
+      "claude_prelabel_v1_mapped": 583
+    },
+    "new_missing_source_ids": 0,
+    "new_text_source_mismatch": 238,
+    "annotation_claim": "human_annotated_v1 is file-declared; no independent human signoff audit performed"
+  },
+  "v3_sentiment_version_delta": {
+    "changed_excerpts": 96,
+    "changed_unique_docs": 93,
+    "new_joined_distribution_excerpts": {
+      "neg": 202,
+      "pos": 62,
+      "neu": 46
+    }
+  },
+  "cv_fold_recomputed_means": {
+    "SnowNLP（0.4/0.6）": {
+      "folds": 5,
+      "macro_f1_mean": 0.3172248536505268,
+      "accuracy_mean": 0.31553197760094315
+    },
+    "TF-IDF+LR（ASAP + 奶茶）": {
+      "folds": 5,
+      "macro_f1_mean": 0.5325087329919471,
+      "accuracy_mean": 0.7289714117300324
+    },
+    "TF-IDF+LR（只用奶茶）": {
+      "folds": 5,
+      "macro_f1_mean": 0.628251805099427,
+      "accuracy_mean": 0.7375331564986738
+    },
+    "词典 + 方面词": {
+      "folds": 5,
+      "macro_f1_mean": 0.5881265684762997,
+      "accuracy_mean": 0.6826259946949602
+    }
+  },
+  "competitor_evidence": {
+    "nonempty_evidence_rows": 13708,
+    "literal_substring_matches_text_clean": 13708,
+    "fields": [
+      "doc_id",
+      "brand",
+      "dimension",
+      "sentiment",
+      "evidence",
+      "doc_type",
+      "date"
+    ],
+    "pair_fields": [
+      "pair_id",
+      "doc_id",
+      "sentence",
+      "brand_a",
+      "brand_b",
+      "dimension",
+      "winner",
+      "confidence",
+      "source"
+    ]
+  },
+  "v3_frontend_metadata_differences": {
+    "source_docs": 302,
+    "field_counts": {
+      "brand_primary": 76,
+      "date": 99,
+      "categories": 243,
+      "products": 27,
+      "text_clean": 76
+    },
+    "fallback_docs": 99,
+    "empty_category_docs": 232,
+    "canonical_empty_category_docs": 23,
+    "fallback_default_heytea_docs": 93
+  }
+}

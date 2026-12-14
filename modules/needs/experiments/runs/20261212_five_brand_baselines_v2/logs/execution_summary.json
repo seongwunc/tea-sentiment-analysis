@@ -1,0 +1,107 @@
+{
+  "recorded_commands": [
+    {
+      "command": [
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_five_brand_baselines.py",
+        "trial",
+        "--count",
+        "3"
+      ],
+      "returncode": 0,
+      "seconds": 3.1758248999831267
+    },
+    {
+      "command": [
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_five_brand_baselines.py",
+        "trial",
+        "--count",
+        "9"
+      ],
+      "returncode": 0,
+      "seconds": 6.21601709999959
+    },
+    {
+      "command": [
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_five_brand_baselines.py",
+        "finalize"
+      ],
+      "returncode": 0,
+      "seconds": 10.527874199993676
+    },
+    {
+      "command": [
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\verify_five_brand_baselines.py"
+      ],
+      "returncode": 0,
+      "seconds": 9.277916599996388
+    },
+    {
+      "command": [
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "modules/needs/experiments",
+        "-p",
+        "test_experiment_pipeline.py",
+        "-v"
+      ],
+      "returncode": 0
+    }
+  ],
+  "init": {
+    "command": [
+      ".venv-tfidf/Scripts/python.exe",
+      "-X",
+      "utf8",
+      "modules/needs/experiments/run_five_brand_baselines.py",
+      "init"
+    ],
+    "returncode": 0,
+    "note": "Executed directly before bounded log wrapper; metrics and protocol archived; no fabricated stdout file"
+  },
+  "report": {
+    "command": [
+      ".venv-tfidf/Scripts/python.exe",
+      "-X",
+      "utf8",
+      "modules/needs/experiments/report_five_brand_baselines.py"
+    ],
+    "returncode": 0
+  },
+  "pre_init_compile_failure": {
+    "returncode": 1,
+    "error": "SyntaxError: list comprehension closing bracket missing",
+    "resolved_before_run_initialization": true,
+    "training_or_scoring_occurred_before_fix": false
+  },
+  "formal_candidate_fits": 12,
+  "additional_selected_configuration_refit_for_verification": 1,
+  "unit_tests_passed": 9,
+  "added_scripts_compile_passed": true,
+  "handoff_section": 39
+}

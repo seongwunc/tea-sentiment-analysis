@@ -1,0 +1,46 @@
+{
+  "n": 204,
+  "positive_class": "1=has_need",
+  "precision": 0.8620689655172413,
+  "recall": 0.352112676056338,
+  "f1": 0.5,
+  "macro_f1": 0.6688311688311688,
+  "accuracy": 0.7549019607843137,
+  "per_class": {
+    "0": {
+      "precision": 0.7371428571428571,
+      "recall": 0.9699248120300752,
+      "f1": 0.8376623376623377,
+      "support": 133
+    },
+    "1": {
+      "precision": 0.8620689655172413,
+      "recall": 0.352112676056338,
+      "f1": 0.5,
+      "support": 71
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "row": "gold",
+    "column": "prediction",
+    "matrix": [
+      [
+        129,
+        4
+      ],
+      [
+        46,
+        25
+      ]
+    ],
+    "TN": 129,
+    "FP": 4,
+    "FN": 46,
+    "TP": 25
+  },
+  "zero_division_policy": 0
+}

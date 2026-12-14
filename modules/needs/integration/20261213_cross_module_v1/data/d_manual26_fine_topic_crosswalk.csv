@@ -1,0 +1,84 @@
+﻿manual26_topic_id,model_topic_key,excerpt_count,source_doc_count,sentence_ids_json,mapping_basis,semantic_equivalence_confirmed
+T01,topics_v3:bertopic_m8_s42_zh:10,1,1,"[""D0494-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T01,topics_v3:bertopic_m8_s42_zh:14,2,2,"[""D0099-01"", ""D0155-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T01,topics_v3:bertopic_m8_s42_zh:3,2,2,"[""D0187-01"", ""N0046""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T02,topics_v3:bertopic_m8_s42_zh:4,1,1,"[""D0545-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:-1,4,4,"[""D0420-01"", ""D0505-01"", ""D0589-01"", ""N0085""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:10,2,2,"[""D0166-01"", ""N0035""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:11,1,1,"[""D0144-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:13,8,8,"[""D0143-01"", ""D0161-01"", ""D0232-01"", ""D0266-01"", ""D0532-01"", ""D0566-01"", ""N0012"", ""N0086""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:14,2,2,"[""D0130-01"", ""N0038""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:15,1,1,"[""N0072""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T03,topics_v3:bertopic_m8_s42_zh:3,10,10,"[""D0146-01"", ""D0235-01"", ""D0378-01"", ""D0496-01"", ""D0519-01"", ""D0572-01"", ""N0077"", ""N0081"", ""N0082"", ""N0095""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T04,topics_v3:bertopic_m8_s42_zh:3,2,2,"[""D0434-01"", ""N0066""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T05,topics_v3:bertopic_m8_s42_zh:-1,2,2,"[""D0006-01"", ""D0546-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T05,topics_v3:bertopic_m8_s42_zh:0,1,1,"[""D0399-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T05,topics_v3:bertopic_m8_s42_zh:10,1,1,"[""D0029-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T05,topics_v3:bertopic_m8_s42_zh:4,1,1,"[""D0008-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T05,topics_v3:bertopic_m8_s42_zh:5,1,1,"[""D0065-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T05,topics_v3:bertopic_m8_s42_zh:6,1,1,"[""N0091""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T06,topics_v3:bertopic_m8_s42_zh:4,1,1,"[""D0348-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T06,topics_v3:bertopic_m8_s42_zh:6,1,1,"[""D0299-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T07,topics_v3:bertopic_m8_s42_zh:-1,1,1,"[""D0477-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T07,topics_v3:bertopic_m8_s42_zh:0,8,8,"[""D0032-01"", ""D0034-01"", ""D0154-01"", ""D0172-01"", ""D0530-01"", ""D0541-01"", ""D0552-01"", ""N0011""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T07,topics_v3:bertopic_m8_s42_zh:4,1,1,"[""D0350-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T07,topics_v3:bertopic_m8_s42_zh:7,1,1,"[""D0094-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T08,topics_v3:bertopic_m8_s42_zh:2,1,1,"[""N0025""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T08,topics_v3:bertopic_m8_s42_zh:7,5,5,"[""D0101-01"", ""D0282-01"", ""D0316-01"", ""D0254-补01"", ""N0093""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T09,topics_v3:bertopic_m8_s42_zh:14,1,1,"[""D0373-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T09,topics_v3:bertopic_m8_s42_zh:4,1,1,"[""D0241-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T09,topics_v3:bertopic_m8_s42_zh:5,1,1,"[""D0307-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T09,topics_v3:bertopic_m8_s42_zh:6,1,1,"[""D0236-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T10,topics_v3:bertopic_m8_s42_zh:-1,3,3,"[""D0048-01"", ""D0018-补01"", ""N0036""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T10,topics_v3:bertopic_m8_s42_zh:0,3,3,"[""D0131-01"", ""D0199-01"", ""D0393-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T10,topics_v3:bertopic_m8_s42_zh:10,1,1,"[""D0110-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T10,topics_v3:bertopic_m8_s42_zh:6,2,2,"[""D0147-01"", ""N0027""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T11,topics_v3:bertopic_m8_s42_zh:0,1,1,"[""D0023-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T11,topics_v3:bertopic_m8_s42_zh:8,1,1,"[""D0382-补01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T12,topics_v3:bertopic_m8_s42_zh:7,8,8,"[""D0458-01"", ""D0485-01"", ""D0492-补01"", ""N0017"", ""N0043"", ""N0056"", ""N0057"", ""N0062""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T13,topics_v3:bertopic_m8_s42_zh:0,1,1,"[""D0223-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:-1,3,3,"[""D0153-01"", ""D0201-01"", ""N0055""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:0,11,11,"[""D0031-01"", ""D0123-01"", ""D0173-01"", ""D0210-01"", ""D0385-01"", ""D0421-01"", ""D0452-01"", ""D0516-01"", ""N0026"", ""N0045"", ""N0048""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:10,1,1,"[""D0111-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:11,4,4,"[""D0152-01"", ""D0345-01"", ""D0511-01"", ""D0562-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:15,1,1,"[""D0151-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:2,18,18,"[""D0003-01"", ""D0005-01"", ""D0079-01"", ""D0096-01"", ""D0127-01"", ""D0141-01"", ""D0308-01"", ""D0333-01"", ""D0343-01"", ""D0416-01"", ""D0535-01"", ""D0538-01"", ""D0539-01"", ""D0555-01"", ""D0556-01"", ""D0591-01"", ""D0597-01"", ""N0019""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:4,5,5,"[""D0018-01"", ""D0053-01"", ""D0195-01"", ""D0565-01"", ""N0034""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:5,1,1,"[""D0157-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T14,topics_v3:bertopic_m8_s42_zh:9,4,4,"[""D0081-01"", ""D0319-01"", ""D0463-01"", ""N0042""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T15,topics_v3:bertopic_m8_s42_zh:-1,1,1,"[""D0100-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T15,topics_v3:bertopic_m8_s42_zh:2,1,1,"[""D0444-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T15,topics_v3:bertopic_m8_s42_zh:4,2,2,"[""D0595-01"", ""D0599-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T15,topics_v3:bertopic_m8_s42_zh:8,1,1,"[""D0137-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T16,topics_v3:bertopic_m8_s42_zh:-1,1,1,"[""D0023-补01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T16,topics_v3:bertopic_m8_s42_zh:0,5,5,"[""D0121-01"", ""D0200-01"", ""D0356-01"", ""D0422-01"", ""D0522-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T16,topics_v3:bertopic_m8_s42_zh:2,1,1,"[""D0121-补01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T16,topics_v3:bertopic_m8_s42_zh:3,1,1,"[""N0078""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:-1,34,34,"[""D0076-01"", ""D0116-01"", ""D0191-01"", ""D0194-01"", ""D0239-01"", ""D0260-01"", ""D0276-01"", ""D0335-01"", ""D0351-01"", ""D0355-01"", ""D0382-01"", ""D0391-01"", ""D0441-01"", ""D0455-01"", ""D0457-01"", ""D0480-01"", ""D0481-01"", ""D0501-01"", ""D0515-01"", ""D0528-01"", ""D0549-01"", ""D0567-01"", ""D0571-01"", ""D0585-01"", ""D0600-01"", ""N0010"", ""N0039"", ""N0041"", ""N0047"", ""N0071"", ""N0076"", ""N0079"", ""N0084"", ""N0087""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:0,12,12,"[""D0061-01"", ""D0086-01"", ""D0263-01"", ""D0267-01"", ""D0274-01"", ""D0366-01"", ""D0403-01"", ""D0431-01"", ""D0466-01"", ""D0502-01"", ""D0583-01"", ""N0044""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:1,22,22,"[""D0016-01"", ""D0165-01"", ""D0215-01"", ""D0218-01"", ""D0271-01"", ""D0290-01"", ""D0354-01"", ""D0364-01"", ""D0487-01"", ""D0491-01"", ""D0500-01"", ""D0563-01"", ""D0598-01"", ""N0004"", ""N0009"", ""N0037"", ""N0040"", ""N0061"", ""N0064"", ""N0065"", ""N0088"", ""N0089""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:10,5,5,"[""D0001-01"", ""D0012-01"", ""D0164-01"", ""D0374-01"", ""N0015""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:11,5,5,"[""D0184-01"", ""D0389-01"", ""D0417-01"", ""D0544-01"", ""N0032""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:12,9,9,"[""D0149-01"", ""D0156-01"", ""D0175-01"", ""D0258-01"", ""D0352-01"", ""D0383-01"", ""D0429-01"", ""D0557-01"", ""N0052""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:13,1,1,"[""D0014-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:14,3,3,"[""D0010-01"", ""D0234-01"", ""D0342-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:15,6,6,"[""D0159-01"", ""D0163-01"", ""D0369-01"", ""D0476-01"", ""D0534-01"", ""N0083""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:2,1,1,"[""N0023""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:3,6,6,"[""D0041-01"", ""D0170-01"", ""D0402-01"", ""D0542-01"", ""D0551-01"", ""D0596-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:4,4,4,"[""D0073-01"", ""D0265-01"", ""D0430-01"", ""D0468-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:5,13,13,"[""D0237-01"", ""D0245-01"", ""D0264-01"", ""D0451-01"", ""D0569-01"", ""D0587-01"", ""N0001"", ""N0006"", ""N0021"", ""N0049"", ""N0050"", ""N0067"", ""N0069""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:6,9,9,"[""D0135-01"", ""D0213-01"", ""D0262-01"", ""D0366-补01"", ""N0003"", ""N0051"", ""N0060"", ""N0073"", ""N0075""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:8,7,7,"[""D0178-01"", ""D0397-01"", ""D0406-01"", ""D0425-01"", ""N0022"", ""N0030"", ""N0070""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T18,topics_v3:bertopic_m8_s42_zh:9,8,8,"[""D0072-01"", ""D0176-01"", ""D0283-01"", ""D0314-01"", ""D0320-01"", ""D0484-01"", ""N0007"", ""N0074""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T19,topics_v3:bertopic_m8_s42_zh:-1,1,1,"[""D0368-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T19,topics_v3:bertopic_m8_s42_zh:8,3,3,"[""D0092-01"", ""D0160-01"", ""D0363-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T20,topics_v3:bertopic_m8_s42_zh:0,2,2,"[""D0254-补02"", ""N0002""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T21,topics_v3:bertopic_m8_s42_zh:1,1,1,"[""D0509-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T22,topics_v3:bertopic_m8_s42_zh:-1,1,1,"[""D0295-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T22,topics_v3:bertopic_m8_s42_zh:0,2,2,"[""D0230-01"", ""N0031""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T22,topics_v3:bertopic_m8_s42_zh:1,1,1,"[""N0033""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T22,topics_v3:bertopic_m8_s42_zh:4,2,2,"[""D0367-01"", ""N0094""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T22,topics_v3:bertopic_m8_s42_zh:5,1,1,"[""N0008""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T23,topics_v3:bertopic_m8_s42_zh:0,1,1,"[""D0362-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T25,topics_v3:bertopic_m8_s42_zh:0,1,1,"[""D0254-01""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false
+T26,topics_v3:bertopic_m8_s42_zh:0,2,2,"[""D0249-01"", ""D0254-补03""]",same frozen excerpts carry legacy manual label and unsupervised assignment,false

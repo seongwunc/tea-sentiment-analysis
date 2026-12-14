@@ -1,0 +1,12 @@
+[
+  {
+    "file": "annotation/标注说明.md",
+    "location": "3.1/3.2",
+    "meaning": "需求是对产品/服务/体验的具体痛点/期望/建议/未满足；服务差计入，但未明确界定职场权益讨论。"
+  },
+  {
+    "file": "modules/needs/experiments/run_five_brand_qwen.py",
+    "location": "SYSTEM_PROMPT",
+    "meaning": "目标文本表达消费者对茶饮产品、购买、门店服务或消费体验的需求；员工求职或内部工作处境不自动算消费者需求。仅作当前冻结任务定义旁证，不能用模型预测充当人工标签。"
+  }
+]

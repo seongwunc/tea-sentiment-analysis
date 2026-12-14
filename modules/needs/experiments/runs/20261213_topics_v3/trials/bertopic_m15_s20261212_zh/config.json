@@ -1,0 +1,6 @@
+{
+  "id": "bertopic_m15_s20261212_zh",
+  "method": "bertopic",
+  "min_cluster_size": 15,
+  "seed": 20261212
+}

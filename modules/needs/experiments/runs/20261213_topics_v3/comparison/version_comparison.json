@@ -1,0 +1,263 @@
+{
+  "status": "COMPARISON_COMPLETE",
+  "same18configs": true,
+  "actual_fit_evaluation_function_checks": {
+    "clean": "AST_identical",
+    "norm": "AST_identical",
+    "embed": "AST_identical",
+    "reference_windows": "AST_identical",
+    "intrinsic": "AST_identical",
+    "trial": "AST_identical"
+  },
+  "common_sample_count": 310,
+  "removed_sample_ids": [
+    "D0216-01"
+  ],
+  "only_changed_remaining_raw_and_encoder_text_id": "N0091",
+  "all_remaining_bag_of_words_texts_unchanged": true,
+  "vocabulary_removed": [
+    "性骚扰",
+    "职场",
+    "违法",
+    "骚扰",
+    "黄腔"
+  ],
+  "v2_selected": {
+    "lda": "lda_k14_s42",
+    "bertopic": "bertopic_m25_s42_zh"
+  },
+  "v3_selected": {
+    "lda": "lda_k10_s42",
+    "bertopic": "bertopic_m25_s42_zh"
+  },
+  "N0091_details": [
+    {
+      "trial": "lda_k6_s42",
+      "v2_topic": 3,
+      "v3_topic": 0,
+      "overlap_mapped_v2_topic_in_v3": 5,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "三分 | 好喝 | 加糖 | 柠檬 | 另外 | 太贵 | 寡淡 | 一口 | 今年 | 为什么",
+      "v3_keywords": "好喝 | 超级 | 一次 | 可惜 | 寡淡 | 加糖 | 只有 | 喜欢 | 芭乐 | 第一次",
+      "v2_confidence": "0.790391149902755",
+      "v3_confidence": "0.7914086128427124",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k6_s2026",
+      "v2_topic": 2,
+      "v3_topic": 2,
+      "overlap_mapped_v2_topic_in_v3": 5,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "味道 | 喜欢 | 三分 | 芒果 | 好喝 | 问题 | 可可 | 一次 | 一股 | 原来",
+      "v3_keywords": "回归 | 其他 | 几口 | 喜欢 | 葡萄 | 失眠 | 只有 | 冰淇淋 | 三分 | 一股",
+      "v2_confidence": "0.7913975731541594",
+      "v3_confidence": "0.7909789360682223",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k6_s20261212",
+      "v2_topic": 5,
+      "v3_topic": 2,
+      "overlap_mapped_v2_topic_in_v3": 3,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "喜欢 | 好喝 | 希望 | 冰淇淋 | 一口 | 知道 | 根本 | 产品 | 很多 | 只能",
+      "v3_keywords": "味道 | 失眠 | 薄荷 | 一次 | 寡淡 | 喜欢 | 葡萄 | 几口 | 下午 | 可惜",
+      "v2_confidence": "0.7906323231613267",
+      "v3_confidence": "0.7907113197101879",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k10_s42",
+      "v2_topic": 0,
+      "v3_topic": 3,
+      "overlap_mapped_v2_topic_in_v3": 0,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "好喝 | 味道 | 可惜 | 超级 | 一次 | 知道 | 一样 | 橘子 | 无敌 | 小时",
+      "v3_keywords": "可可 | 味道 | 柠檬 | 今年 | 好喝 | 以为 | 正常 | 回归 | 去年 | 好久",
+      "v2_confidence": "0.7749773681401955",
+      "v3_confidence": "0.7749798402810012",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k10_s2026",
+      "v2_topic": 7,
+      "v3_topic": 6,
+      "overlap_mapped_v2_topic_in_v3": 2,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "葡萄 | 其他 | 超级 | 几口 | 从来 | 无敌 | 有没有 | 腥味 | 茶杯 | 离谱",
+      "v3_keywords": "太贵 | 第一口 | 好喝 | 喜欢 | 很淡 | 网上 | 最近 | 主要 | 不敢 | 很少",
+      "v2_confidence": "0.7749827275497521",
+      "v3_confidence": "0.774987734180282",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k10_s20261212",
+      "v2_topic": 8,
+      "v3_topic": 2,
+      "overlap_mapped_v2_topic_in_v3": 5,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "好喝 | 开心果 | 寡淡 | 芒果 | 喜欢 | 柠檬 | 冰淇淋 | 牛乳 | 以为 | 芝士",
+      "v3_keywords": "一次 | 失眠 | 太贵 | 再也 | 第一次 | 下午 | 牛乳 | 心慌 | 便宜 | 喜欢",
+      "v2_confidence": "0.7749905930314082",
+      "v3_confidence": "0.7749901698251132",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k14_s42",
+      "v2_topic": 5,
+      "v3_topic": 12,
+      "overlap_mapped_v2_topic_in_v3": 2,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "三分 | 另外 | 加糖 | 一股 | 麻薯 | 新品 | 要死 | 上次 | 甜味 | 怪味",
+      "v3_keywords": "喜欢 | 今年 | 一次 | 草莓 | 不想 | 两杯 | 茶杯 | 没错 | 味道 | 回归",
+      "v2_confidence": "0.7678568819450265",
+      "v3_confidence": "0.7678568272852951",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k14_s2026",
+      "v2_topic": 3,
+      "v3_topic": 10,
+      "overlap_mapped_v2_topic_in_v3": 7,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "只有 | 麻薯 | 第一次 | 要死 | 怀疑 | 味道 | 加糖 | 完全 | 牛乳 | 对比",
+      "v3_keywords": "好喝 | 回归 | 味道 | 喜欢 | 一口 | 正常 | 三分 | 第一次 | 清爽 | 避雷",
+      "v2_confidence": "0.7678569262380741",
+      "v3_confidence": "0.7678568765139108",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "lda_k14_s20261212",
+      "v2_topic": 8,
+      "v3_topic": 2,
+      "overlap_mapped_v2_topic_in_v3": 3,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "柠檬 | 冰淇淋 | 喜欢 | 回归 | 牛乳 | 对于 | 只能 | 问题 | 乌龙茶 | 来说",
+      "v3_keywords": "寡淡 | 喜欢 | 可可 | 一般 | 实在 | 腥味 | 牛乳 | 观音 | 来说 | 知道",
+      "v2_confidence": "0.7678569859204113",
+      "v3_confidence": "0.7678570006268052",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m8_s42_zh",
+      "v2_topic": 5,
+      "v3_topic": 6,
+      "overlap_mapped_v2_topic_in_v3": 6,
+      "remains_in_corresponding_cluster": true,
+      "v2_keywords": "嘴里 | 口感 | 牛乳 | 很多 | 起来 | 八宝粥 | 各种 | 咸咸的 | 一头 | 丸子",
+      "v3_keywords": "嘴里 | 口感 | 很多 | 起来 | 各种 | 回味 | 两三口 | 去掉 | 十几分钟 | 不怎么",
+      "v2_confidence": "0.7757072012973162",
+      "v3_confidence": "0.7190875437518761",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m8_s2026_zh",
+      "v2_topic": 13,
+      "v3_topic": -1,
+      "overlap_mapped_v2_topic_in_v3": 10,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "不要 | 下来 | 水果 | 难吃 | 不怎么 | 不满 | 感受 | 有种 | 椰子 | 底下",
+      "v3_keywords": "",
+      "v2_confidence": "1.0",
+      "v3_confidence": "0.0",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m8_s20261212_zh",
+      "v2_topic": 5,
+      "v3_topic": -1,
+      "overlap_mapped_v2_topic_in_v3": 7,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "嘴里 | 口感 | 腥味 | 牛乳 | 很多 | 起来 | 一口 | 去掉 | 下层 | 丸子",
+      "v3_keywords": "",
+      "v2_confidence": "0.6970099444584662",
+      "v3_confidence": "0.0",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m15_s42_zh",
+      "v2_topic": 5,
+      "v3_topic": 4,
+      "overlap_mapped_v2_topic_in_v3": 4,
+      "remains_in_corresponding_cluster": true,
+      "v2_keywords": "嘴里 | 口感 | 牛乳 | 很多 | 起来 | 一口 | 各种 | 八宝粥 | 丸子 | 一头",
+      "v3_keywords": "嘴里 | 一股 | 避雷 | 口感 | 味道 | 改进 | 臭味 | 尝尝 | 最后 | 怪味",
+      "v2_confidence": "1.0",
+      "v3_confidence": "1.0",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m15_s2026_zh",
+      "v2_topic": -1,
+      "v3_topic": 0,
+      "overlap_mapped_v2_topic_in_v3": "outlier_or_unmatched",
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "",
+      "v3_keywords": "味道 | 好喝 | 一股 | 可可 | 超级 | 柠檬 | 喜欢 | 嘴里 | 起来 | 今年",
+      "v2_confidence": "0.0",
+      "v3_confidence": "0.7533904405697761",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m15_s20261212_zh",
+      "v2_topic": 4,
+      "v3_topic": -1,
+      "overlap_mapped_v2_topic_in_v3": 5,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "嘴里 | 口感 | 腥味 | 牛乳 | 很多 | 起来 | 一口 | 去掉 | 下层 | 丸子",
+      "v3_keywords": "",
+      "v2_confidence": "1.0",
+      "v3_confidence": "0.0",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m25_s42_zh",
+      "v2_topic": 1,
+      "v3_topic": 0,
+      "overlap_mapped_v2_topic_in_v3": 0,
+      "remains_in_corresponding_cluster": true,
+      "v2_keywords": "三分 | 加糖 | 冰淇淋 | 另外 | 好喝 | 嘴里 | 口感 | 第一口 | 味道 | 额外",
+      "v3_keywords": "味道 | 三分 | 一股 | 加糖 | 好喝 | 正常 | 冰淇淋 | 另外 | 以为 | 嘴里",
+      "v2_confidence": "0.8625585810937442",
+      "v3_confidence": "0.7622065742765984",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m25_s2026_zh",
+      "v2_topic": 0,
+      "v3_topic": 0,
+      "overlap_mapped_v2_topic_in_v3": 0,
+      "remains_in_corresponding_cluster": true,
+      "v2_keywords": "好喝 | 可可 | 喜欢 | 超级 | 寡淡 | 一次 | 起来 | 葡萄 | 柠檬 | 一口",
+      "v3_keywords": "味道 | 好喝 | 一股 | 可可 | 超级 | 柠檬 | 喜欢 | 嘴里 | 起来 | 今年",
+      "v2_confidence": "0.7186302738097557",
+      "v3_confidence": "0.8008356935132029",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    },
+    {
+      "trial": "bertopic_m25_s20261212_zh",
+      "v2_topic": 1,
+      "v3_topic": -1,
+      "overlap_mapped_v2_topic_in_v3": 0,
+      "remains_in_corresponding_cluster": false,
+      "v2_keywords": "三分 | 加糖 | 味道 | 麻薯 | 冰淇淋 | 另外 | 口感 | 好喝 | 很甜 | 很多",
+      "v3_keywords": "",
+      "v2_confidence": "0.8314773545884667",
+      "v3_confidence": "0.0",
+      "causal_note": "Both approved edits applied together; different clustering/word vocabulary/retraining. Do not attribute single-row reassignment solely to emoji repair."
+    }
+  ],
+  "prior_evidence_quotes_retained": 18,
+  "human_signoff_transferred": false,
+  "original33review_version": "topics_v2",
+  "causal_limit": "No exclusion-only vs repair-only trained ablation; BERTopic joint changes cannot be causally decomposed. LDA token inputs differ only via removed D0216 and vocabulary reindex; N0091 word tokens unchanged.",
+  "embedding_N0091": {
+    "sentence_id": "N0091",
+    "raw_input_changed": true,
+    "cosine": 0.9834299035890426,
+    "max_abs_component_difference": 0.03203973546624184
+  },
+  "embedding_unmodified_inputs_max_abs_difference": 9.872019290924072e-08,
+  "reference_scope_note": "primary metrics each on own corpus; supplementary common-reference NPMI uses exactly v3 310 excerpts and323 windows for both sets of topic words, does not replace primary or imply independent evaluation"
+}

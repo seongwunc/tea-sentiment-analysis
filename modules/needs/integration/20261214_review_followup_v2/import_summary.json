@@ -1,0 +1,27 @@
+{
+  "source_path": "C:\\Users\\wongc\\Downloads\\跨模块衔接_topics_v3_T14与其余14主题_审阅意见已补齐.xlsx",
+  "source_sha256": "74fcf6a7f67273302f3181e1efc79c79cede365352f8b6e1ee283d601ed21e84",
+  "parent_interface_version": "20261213_cross_module_v1",
+  "import_version": "20261214_review_followup_v2",
+  "topic_rows": 30,
+  "topic_decisions": {
+    "同意": 15,
+    "需修改": 15
+  },
+  "complete_topic_review_content": 30,
+  "topic_final_confirmation_pending": 15,
+  "topic_self_reported_confirmed_carried_forward": 15,
+  "T14_member_rows": 8,
+  "T14_member_decisions": {
+    "同意": 5,
+    "不确定": 1,
+    "需修改": 2
+  },
+  "T14_member_final_confirmation_pending": 8,
+  "semantic_revision_proposals": 15,
+  "cell_changes": 144,
+  "forbidden_source_changes": 0,
+  "human_dates_inferred": false,
+  "frozen_experiments_modified": false,
+  "test250_content_read": false
+}

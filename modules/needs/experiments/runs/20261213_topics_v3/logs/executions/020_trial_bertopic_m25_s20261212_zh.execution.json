@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-topics\\Scripts\\python.exe",
+    "-u",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_topics_v3.py",
+    "trial",
+    "--id",
+    "bertopic_m25_s20261212_zh"
+  ],
+  "returncode": 0,
+  "seconds": 23.336222499987343
+}

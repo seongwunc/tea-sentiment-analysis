@@ -1,0 +1,152 @@
+{
+  "frozen_at_before_any_score": "2026-12-12T20:36:58.463282",
+  "data_version": "five_brand_v2",
+  "n_train": 601,
+  "n_dev": 204,
+  "configs": [
+    {
+      "candidate_id": "lr_01",
+      "ngram_range": [
+        1,
+        3
+      ],
+      "alpha": 0.1,
+      "equivalent_C": 10.0,
+      "class_weight": null
+    },
+    {
+      "candidate_id": "lr_02",
+      "ngram_range": [
+        1,
+        3
+      ],
+      "alpha": 0.1,
+      "equivalent_C": 10.0,
+      "class_weight": "balanced"
+    },
+    {
+      "candidate_id": "lr_03",
+      "ngram_range": [
+        1,
+        3
+      ],
+      "alpha": 1.0,
+      "equivalent_C": 1.0,
+      "class_weight": null
+    },
+    {
+      "candidate_id": "lr_04",
+      "ngram_range": [
+        1,
+        3
+      ],
+      "alpha": 1.0,
+      "equivalent_C": 1.0,
+      "class_weight": "balanced"
+    },
+    {
+      "candidate_id": "lr_05",
+      "ngram_range": [
+        1,
+        3
+      ],
+      "alpha": 10.0,
+      "equivalent_C": 0.1,
+      "class_weight": null
+    },
+    {
+      "candidate_id": "lr_06",
+      "ngram_range": [
+        1,
+        3
+      ],
+      "alpha": 10.0,
+      "equivalent_C": 0.1,
+      "class_weight": "balanced"
+    },
+    {
+      "candidate_id": "lr_07",
+      "ngram_range": [
+        2,
+        4
+      ],
+      "alpha": 0.1,
+      "equivalent_C": 10.0,
+      "class_weight": null
+    },
+    {
+      "candidate_id": "lr_08",
+      "ngram_range": [
+        2,
+        4
+      ],
+      "alpha": 0.1,
+      "equivalent_C": 10.0,
+      "class_weight": "balanced"
+    },
+    {
+      "candidate_id": "lr_09",
+      "ngram_range": [
+        2,
+        4
+      ],
+      "alpha": 1.0,
+      "equivalent_C": 1.0,
+      "class_weight": null
+    },
+    {
+      "candidate_id": "lr_10",
+      "ngram_range": [
+        2,
+        4
+      ],
+      "alpha": 1.0,
+      "equivalent_C": 1.0,
+      "class_weight": "balanced"
+    },
+    {
+      "candidate_id": "lr_11",
+      "ngram_range": [
+        2,
+        4
+      ],
+      "alpha": 10.0,
+      "equivalent_C": 0.1,
+      "class_weight": null
+    },
+    {
+      "candidate_id": "lr_12",
+      "ngram_range": [
+        2,
+        4
+      ],
+      "alpha": 10.0,
+      "equivalent_C": 0.1,
+      "class_weight": "balanced"
+    }
+  ],
+  "selection": "highest dev macro_f1, then positive f1, then accuracy, then earliest listed candidate",
+  "threshold": 0.5,
+  "seed": 20261212,
+  "features": "sentence_text verbatim only; char TF-IDF train-only vocabulary and IDF, min_df1/sublinear/l2/smooth_idf",
+  "fit_scope": "train601 only; no dev fitting; no train+dev refit; fresh model per candidate; never load old model",
+  "rules_version": "needs_rules_v1_20261211",
+  "sklearn_regularization": "alpha=1/C in installed sklearn1.10, L2 l1_ratio0, lbfgs max_iter2000 tol1e-6",
+  "dev_exposure": "new split contains54 former training rows; use only freshly fitted models; development not blind test",
+  "limitations": "single-human labels with AI assistance; conservative giant component; source brand not target-brand gold",
+  "independent_test_used": false,
+  "paid_api_calls": 0,
+  "source_sha256": {
+    "run_five_brand_baselines.py": "dfc6a622b91fc0555b022984dc01092f606ea4a1606722ccb6bfbf55bcd3894f",
+    "train_tfidf.py": "16d085330e94bb558491bc8ab0eec0b3fcf151f0250a5dfe8e68262ee6740dbf",
+    "needs_rule_baseline.py": "9706ef7ac4016e1f634dd3449696e0c255634fb0eb1f8b4e0a7da6005d3c8688",
+    "evaluate_rules.py": "8e9794607f3f9200c496a18272f372f32b24ce176a56fdfca97f1c65207b7cc4",
+    "prepare_annotation.py": "ada15c5416b0bdfdc646f3d4f4475df830476ad2c9b102f223e678966fb4c653"
+  },
+  "data_sha256": {
+    "data/train.csv": "415f8a80571439b5987565a74ad621a3abfe1d722e93b4b42d789d2258e730c9",
+    "data/dev.csv": "36e04f49d562f86227d4cb8b4ca8709fd7c32b74b6c502f5037462134c4621c4",
+    "data/excluded.csv": "b7525041c344306828768a94d6f723ff8a3bf9badd1c1d4a579e98bb2aca2863",
+    "data_summary.json": "b70925a4e055be7c3df89a6d61d7002d48c1f4f50b15a6213e63ef1054cac1ff"
+  }
+}

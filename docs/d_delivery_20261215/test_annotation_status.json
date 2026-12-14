@@ -1,0 +1,101 @@
+{
+  "inspection_scope": "header and label/reviewer columns only; target text not read, no predictions",
+  "workbooks": [
+    {
+      "file": "独立测试_标注员A.xlsx",
+      "sheets": [
+        {
+          "sheet": "填写说明",
+          "rows": 11,
+          "columns": [
+            "项目",
+            "说明"
+          ],
+          "label_status_only": {}
+        },
+        {
+          "sheet": "标注",
+          "rows": 250,
+          "columns": [
+            "sentence_id",
+            "doc_id",
+            "note_id",
+            "group_id",
+            "brand_primary",
+            "sentence_text",
+            "start_char",
+            "end_char",
+            "has_need_gold",
+            "need_type_gold",
+            "uncertainty_reason",
+            "annotator",
+            "review_date",
+            "notes"
+          ],
+          "label_status_only": {
+            "has_need_gold": {
+              "<blank>": 250
+            },
+            "need_type_gold": {
+              "<blank>": 250
+            },
+            "annotator": {
+              "<blank>": 250
+            },
+            "review_date": {
+              "<blank>": 250
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "独立测试_标注员B.xlsx",
+      "sheets": [
+        {
+          "sheet": "填写说明",
+          "rows": 11,
+          "columns": [
+            "项目",
+            "说明"
+          ],
+          "label_status_only": {}
+        },
+        {
+          "sheet": "标注",
+          "rows": 250,
+          "columns": [
+            "sentence_id",
+            "doc_id",
+            "note_id",
+            "group_id",
+            "brand_primary",
+            "sentence_text",
+            "start_char",
+            "end_char",
+            "has_need_gold",
+            "need_type_gold",
+            "uncertainty_reason",
+            "annotator",
+            "review_date",
+            "notes"
+          ],
+          "label_status_only": {
+            "has_need_gold": {
+              "<blank>": 250
+            },
+            "need_type_gold": {
+              "<blank>": 250
+            },
+            "annotator": {
+              "<blank>": 250
+            },
+            "review_date": {
+              "<blank>": 250
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "models": 18,
+  "canonical_corpus_rows": 310,
+  "source_docs": 302,
+  "full_audit_rows": 400,
+  "full_sources_preserved": 391,
+  "excluded": {
+    "short": 89,
+    "scope": 1
+  },
+  "vocabulary": 783,
+  "NPMI_windows": 323,
+  "new_embedding_shape": [
+    310,
+    384
+  ],
+  "all310_encoder_inputs_recomputed": true,
+  "historical400_to399_mapping_verified": true,
+  "only_N0091_raw_text_changed_by_one_closing_bracket": true,
+  "original_need_type_topic_labels_unchanged": true,
+  "topic_fitting_evaluation_AST_matches_parent": true,
+  "NPMI_primary_all18_and_seed_stability_independent_verification": "PASS",
+  "common_reference_NPMI_all36_keyword_sets_independently_verified": true,
+  "paired_common_ID_rows": 5580,
+  "old33_reviews_versioned_topics_v2": true,
+  "new30_human_signoff_fields_blank": true,
+  "original18_quotes_retained": true,
+  "old_topics_files_unchanged": 300,
+  "classification_files_unchanged": 681,
+  "protected_files_unchanged": 16,
+  "prior_review_and_audit_unchanged": true,
+  "independent250_contents_opened": false,
+  "pngs_verified": [
+    "bertopic_m25_s42_zh_distribution.png",
+    "bertopic_m8_s42_zh_distribution.png",
+    "lda_k10_s42_distribution.png",
+    "v2_v3_comparison.png"
+  ],
+  "local_no_paid_API": true,
+  "environment": {
+    "venv-bert": {
+      "unchanged": true,
+      "entries": 27
+    },
+    "venv-tfidf": {
+      "unchanged": true,
+      "entries": 9
+    },
+    "topics_pip_check": "No broken requirements found."
+  }
+}

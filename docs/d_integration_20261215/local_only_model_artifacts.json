@@ -1,0 +1,584 @@
+[
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/tfidf_lr/model.joblib",
+    "bytes": 952237,
+    "sha256": "cadd935a276d7aee0a358669073c6e22e5730ce061caf597145fe48e3e8c2d30",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_01/model.joblib",
+    "bytes": 952221,
+    "sha256": "50c168a34dc939b43a2ca87fc87bff52f0c4379f5e87a225e7bf203b7411535a",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_02/model.joblib",
+    "bytes": 952237,
+    "sha256": "cadd935a276d7aee0a358669073c6e22e5730ce061caf597145fe48e3e8c2d30",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_03/model.joblib",
+    "bytes": 952221,
+    "sha256": "2f59a2e99b2047cce14f4421caffa47e81b54ebd8adab19be618410b1c34443d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_04/model.joblib",
+    "bytes": 952237,
+    "sha256": "93e4df7c0f475c6d4884b5f5e0fd4a6efd39478b814c54126ce6ed1b7cb4ddea",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_05/model.joblib",
+    "bytes": 952221,
+    "sha256": "95addbd0a5567347b12317571ae2136ab9d95748dadb59b2ef2568fef7f24c9a",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_06/model.joblib",
+    "bytes": 952237,
+    "sha256": "9afd3a3a918e655468f41ea2a3b66418806aab1562fb7ee8a401ffc45a47572e",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_07/model.joblib",
+    "bytes": 1632189,
+    "sha256": "bd78ec1dad1eb3b53c384d3a0a9873457894577d0893eaf799443dc12eb248dd",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_08/model.joblib",
+    "bytes": 1632205,
+    "sha256": "a5939cf9b7ff1951f8ae8eadeb90a026bec12d4eea249df211bd40247b354e7d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_09/model.joblib",
+    "bytes": 1632189,
+    "sha256": "b7ab92aa06ce3fa5cca90c2524c61170414007b9ddd395dbc3e01ae84f632746",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_10/model.joblib",
+    "bytes": 1632205,
+    "sha256": "e45047a320d4020ef628b8bc32c56712da7f5c6f1d7cc075db180794551624a0",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_11/model.joblib",
+    "bytes": 1632189,
+    "sha256": "363ed8d67278d3d7e95c6caa225c8f016c3bfa7636c89e49f70560c1451be320",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/trials/lr_12/model.joblib",
+    "bytes": 1632205,
+    "sha256": "d505992b08a3c5c0ed77868d7519bc2363caf094a603f8f9f735133e74018568",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_2026/last_training_state.pt",
+    "bytes": 1227522900,
+    "sha256": "9d8fa480b3ac46f4dc1698ac59f8fdd270b0620f7f86df92437fcbb4f416f386",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_20261212/last_training_state.pt",
+    "bytes": 1227522964,
+    "sha256": "91065fff63c0440499676e1818aa04597056fef9828834e9a7bd2ad2e33e740c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/last_training_state.pt",
+    "bytes": 1227522900,
+    "sha256": "fc01829efb6877843160ecca6abfdf9c89b69713eee565242348d1cc7c32c497",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/best_checkpoint/model.safetensors",
+    "bytes": 409100240,
+    "sha256": "fd3c267063ef352c655f79392609258a20ae134a0c89de705540443a3fb45403",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_20261212/best_checkpoint/model.safetensors",
+    "bytes": 409100240,
+    "sha256": "2ab21aae449f7e747b63ba48f8363f45820b160403a1d2a11ac812488e57ff9c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_2026/best_checkpoint/model.safetensors",
+    "bytes": 409100240,
+    "sha256": "e598b91ceeaea2ab961efc9896881f81a664668b9fcd4169f877d286eab5d91d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/embeddings.npy",
+    "bytes": 477824,
+    "sha256": "1c3167958110db959b33763ee5c784516a2c5cec0610ff3a536aedbf78b543d9",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/data/counts.npz",
+    "bytes": 4486,
+    "sha256": "7bc083a679a0a6921ab0fcc932e5b54b1d700073925058a505f3fb123939b39e",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m15_s20261212_zh/model.pkl",
+    "bytes": 684152,
+    "sha256": "8296decf51b6c69abe332e271b4642d7644de6e46f0e2743effdd421497ed442",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m15_s20261212_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "c9a35500990185fb612702f1875edb3c32372c7e35d9c1d9f6a333d8ca8e04fc",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m15_s2026_zh/model.pkl",
+    "bytes": 689311,
+    "sha256": "c52b8f238a73ae818f0c7048c9a9d72a19f668309fe436e74fff3dc99bad3d93",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m15_s2026_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "2266aac555d189d5fa8370190b322456df8d9b0157d84eaeb9b29d151078294c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m15_s42_zh/model.pkl",
+    "bytes": 682637,
+    "sha256": "d28df657c7d5ce07db54c77882d1519a8283debfd0d62358eb40213451d17630",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m15_s42_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "c9ecd0e4297150e5e5be05fe19049fb5003add4b163129c687f02ffce67071d8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m25_s20261212_zh/model.pkl",
+    "bytes": 673917,
+    "sha256": "bf3f3d811b6f225f236f423a2f623ad3ff358c467dd1adf1a3f7af56066fcda1",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m25_s20261212_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "c9a35500990185fb612702f1875edb3c32372c7e35d9c1d9f6a333d8ca8e04fc",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m25_s2026_zh/model.pkl",
+    "bytes": 672975,
+    "sha256": "3e1a388aeec9682fbf07e3febf894e90c69e73bd220cd6a0ad73893cca5d5f1a",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m25_s2026_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "2266aac555d189d5fa8370190b322456df8d9b0157d84eaeb9b29d151078294c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m25_s42_zh/model.pkl",
+    "bytes": 674842,
+    "sha256": "043b2b0fc697a12b520b1da6a147537656964b0c5f23e003b896ae7ba9534eb8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m25_s42_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "c9ecd0e4297150e5e5be05fe19049fb5003add4b163129c687f02ffce67071d8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m8_s20261212_zh/model.pkl",
+    "bytes": 705074,
+    "sha256": "61358208c05caf4137d050678c813eff2aa9500f5d3cb67ef98530c49c5f010b",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m8_s20261212_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "c9a35500990185fb612702f1875edb3c32372c7e35d9c1d9f6a333d8ca8e04fc",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m8_s2026_zh/model.pkl",
+    "bytes": 704553,
+    "sha256": "c40457c6ed0d8a26ebffff1b3d9066c4951f25ad6c9596ecb1f56e0306a94648",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m8_s2026_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "2266aac555d189d5fa8370190b322456df8d9b0157d84eaeb9b29d151078294c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m8_s42_zh/model.pkl",
+    "bytes": 708733,
+    "sha256": "53faf7f9cfb802c532fd92c62eeded9c70c3b7340196ece819007630ddc14d46",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/bertopic_m8_s42_zh/reduced_embeddings.npy",
+    "bytes": 6348,
+    "sha256": "c9ecd0e4297150e5e5be05fe19049fb5003add4b163129c687f02ffce67071d8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k10_s2026/model.joblib",
+    "bytes": 132390,
+    "sha256": "21c97fec6f999ec737b802ba597476a0ddfa71a284daf3adc6c10ecb4ea20e1b",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k10_s2026/topic_probabilities.npy",
+    "bytes": 25008,
+    "sha256": "55c9519690d381ce31fbad5044dbdfcb4635dc83072e2f76b8e9aa256da3b04e",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k10_s20261212/model.joblib",
+    "bytes": 132390,
+    "sha256": "3796ebe630f7bb2c58de9ac6035a636c7ef17229f64a026de067c4ab35ef2267",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k10_s20261212/topic_probabilities.npy",
+    "bytes": 25008,
+    "sha256": "78995f1b91a8d7825b5b05cb2f5d48cca541d15deebe907342bc96b042644f20",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k10_s42/model.joblib",
+    "bytes": 132390,
+    "sha256": "c88e4a374d87d2be351990478f27d1d146d29dae3b4623f107dae2e251a2b5bd",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k10_s42/topic_probabilities.npy",
+    "bytes": 25008,
+    "sha256": "11edc4072ba2943156213b9f35b2ee7893d54f8a1df39c302a0d4e421a9b816e",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k14_s2026/model.joblib",
+    "bytes": 182822,
+    "sha256": "dc58462bf42a5a8437e4e43177c3fb954417b5083fcbe80bcb34cf2847c777eb",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k14_s2026/topic_probabilities.npy",
+    "bytes": 34960,
+    "sha256": "2401e231db89a72445e886f616b41611b79b37778915b2f0f9149fd1d7813a54",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k14_s20261212/model.joblib",
+    "bytes": 182822,
+    "sha256": "1d4535672d95a7d16a1f8c0b6e832ca1d8e32b61f26e42d4292488a01c697063",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k14_s20261212/topic_probabilities.npy",
+    "bytes": 34960,
+    "sha256": "067537d3705da3ae50c3fbc1f0ebc7ac3167f5f91b54d5a5a240d672a37c470c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k14_s42/model.joblib",
+    "bytes": 182822,
+    "sha256": "d0e0ce041767c6ac3c7596040db128afa7fe15c38ef8ffd1784a9b77efd606b5",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k14_s42/topic_probabilities.npy",
+    "bytes": 34960,
+    "sha256": "26e78c89f4c3ece4a1748ad4b39e4037ed5025db94e7ddd6581ced0ca8a22912",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k6_s2026/model.joblib",
+    "bytes": 81958,
+    "sha256": "bce5f05a7c4e2a681457b4918fed7eb329c7b16e87c9139d6a92867b45b707c9",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k6_s2026/topic_probabilities.npy",
+    "bytes": 15056,
+    "sha256": "12693df6c993d64daff62c7057fb207a35a0eff479c44805a9268388b6cd41a8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k6_s20261212/model.joblib",
+    "bytes": 81958,
+    "sha256": "c10689c5bbe51e9a952cbd459df7db0c2f86d91bfabed35ac907646544f92a81",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k6_s20261212/topic_probabilities.npy",
+    "bytes": 15056,
+    "sha256": "1fa3df113efbe95c5f32f96b9e9fd4e08311bd8559e42dc7cf6264adbbc2243d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k6_s42/model.joblib",
+    "bytes": 81958,
+    "sha256": "086a66fa281106cc760573e4a461f06570f116c61d58c0318a439784cbaca42a",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v2/trials/lda_k6_s42/topic_probabilities.npy",
+    "bytes": 15056,
+    "sha256": "a2192149d389579f3f5e73984f6f43f3689933c1406ac555e91da1edfeab6a23",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/embeddings.npy",
+    "bytes": 476288,
+    "sha256": "a9cc0e4873fc224164e0bc804c613c90acf6c56a89dfcc3927d03bb5be512e5d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/data/counts.npz",
+    "bytes": 4469,
+    "sha256": "96f2684e52f4f477547becac87d02f2ed94b04284aeb7801660acf34712a8c51",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m15_s20261212_zh/model.pkl",
+    "bytes": 683711,
+    "sha256": "2ff3aec14dbc59e37d4c8149ab9da4bf255084225625eea31bcf893408f33e31",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m15_s20261212_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "329288610094beeda5506eb42fe7e5ff03344592fdb210b9ad34956b99f2699d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m15_s2026_zh/model.pkl",
+    "bytes": 676982,
+    "sha256": "1a45873a220bbde8667641582e73506aab55aa52cc07204f3296485272509a64",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m15_s2026_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "238adb4b46f46117928a9e3354090dad7595e4ecec9faca66b42ec9c944c4920",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m15_s42_zh/model.pkl",
+    "bytes": 683202,
+    "sha256": "ae3fd7f8adff68407c3b7804b8b8e6b4aa16439dccdcd0104c944b7b4afd4bd4",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m15_s42_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "96f6b04b6b3ab82520a11dc570b8eabab5ab0d4fdfe8d0c7dbc9bc03a1dcec23",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s20261212_zh/model.pkl",
+    "bytes": 674759,
+    "sha256": "a07afa69a79cb067eba348f982a4667082159206686bd763d645195b1d0a3c86",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s20261212_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "329288610094beeda5506eb42fe7e5ff03344592fdb210b9ad34956b99f2699d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s2026_zh/model.pkl",
+    "bytes": 674908,
+    "sha256": "03f3961fd3a31459f4b7bdf41b6a41f80ddb10bb57d5144224a3a81db0039c94",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s2026_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "238adb4b46f46117928a9e3354090dad7595e4ecec9faca66b42ec9c944c4920",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s42_zh/model.pkl",
+    "bytes": 675110,
+    "sha256": "88cccac8a606dea3f77dcd95b5f5eff4828683e3fa9f87f81d34f0bd34fb13bc",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s42_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "96f6b04b6b3ab82520a11dc570b8eabab5ab0d4fdfe8d0c7dbc9bc03a1dcec23",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s20261212_zh/model.pkl",
+    "bytes": 701765,
+    "sha256": "5752b5aec12276895fd1089840d5409578e66ff62bf04fe37676d5a87f25334a",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s20261212_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "329288610094beeda5506eb42fe7e5ff03344592fdb210b9ad34956b99f2699d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s2026_zh/model.pkl",
+    "bytes": 707391,
+    "sha256": "99fb667fb3da949106743161d9c4e60ab1454298994af4276de46f455cbe86ac",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s2026_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "238adb4b46f46117928a9e3354090dad7595e4ecec9faca66b42ec9c944c4920",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s42_zh/model.pkl",
+    "bytes": 707322,
+    "sha256": "78ae7b60c0c434c43475958628923985a864877973d34bdb04d131871d186dc4",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s42_zh/reduced_embeddings.npy",
+    "bytes": 6328,
+    "sha256": "96f6b04b6b3ab82520a11dc570b8eabab5ab0d4fdfe8d0c7dbc9bc03a1dcec23",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s2026/model.joblib",
+    "bytes": 131590,
+    "sha256": "0a2d44a82852f7049a1233dfa362cec6a5c0898ad5234ff013ae499a251398f3",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s2026/topic_probabilities.npy",
+    "bytes": 24928,
+    "sha256": "ba3fa12503320c17c2b2ece0d61f1d789b49d2fd5bbef2019b9273b708c60697",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s20261212/model.joblib",
+    "bytes": 131590,
+    "sha256": "8a6312f94d0bd8015e35d9cbe01e7210b5ba59fc26f10c0f203026710c4326ab",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s20261212/topic_probabilities.npy",
+    "bytes": 24928,
+    "sha256": "f0211e04f0337c902b3d98d026257dffe18ceb204ebd4612423b1b712f4820e5",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s42/model.joblib",
+    "bytes": 131590,
+    "sha256": "ec41471fd0bdd39aebf2b9e99064697e6fce7869f19c99cbb4cfd6717101bb0d",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s42/topic_probabilities.npy",
+    "bytes": 24928,
+    "sha256": "f65f7e40d04fcf63162536eed833410439ad09cba4273379929d634daf1badfe",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k14_s2026/model.joblib",
+    "bytes": 181702,
+    "sha256": "ed61d1f8e1644e258083db89996df781ac215fee819262f60d9dcf08f2b620c8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k14_s2026/topic_probabilities.npy",
+    "bytes": 34848,
+    "sha256": "24999f66f580763fb0660dd36c1752d1ac6ff600e1668742dd46efada6826ac1",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k14_s20261212/model.joblib",
+    "bytes": 181702,
+    "sha256": "e27002fb3d2c92cfdf7754f1ac4c25ca508939b1d9712bd730ce8c607b51a911",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k14_s20261212/topic_probabilities.npy",
+    "bytes": 34848,
+    "sha256": "9ddfbd6bb4d9ceedf0db012e1ac7adf21f5c00a39617542fa763221e500d4a8c",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k14_s42/model.joblib",
+    "bytes": 181702,
+    "sha256": "2e504913b7dc519baf6dc653b5f8ab3cd042c7eafc3e4ec8cf438bb883e97472",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k14_s42/topic_probabilities.npy",
+    "bytes": 34848,
+    "sha256": "d1f3a6672fab40c15b362ece6de07df8a76fb3560c7d9906527cab1b0496e918",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k6_s2026/model.joblib",
+    "bytes": 81478,
+    "sha256": "c2a43ab11976ebce2d07dbef5816687a715d7aaccf1b59cbe36bf442026ad4ee",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k6_s2026/topic_probabilities.npy",
+    "bytes": 15008,
+    "sha256": "ae69d0f5a479800ee523833484166f3bdc6f8fab76bd60d6b89ba8e70ac5ea5a",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k6_s20261212/model.joblib",
+    "bytes": 81478,
+    "sha256": "2f6bc1ec3a2c9a416b65c42847dcb2fce3a88e544ffebabc5315ae170b57f8b7",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k6_s20261212/topic_probabilities.npy",
+    "bytes": 15008,
+    "sha256": "93d646dd3d0c3b4b17817154a9e98393b6c4ec61da93a7761723a34dc0905fa8",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k6_s42/model.joblib",
+    "bytes": 81478,
+    "sha256": "b2efda7c38285baac9fc2b9d58fd9eb94d0cfdc1113848784d493ff66f69e203",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k6_s42/topic_probabilities.npy",
+    "bytes": 15008,
+    "sha256": "da2f623a2853f41b789306c441cea772b512bda396e8d89befaa753d9324b310",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/experiments/runs/20261213_topics_issue_audit_v1/N0091_old_and_repaired_diagnostic_embeddings.npy",
+    "bytes": 3200,
+    "sha256": "cb3c7e5501091277824718ba839f89acc4548c759730a933348c180fd2d3fa11",
+    "reason": "binary_model_or_cache_not_in_git"
+  },
+  {
+    "path": "modules/needs/integration/20261213_cross_module_v1/__pycache__/protect.cpython-314.pyc",
+    "bytes": 4435,
+    "sha256": "2096d16c1c56e57c2e503b821e9df116ef6022f4e535404d3ee334909b5c1086",
+    "reason": "binary_model_or_cache_not_in_git"
+  }
+]
