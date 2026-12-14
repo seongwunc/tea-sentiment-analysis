@@ -164,6 +164,10 @@ async function startServer() {
     res.json({ findingsMd, sensitivity, aspectNet });
   });
 
+  app.get('/api/modules/competitor/html', (_req, res) => {
+    res.sendFile(path.resolve('modules/competitor/output/assets/competitor_report.html'));
+  });
+
   app.post('/api/competitor/data', (req, res) => {
     const store = getDataStore();
     const params = normalizeParams(req.body, store);

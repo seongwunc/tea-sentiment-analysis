@@ -230,6 +230,7 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
           <div>
             <span className="comp-kicker">Module 2 · 竞品分析</span>
             <h2>茶饮品牌竞品对比与替代网络</h2>
+            <a href="/api/modules/competitor/html" target="_blank" rel="noopener noreferrer">打开商品与品牌竞品报告及模型评测 ↗</a>
             <p>品牌方面口碑矩阵 · 比较句胜负证据 · 品牌替代指向流向</p>
           </div>
           <div style={{ fontSize: 13, color: '#cfe4d6' }} className="tabular">
