@@ -628,17 +628,18 @@ export const App: React.FC = () => {
 
         {activeTab === 'needs' && (
           <div className="module-stage" key="needs">
-            <NeedsExperimentPanel filters={filters} />
-            <details className="needs-history"><summary>历史26类需求报告与机会建议（静态归档，不随顶部筛选变化）</summary>
+            <div className="notice-info needs-legacy-notice">
+              以下为原D模块完整需求可视化：正式主题口径为原26个人工主题，图表保留原400条需求摘录与391个来源文档的历史统计及旧机会图。topics_v3细粒度主题、当前筛选联动和跨模块原句证据见下方补充面板；旧机会图不代表新版机会分数。
+            </div>
             <div className="module-frame-shell">
               <AutoIframe
                 src="/api/modules/needs/html"
-                title="消费者需求洞察报告"
-                minHeight={1800}
+                title="消费者需求洞察报告（原始完整可视化）"
+                minHeight={2600}
               />
             </div>
             <NeedsSupportPanel filters={filters} />
-            </details>
+            <NeedsExperimentPanel filters={filters} />
           </div>
         )}
 

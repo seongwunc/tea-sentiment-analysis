@@ -1,0 +1,43 @@
+﻿import fs from 'node:fs';
+import path from 'node:path';
+import {spawn} from 'node:child_process';
+import assert from 'node:assert/strict';
+const root=process.cwd(), out=path.join(root,'docs/d_visual_restore_20261215');fs.mkdirSync(out,{recursive:true});
+const base='http://127.0.0.1:3020'; const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function until(fn,seconds=25){const end=Date.now()+seconds*1000;let e;while(Date.now()<end){try{const x=await fn();if(x)return x;}catch(z){e=z;}await sleep(200);}throw e||Error('timeout');}
+const checks=[];let chrome,ws;let next=0;const pending=new Map();
+try{
+ const h=await (await fetch(base+'/api/health')).json();assert.equal(h.docs,77060);checks.push({check:'health 77060 docs',status:'PASS'});
+ const html=await (await fetch(base+'/api/modules/needs/html')).text();
+ for(const id of ['typesChart','topicChart','opportunityChart','heatmap','trendChart','evidence','ideas'])assert(html.includes(`id="${id}"`),id);
+ assert(html.includes('需求类型分布')&&html.includes('需求频次 × 不满程度')&&html.includes('五品牌主题对照')&&html.includes('高频主题月度变化'));checks.push({check:'original HTML route and all visualization anchors',status:'PASS',bytes:html.length});
+ const boot=await (await fetch(base+'/api/bootstrap')).json();assert.equal(boot.totalDocsCount,77060);checks.push({check:'bootstrap authority',status:'PASS'});
+ const params={mainBrand:'霸王茶姬',competitors:['喜茶','一点点'],dateRange:[boot.minDate,boot.maxDate],categories:[],validOnly:true,docType:'全部'};
+  const evResponse=await fetch(base+'/api/needs/evidence',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(params)});
+  const ev=await evResponse.json();
+  assert(ev.rows.length>0);
+  assert(ev.rows.every(r=>['霸王茶姬','喜茶','一点点'].includes(r.doc_primary_brand)));
+  const onlyResponse=await fetch(base+'/api/needs/evidence',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...params,competitors:[]})});
+  const only=await onlyResponse.json();
+  assert(only.rows.length>0);
+  assert(only.rows.every(r=>r.doc_primary_brand==='霸王茶姬'));
+  assert(ev.authority_docs===77060);
+  checks.push({check:'five-brand filter API and source evidence',status:'PASS',combined_rows:ev.rows.length,bawang_rows:only.rows.length,authority_docs:ev.authority_docs});
+ chrome=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless=new','--disable-gpu','--no-first-run','--remote-debugging-port=9340','--user-data-dir='+path.join(root,'.local/chrome-visual-restore'),'about:blank'],{stdio:'ignore'});
+ const tab=await until(async()=>{const a=await(await fetch('http://127.0.0.1:9340/json')).json();return a.find(x=>x.type==='page');});
+ ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise((res,rej)=>{ws.addEventListener('open',res,{once:true});ws.addEventListener('error',rej,{once:true});});
+ const consoleErrors=[]; ws.addEventListener('message',e=>{const m=JSON.parse(e.data); if(m.method==='Runtime.exceptionThrown') consoleErrors.push(m.params.exceptionDetails?.text||'Runtime exception'); if(m.method==='Log.entryAdded' && ['error','warning'].includes(m.params.entry.level)) consoleErrors.push(m.params.entry.text||m.params.entry.message||'console '+m.params.entry.level); if(m.id){const q=pending.get(m.id);if(q){pending.delete(m.id);m.error?q.reject(Error(JSON.stringify(m.error))):q.resolve(m.result);}}});
+ const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++next;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});
+ const evl=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result?.value;};
+ await send('Runtime.enable');await send('Log.enable');await send('Page.enable');await send('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});await send('Page.navigate',{url:base});
+ await until(()=>evl(`document.readyState==='complete'`));await evl(`[...document.querySelectorAll('[role="tab"]')].find(x=>x.textContent.trim()==='需求洞察').click()`);
+ await until(()=>evl(`document.querySelectorAll('iframe[src="/api/modules/needs/html"]').length===1`));
+ await until(()=>evl(`(()=>{const f=document.querySelector('iframe[src="/api/modules/needs/html"]');return !!(f&&f.contentDocument&&f.contentDocument.querySelector('#typesChart')&&f.contentDocument.querySelector('#typesChart').innerHTML.length>0)})()`));
+ const result=await evl(`(()=>{const f=document.querySelector('iframe[src="/api/modules/needs/html"]');const d=f.contentDocument;return {iframeCount:document.querySelectorAll('iframe[src="/api/modules/needs/html"]').length,anchors:Object.fromEntries(['typesChart','topicChart','opportunityChart','heatmap','trendChart','evidence','ideas'].map(id=>[id,!!d.querySelector('#'+id)])),filled:Object.fromEntries(['typesChart','topicChart','opportunityChart','heatmap','trendChart','evidence','ideas'].map(id=>[id,(d.querySelector('#'+id)?.innerText||d.querySelector('#'+id)?.innerHTML||'').length>0])),bodyText:d.body.innerText.slice(0,1000)}})()`);
+ assert.equal(result.iframeCount,1);for(const k of Object.keys(result.anchors))assert(result.anchors[k],k);for(const k of Object.keys(result.filled))assert(result.filled[k],k);checks.push({check:'browser original visualization iframe and all charts filled',status:'PASS',result});
+ const beforeBrand=await evl(`document.querySelector('iframe[src=\"/api/modules/needs/html\"]').contentDocument.querySelector('#typesChart').innerText`); await evl(`document.querySelector('iframe[src=\"/api/modules/needs/html\"]').contentDocument.querySelector('button[data-brand=\"霸王茶姬\"]').click()`); await until(()=>evl(`document.querySelector('iframe[src=\"/api/modules/needs/html\"]').contentDocument.querySelector('#typesChart').innerText!==${JSON.stringify('')}`)); const afterBrand=await evl(`document.querySelector('iframe[src=\"/api/modules/needs/html\"]').contentDocument.querySelector('#typesChart').innerText`); assert.notEqual(beforeBrand,afterBrand); checks.push({check:'original five-brand selector changes chart content',status:'PASS'});
+ assert(await evl(`document.querySelector('.needs-legacy-notice')?.textContent.includes('原400条需求摘录')`));
+ const panel=await evl(`document.querySelector('[data-testid="needs-experiment-panel"]')?.textContent.includes('已验证实验与原句证据')`);assert(panel);checks.push({check:'new evidence panel retained below original visualization',status:'PASS'});
+ await send('Page.captureScreenshot',{format:'png'}).then(x=>fs.writeFileSync(path.join(out,'需求洞察_原始可视化恢复.png'),Buffer.from(x.data,'base64')));
+ fs.writeFileSync(path.join(out,'verification.json'),JSON.stringify({status:consoleErrors.length?'FAIL':'PASS',checks,console_errors:consoleErrors},null,2));assert.equal(consoleErrors.length,0,JSON.stringify(consoleErrors));console.log(JSON.stringify({status:'PASS',checks},null,2));
+}finally{if(ws)ws.close();if(chrome&&!chrome.killed)chrome.kill();}

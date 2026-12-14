@@ -59,3 +59,11 @@
 
 - ??????????????integration/d-needs-20261215???????3da0cfb214157bd3b54460ccfb0402eb643b4600????HEAD????????????origin???
 - Pull Request???https://github.com/taelly73/tea-sentiment-analysis/pull/new/integration/d-needs-20261215 ?????main??????????
+
+## 57. 2026-12-15 D模块原有可视化恢复
+
+- 排查确认原始`modules/needs/output/assets/需求洞察报告.html`未删除，需求类型分布、高频主题、需求频次×不满二维图、五品牌主题对照、月度趋势、原句证据和机会/改款建议均仍在原HTML中。原因是`src/App.tsx`将iframe放在默认关闭的details中，并把新证据组件放在前面，导致用户首先看到简化证据面板。
+- 已将原始需求HTML iframe恢复为“需求洞察”页面首要展示，取消默认折叠；保留`NeedsSupportPanel`和`NeedsExperimentPanel`在原始完整可视化之后。原HTML内部五品牌按钮继续负责历史图表筛选。
+- 明确标注旧可视化口径：400条需求摘录、391个来源文档、原26个人工主题及旧机会图；topics_v3、A模块77060文档筛选和跨模块原句证据仍在下方补充面板，旧机会图不冒充新版机会分数。
+- 修改前备份在本机`.local/visual_restore_backup_20261215/`，Git忽略；原HTML、topics_v2/v3、805句分类数据和独立测试集未改。
+- 验证：`npm run lint`、`npm run build`、`npm run verify:d`通过；`scripts/verify-d-visual-restore.mjs`真实Chrome验证通过，7个原始展示节点均有内容、原HTML五品牌切换有效、主品牌/竞品证据接口有效、控制台无异常。截图和JSON见`docs/d_visual_restore_20261215/`。
