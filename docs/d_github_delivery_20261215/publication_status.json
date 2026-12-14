@@ -8,5 +8,8 @@
   "remote_branch_found": false,
   "noninteractive_push_error": "could not read Username; no usable GitHub credential",
   "remote_main_modified": false,
-  "next_action": "User must authenticate GitHub with an account authorized to push this repository, then push the existing delivery branch. Never provide tokens or passwords in chat."
+  "next_action": "User GitHub authentication is still required; use per-command proxy or process HTTPS_PROXY=http://127.0.0.1:7897 for credential login and push",
+  "connectivity": "PASS through per-command local HTTP proxy127.0.0.1:7897 with TLS verification enabled",
+  "remote_main_observed": "555719c1411cebdd76fb6d11c0b6856ae1edb439",
+  "remote_main_changes": "Competitor report/model update; fetched only, not merged"
 }
