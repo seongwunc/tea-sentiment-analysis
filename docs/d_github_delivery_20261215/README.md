@@ -34,3 +34,13 @@ Git包含运行页面所需的CSV/JSON、源码、配置、评测汇总、日志
 `npm run lint`、`npm run build`、`npm run verify:d`均通过。真实HTTP/Chrome页面验证、模型冻结哈希和235句指标独立复算通过，见`docs/d_final_single_20261215_v2/`。构建保留现有Plotly大包警告。源码扫描未发现疑似密钥，不包含被禁止的本地路径或模型文件。
 
 B正式情感版本、历史18条逐句证据签核及需求涉及品牌仍待组内确认；不影响已完成实验的如实交付。通过分支交付，组长审阅后再合并main。
+
+## 推送账号授权
+
+本地交付提交已完成，远程推送需要由本人登录具备该仓库写权限的GitHub账号。若设备登录无法连接，可在项目目录的终端运行以下命令，并在Git Credential Manager/浏览器窗口完成GitHub登录：
+
+```powershell
+git -c http.sslVerify=true push --set-upstream origin integration/d-needs-20261215
+```
+
+不在聊天中提供密码或token。当前机器原全局Git配置关闭证书验证，上述命令为本次推送明确启用，不修改全局设置。推送后应核验远程分支提交与本地HEAD一致，不能仅凭本地commit判定GitHub交付完成。
