@@ -16,14 +16,20 @@ export const PlotlyChart: React.FC<PlotlyChartProps> = ({ data, layout = {}, con
   useEffect(() => {
     const el = containerRef.current;
     if (!el || !plotlyLib?.react) return;
-    plotlyLib.react(el, data, { autosize: true, ...layout }, { responsive: true, displayModeBar: false, ...config });
-    const onResize = () => {
-      if (el && plotlyLib?.Plots?.resize) plotlyLib.Plots.resize(el);
+    const view = el.ownerDocument.defaultView as (Window & { Plotly?: typeof plotlyLib }) | null;
+    const plot = view?.Plotly ?? plotlyLib;
+    let lastWidth = 0;
+    const render = () => {
+      const width = Math.floor(el.getBoundingClientRect().width);
+      if (width <= 0 || width === lastWidth) return;
+      lastWidth = width;
+      plot.react(el, data, { autosize: true, ...layout, width },
+        { displayModeBar: false, ...config });
     };
-    window.addEventListener('resize', onResize);
-    return () => {
-      window.removeEventListener('resize', onResize);
-    };
+    render();
+    const observer = new ResizeObserver(render);
+    observer.observe(el);
+    return () => observer.disconnect();
   }, [data, layout, config]);
 
   useEffect(() => {
