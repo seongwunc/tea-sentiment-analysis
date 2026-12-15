@@ -80,7 +80,29 @@
 
 ---
 
-## 3. 快速开始
+## 3. 新版网页快速开始
+
+在仓库根目录使用 Node.js 24 和 Python 3.10–3.13 运行下列命令。
+
+```powershell
+npm.cmd install
+python -m pip install -r requirements-comments.txt
+npm.cmd run dev
+```
+
+浏览器打开 `http://localhost:3000`，选择顶部「评论分析」。载入示例或上传 CSV / XLSX，
+选择工作表及评论列后点击「开始分析」。情感分布和方面汇总在上方，逐条结果可分页筛选，
+完整结果可下载为 CSV。每次最多上传 50 MB、10 万行，评论分析无需 API 密钥。
+
+评论分析使用 `modules/voice/experiment/labels_v2.csv` 的 1,500 条人工标注训练 TF-IDF + LR，
+并调用口碑模块的方面词典。页面显示使用的标签来源、样本数和数据版本。上传结果与
+`modules/voice/experiment/doc_sentiment_joined.csv.gz` 的重跑口径一致。
+「口碑总览」及既有报告使用 `modules/voice/output/` 中的离线成果。
+
+macOS 或 Linux 将 `npm.cmd` 改为 `npm`。如果本机 Python 命令为 `python3`，
+将 `COMMENT_PYTHON` 环境变量设为 `python3` 或对应解释器路径。
+
+### 旧版 Streamlit 项目参考
 
 仓库已附带运行所需的**全部数据**（数据底座 `documents.csv`、原始素材、各模块成果表），
 clone 后无需重建数据。密钥不入库，按下面第 2 步配置后即可启动：
