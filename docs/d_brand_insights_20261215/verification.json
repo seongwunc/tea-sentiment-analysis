@@ -1,0 +1,307 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "all existing chart SVG/HTML, formal reader text and IDs, header and navigation remain intact",
+      "status": "PASS"
+    },
+    {
+      "name": "five business brand entries; research-style auxiliary charts collapsed by default",
+      "status": "PASS"
+    },
+    {
+      "name": "five brands top themes shares pooled comparator evidence exact text and attribution independently verified",
+      "status": "PASS"
+    },
+    {
+      "name": "brand-entry buttons select existing internal filter; topic buttons reach matching formal reader",
+      "status": "PASS"
+    },
+    {
+      "name": "brand-switch formal quote totals and existing product counts remain correct",
+      "status": "PASS"
+    },
+    {
+      "name": "all400 formal reader search pagination and source expansion remain available",
+      "status": "PASS"
+    },
+    {
+      "name": "existing auxiliary distributions and scatter expand with intact original values",
+      "status": "PASS"
+    },
+    {
+      "name": "heatmap percentage/count controls unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "supplemental clue filtering detail and reader evidence remain functional without new formal categories",
+      "status": "PASS"
+    },
+    {
+      "name": "three product directions true40/61/199 documents and source evidence retained",
+      "status": "PASS"
+    },
+    {
+      "name": "1920 and1440 no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "brand business reading has no model or experiment metrics",
+      "status": "PASS"
+    },
+    {
+      "name": "no console exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "no noncancelled network failures",
+      "status": "PASS"
+    }
+  ],
+  "verified": [
+    {
+      "brand": "喜茶",
+      "den": 67,
+      "otherDen": 324,
+      "cards": [
+        {
+          "topic": "口味改进",
+          "docs": 33,
+          "den": 67,
+          "otherDocs": 166,
+          "otherDen": 324,
+          "text": "历史需求文档内占比喜茶 49.3%（33/67篇）其他四品牌合计 51.2%（166/324篇）",
+          "id": "D0001-01",
+          "quote": "今年的芒椰糯米饭怎么这么难喝，完全没有冰沙口感，是很稀的芒果味液体，粽叶也差点看不见了，甚至只有一点点糯米[黑薯问号R]从我45分下单到骑手送到我手上只过去了半小时我不信融得这么快，还用的保温袋[石化R]p3是我去年在学校点的，对比惨烈哈",
+          "reading": "这条反馈比较了同款饮品的冰沙质地与配料体验。",
+          "action": "按具体产品收集质地和配料反馈，核对与历史体验的差异。"
+        },
+        {
+          "topic": "回归旧品",
+          "docs": 11,
+          "den": 67,
+          "otherDocs": 50,
+          "otherDen": 324,
+          "text": "历史需求文档内占比喜茶 16.4%（11/67篇）其他四品牌合计 15.4%（50/324篇）",
+          "id": "D0003-01",
+          "quote": "芝芝莓莓唯粉永远在等你回归",
+          "reading": "这条原句明确表达了对芝芝莓莓回归的期待。",
+          "action": "调查具体旧款的购买意愿，再评估限时返场。"
+        },
+        {
+          "topic": "减少甜度",
+          "docs": 4,
+          "den": 67,
+          "otherDocs": 36,
+          "otherDen": 324,
+          "text": "历史需求文档内占比喜茶 6.0%（4/67篇）其他四品牌合计 11.1%（36/324篇）",
+          "id": "D0069-01",
+          "quote": "我喜欢吃甜的，但是有点太甜了",
+          "reading": "这条原句表达了喜甜但仍觉得过甜的体验。",
+          "action": "分产品调查甜感偏好，核对甜度档位。"
+        }
+      ]
+    },
+    {
+      "brand": "蜜雪冰城",
+      "den": 90,
+      "otherDen": 301,
+      "cards": [
+        {
+          "topic": "口味改进",
+          "docs": 38,
+          "den": 90,
+          "otherDocs": 161,
+          "otherDen": 301,
+          "text": "历史需求文档内占比蜜雪冰城 42.2%（38/90篇）其他四品牌合计 53.5%（161/301篇）",
+          "id": "D0135-01",
+          "quote": "全是碎沫，喝到嘴里就像，手打豆浆最后那一杯混着豆渣的那种口感，喇嗓子，不好喝",
+          "reading": "这条反馈具体提到了碎沫和入口口感。",
+          "action": "收集同款产品口感反馈，核查颗粒和质地体验。"
+        },
+        {
+          "topic": "回归旧品",
+          "docs": 16,
+          "den": 90,
+          "otherDocs": 45,
+          "otherDen": 301,
+          "text": "历史需求文档内占比蜜雪冰城 17.8%（16/90篇）其他四品牌合计 15.0%（45/301篇）",
+          "id": "D0127-01",
+          "quote": "求雪王柠檬奶回归吧",
+          "reading": "这条原句明确提出了柠檬奶回归的愿望。",
+          "action": "调查具体旧款的回归意愿与购买场景。"
+        },
+        {
+          "topic": "减少甜度",
+          "docs": 14,
+          "den": 90,
+          "otherDocs": 26,
+          "otherDen": 301,
+          "text": "历史需求文档内占比蜜雪冰城 15.6%（14/90篇）其他四品牌合计 8.6%（26/301篇）",
+          "id": "D0143-01",
+          "quote": "美中不足就是太甜了🌝虽然做了心理准备 也调糖了，但是依旧好甜哦",
+          "reading": "这条反馈表示调整糖度后仍觉得偏甜。",
+          "action": "结合配料与糖度选项调查实际甜感。"
+        }
+      ]
+    },
+    {
+      "brand": "霸王茶姬",
+      "den": 68,
+      "otherDen": 323,
+      "cards": [
+        {
+          "topic": "口味改进",
+          "docs": 42,
+          "den": 68,
+          "otherDocs": 157,
+          "otherDen": 323,
+          "text": "历史需求文档内占比霸王茶姬 61.8%（42/68篇）其他四品牌合计 48.6%（157/323篇）",
+          "id": "D0264-01",
+          "quote": "❌真的是我最不喜欢喝的了，一股超级浓的茶味，什么桂花香乌龙味，我一点也没尝出来，有点像我爸自己泡的茶，然后冷却后加了几块冰",
+          "reading": "这条反馈提到茶味较浓，但未感受到预期花香。",
+          "action": "分产品收集茶香、花香与浓淡偏好，区分主观口味差异。"
+        },
+        {
+          "topic": "回归旧品",
+          "docs": 9,
+          "den": 68,
+          "otherDocs": 52,
+          "otherDen": 323,
+          "text": "历史需求文档内占比霸王茶姬 13.2%（9/68篇）其他四品牌合计 16.1%（52/323篇）",
+          "id": "D0333-01",
+          "quote": "晴山栖谷到底什么时候回归[哭惹R]",
+          "reading": "这条原句询问晴山栖谷何时回归。",
+          "action": "调查具体旧款购买意愿及返场时间偏好。"
+        },
+        {
+          "topic": "出餐速度",
+          "docs": 3,
+          "den": 68,
+          "otherDocs": 3,
+          "otherDen": 323,
+          "text": "历史需求文档内占比霸王茶姬 4.4%（3/68篇）其他四品牌合计 0.9%（3/323篇）",
+          "id": "D0254-补01",
+          "quote": "我点的两杯大概等了五个小时。",
+          "reading": "这条原句报告了较长的订单等待时间。",
+          "action": "结合对应订单和活动时段核实等待原因，调查等待提示需求。"
+        }
+      ]
+    },
+    {
+      "brand": "茉莉奶白",
+      "den": 75,
+      "otherDen": 316,
+      "cards": [
+        {
+          "topic": "口味改进",
+          "docs": 45,
+          "den": 75,
+          "otherDocs": 154,
+          "otherDen": 316,
+          "text": "历史需求文档内占比茉莉奶白 60.0%（45/75篇）其他四品牌合计 48.7%（154/316篇）",
+          "id": "D0369-01",
+          "quote": "没周边就算了饮品也做这么难喝，选了最贵的这个，两杯茉莉味都太浓了，和可可味有点颠倒主次了，热的太甜，冰的除了茉莉味基本喝不出来可可味，可可全在上层浮着，可以被评为我喝过最一般的可可饮品之一了…",
+          "reading": "这条反馈提到了茉莉与可可的风味主次，以及冷热饮用体验。",
+          "action": "分冷热条件调查风味搭配和配料体验。"
+        },
+        {
+          "topic": "回归旧品",
+          "docs": 10,
+          "den": 75,
+          "otherDocs": 51,
+          "otherDen": 316,
+          "text": "历史需求文档内占比茉莉奶白 13.3%（10/75篇）其他四品牌合计 16.1%（51/316篇）",
+          "id": "D0421-01",
+          "quote": "白兰金萱更好喝，可惜没有了[哭惹R]",
+          "reading": "这条原句表达了对白兰金萱的喜爱和下架遗憾，未直接提出回归请求。",
+          "action": "区分怀念与实际购买意愿，再调查旧款需求。"
+        },
+        {
+          "topic": "减少甜度",
+          "docs": 5,
+          "den": 75,
+          "otherDocs": 35,
+          "otherDen": 316,
+          "text": "历史需求文档内占比茉莉奶白 6.7%（5/75篇）其他四品牌合计 11.1%（35/316篇）",
+          "id": "D0420-01",
+          "quote": "难喝 不加糖好甜 一点儿不解渴",
+          "reading": "这条反馈表示不加糖时仍觉得偏甜。",
+          "action": "核对饮品和配料甜感，调查不同糖度偏好。"
+        }
+      ]
+    },
+    {
+      "brand": "一点点",
+      "den": 91,
+      "otherDen": 300,
+      "cards": [
+        {
+          "topic": "口味改进",
+          "docs": 41,
+          "den": 91,
+          "otherDocs": 158,
+          "otherDen": 300,
+          "text": "历史需求文档内占比一点点 45.1%（41/91篇）其他四品牌合计 52.7%（158/300篇）",
+          "id": "D0495-01",
+          "quote": "今天喝这个和之前的比，味道特别稀",
+          "reading": "这条反馈认为当次饮品比此前更稀，尚不能据此认定制作有误。",
+          "action": "结合具体产品与订单收集浓淡体验，核查风味差异。"
+        },
+        {
+          "topic": "减少甜度",
+          "docs": 16,
+          "den": 91,
+          "otherDocs": 24,
+          "otherDen": 300,
+          "text": "历史需求文档内占比一点点 17.6%（16/91篇）其他四品牌合计 8.0%（24/300篇）",
+          "id": "D0496-01",
+          "quote": "满心期待的金银米麻薯就这样齁甜真的对吗[哭惹R][哭惹R]而且我点的是不另外加糖，比正常十分糖都要甜，这个米麻薯真的不美妙[捂脸R][捂脸R]#一点点[话题]# #米麻薯草莓奶绿[话题]#",
+          "reading": "这条反馈提到不另外加糖时，米麻薯仍带来较强甜感。",
+          "action": "调查配料自身甜感与整杯糖度的匹配。"
+        },
+        {
+          "topic": "回归旧品",
+          "docs": 15,
+          "den": 91,
+          "otherDocs": 46,
+          "otherDen": 300,
+          "text": "历史需求文档内占比一点点 16.5%（15/91篇）其他四品牌合计 15.3%（46/300篇）",
+          "id": "D0539-01",
+          "quote": "黄梅吉茶能不能回归",
+          "reading": "这条原句明确询问黄梅吉茶能否回归。",
+          "action": "调查具体旧款回归意愿与实际购买场景。"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "19584.761",
+      "timestamp": 398709.446166,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "19584.762",
+      "timestamp": 398709.446192,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "19584.760",
+      "timestamp": 398709.446201,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ],
+  "timestamp": "2026-12-15T13:22:35.189Z"
+}

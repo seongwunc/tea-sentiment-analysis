@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all1610copied_hashes_match": true,
+    "four_methods204dev_metrics_independently_recomputed": true,
+    "review30confirmed_T14eight_unchanged": true,
+    "topic_corpus310_source_docs302": true,
+    "new_python_syntax": true,
+    "new_files_credentials_pattern_scan": true
+  },
+  "four_methods_dev_metrics": [
+    {
+      "model": "rules_v1",
+      "precision": 0.8620689655172413,
+      "recall": 0.352112676056338,
+      "f1": 0.5,
+      "macro_f1": 0.6688311688311688,
+      "accuracy": 0.7549019607843137,
+      "TN": 129,
+      "FP": 4,
+      "FN": 46,
+      "TP": 25
+    },
+    {
+      "model": "tfidf_lr",
+      "precision": 0.6486486486486487,
+      "recall": 0.676056338028169,
+      "f1": 0.6620689655172414,
+      "macro_f1": 0.737878589222499,
+      "accuracy": 0.7598039215686274,
+      "TN": 107,
+      "FP": 26,
+      "FN": 23,
+      "TP": 48
+    },
+    {
+      "model": "bert_seed42_primary",
+      "precision": 0.8214285714285714,
+      "recall": 0.647887323943662,
+      "f1": 0.7244094488188977,
+      "macro_f1": 0.7999271443382744,
+      "accuracy": 0.8284313725490197,
+      "TN": 123,
+      "FP": 10,
+      "FN": 25,
+      "TP": 46
+    },
+    {
+      "model": "qwen_1_5b_zero_shot",
+      "precision": 0.45081967213114754,
+      "recall": 0.7746478873239436,
+      "f1": 0.5699481865284974,
+      "macro_f1": 0.5919508374502952,
+      "accuracy": 0.5931372549019608,
+      "TN": 66,
+      "FP": 67,
+      "FN": 16,
+      "TP": 55
+    }
+  ],
+  "full_app_started": false,
+  "historical_scripts_portability": "not certified: absolute Windows paths and local artifacts retained in frozen logs/config; do not run import/training scripts blindly",
+  "training_reproduced": false,
+  "independent250_read": false,
+  "push_performed": false
+}

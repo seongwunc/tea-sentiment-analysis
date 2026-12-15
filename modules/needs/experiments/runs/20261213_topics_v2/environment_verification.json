@@ -1,0 +1,14 @@
+{
+  "venv-bert": {
+    "freeze_unchanged": true,
+    "entries": 27
+  },
+  "venv-tfidf": {
+    "freeze_unchanged": true,
+    "entries": 9
+  },
+  "topics_pip_check": {
+    "returncode": 0,
+    "stdout": "No broken requirements found.\n"
+  }
+}

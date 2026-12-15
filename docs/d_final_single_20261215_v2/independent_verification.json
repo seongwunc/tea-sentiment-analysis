@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "n_inputs_identical": 250,
+  "n_scored_identical": 235,
+  "n_uncertain": 15,
+  "coverage": 0.94,
+  "mask_fixed_before_predictions": true,
+  "gold_unchanged": true,
+  "protocol_sha256": "724c72c62018f2b0165f6151c2706b3d3ccc4c09116a165d9bb9be35d99505bb",
+  "same_ID_text_order_for_all_methods": true,
+  "metric_implementations": [
+    "frozen evaluate_rules.metrics",
+    "sklearn",
+    "independent integer counts"
+  ],
+  "qwen_raw_reparsed_with_frozen_parser": true,
+  "model_retrained": false,
+  "prompt_changed": false,
+  "independent_annotators": 1,
+  "AI_assisted_gold": true,
+  "kappa": "not applicable",
+  "api_calls": 0,
+  "primary_BERT_chosen_before_test": true
+}

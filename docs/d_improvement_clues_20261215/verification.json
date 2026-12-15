@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-14T20:17:28.588Z",
+  "base": "http://127.0.0.1:3022",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "exact four business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "seven original business visualizations filled",
+      "status": "PASS"
+    },
+    {
+      "name": "no experiment tables/model identifiers in business view",
+      "status": "PASS"
+    },
+    {
+      "name": "history and 26-theme disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "unmounted experimental/support panels",
+      "status": "PASS"
+    },
+    {
+      "name": "default six quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "next page changes actual rows",
+      "status": "PASS"
+    },
+    {
+      "name": "previous page returns rows",
+      "status": "PASS"
+    },
+    {
+      "name": "unique ID search returns one",
+      "status": "PASS"
+    },
+    {
+      "name": "theme selector filters actual quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "improvement heading renamed",
+      "status": "PASS"
+    },
+    {
+      "name": "three improvement cards with verified document counts",
+      "status": "PASS"
+    },
+    {
+      "name": "card click expands original evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "each quote matches original sentence and document",
+      "status": "PASS"
+    },
+    {
+      "name": "card links to filtered paginated evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "count limitations disclosed",
+      "status": "PASS"
+    },
+    {
+      "name": "five pain comparison cards",
+      "status": "PASS"
+    },
+    {
+      "name": "supplementary clues populated",
+      "status": "PASS"
+    },
+    {
+      "name": "clue traces one supplemental quote",
+      "status": "PASS"
+    },
+    {
+      "name": "supplemental quote type populated",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "outer brand select exists",
+      "status": "PASS"
+    },
+    {
+      "name": "top filter bridge updates supplemental scope",
+      "status": "PASS"
+    },
+    {
+      "name": "no runtime or browser console errors",
+      "status": "PASS"
+    },
+    {
+      "name": "no failed network requests",
+      "status": "PASS"
+    }
+  ],
+  "structure": [
+    "消费者需求概览",
+    "品牌需求差异",
+    "需求机会与变化",
+    "消费者证据与改进建议"
+  ],
+  "charts": {
+    "typesChart": {
+      "length": 509,
+      "svg": 0
+    },
+    "topicChart": {
+      "length": 1479,
+      "svg": 0
+    },
+    "opportunityChart": {
+      "length": 1894,
+      "svg": 1
+    },
+    "heatmap": {
+      "length": 3508,
+      "svg": 0
+    },
+    "trendChart": {
+      "length": 6176,
+      "svg": 1
+    },
+    "evidence": {
+      "length": 2575,
+      "svg": 0
+    },
+    "ideas": {
+      "length": 3234,
+      "svg": 0
+    }
+  },
+  "scopeCounts": {
+    "喜茶": 51,
+    "霸王茶姬": 58,
+    "蜜雪冰城": 69,
+    "茉莉奶白": 61,
+    "一点点": 71
+  },
+  "clueCount": 15,
+  "improvementCards": [
+    {
+      "topic": "减少甜度",
+      "count": 40,
+      "expected": 40,
+      "quotes": [
+        "c_6aed2796000000000a023002",
+        "c_6b002ccc000000003100533b",
+        "c_6a83ac29000000002b02ba61"
+      ],
+      "action": "建议验证动作：围绕原句涉及的产品调查消费者期望甜度，组织不同糖度的盲测，并核对点单选项与实际甜感是否一致。",
+      "open": false
+    },
+    {
+      "topic": "回归旧品",
+      "count": 61,
+      "expected": 61,
+      "quotes": [
+        "n_6afe19da000000002b01c54b",
+        "n_693130f3000000000d0367e9",
+        "n_69342d4a000000001e00f65d"
+      ],
+      "action": "建议验证动作：核对原句提及的旧品名称，调查购买意愿、可接受价格和回归频次，再评估小范围限时回归。",
+      "open": false
+    },
+    {
+      "topic": "口味改进",
+      "count": 199,
+      "expected": 199,
+      "quotes": [
+        "n_6a2f9def0000000021020dee",
+        "n_6afbe766000000002b02abea",
+        "n_6af6b510000000002b02a479"
+      ],
+      "action": "建议验证动作：按原句区分茶味、奶味、配料及其他口味问题，核对产品、门店和批次；仅在出现相应证据时进一步调查配方或制作一致性。",
+      "open": false
+    }
+  ],
+  "errors": [],
+  "network": []
+}

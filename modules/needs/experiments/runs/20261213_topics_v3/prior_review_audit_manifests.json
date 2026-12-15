@@ -1,0 +1,39 @@
+{
+  "20261213_topics_review_v1": {
+    "cell_changes.csv": "a91ed5ee5e7605b17805d21f0bb8c5c70b1826614f908d4e541ef70b023a09ca",
+    "comment_reference_checks.csv": "ef4e8f78b51d526656f0b4b5cb958debbe975793f8302a8e195d8da7b4c31c72",
+    "D模块_主题实验报告_计数澄清与预审回收版.md": "20aede593acd54ddd3011dcaa9e345cf6a87387950187da0377fb963cd3f5f1b",
+    "evidence_pre_review_import.csv": "c24810b7bb3edc4fcd6342f6ec436b2787a9fd0553c406fea5a5ea6be08dac9a",
+    "handoff_update.json": "a142229f777004af87db0b1c48725ae7212e0c0dc8d45dbdde09bab6e0ef6c18",
+    "import_verification.json": "7076f292ccbe8e498b01ab64c21556a61dbf20084c8251fd3b86b0513c893285",
+    "priority_source_review.csv": "9ba8151d2c4142099e9cc193be56b14c14240fe43f497b00e31dce7ad54a96c2",
+    "topic_pre_review_import.csv": "9875e3993ac3f8d918cccf30c502eacfb2d669d383c1b7bbc32c25b16cc919cd",
+    "主题预审回收_最终签核与2条重点核对.xlsx": "3c45e45f24484fb33c7eed2eab1bdf76f9739ad0b5d9afc012466751f490d1c3",
+    "主题预审回收核对报告.md": "6e1f5a048af4c92c494291cc28105112bf7374ae2d133d82307b9c863e42be34",
+    "code\\import_topic_pre_review.py": "bdeb4c2c8da73ec3e37b3e8457fffb6b64e8a4d9af2ee8d50088e19c026b56b1",
+    "source\\主题语义与原句证据_逐条预审已填写.xlsx": "75b5338ad03bd009d27903b0e6772a67cac547b4770d1cc9bf9cacccd93bd377"
+  },
+  "20261213_topics_issue_audit_v1": {
+    "classification_membership_check.json": "e299873a5315c555fb258c66b2b42d078934f0b42e1381bcc240a4cccc28a975",
+    "classification_related_records.csv": "c5da721ab7880e80987be97d4ef5882467d59faa398e95fa4bfe84af9dbc4eed",
+    "COMPLETE.json": "02f9f4cecac6eb93beb7c4e633082a15a59b19b4457bad20e8d3ac6712962828",
+    "counterfactual_corpus_statistics.json": "ae28313258bc4c1e5f892d1a52d57ee53419e20d29836a0ec7d898366688f88e",
+    "execution_record.json": "d62d7be928031ca416615bc0cc1caf0806a983d211627f1587ce3db078507055",
+    "handoff_update.json": "eb752fc443d05f574e8d6a202516722af0a053c575692de15bf75f60bf387a78",
+    "init_verification.json": "593a6d32e2ec9c2e52793f6946b85f5df0081d6d31382aa9cacd7e4ad8e63c62",
+    "issue_source_records.csv": "c9e46f06e0567e86ef5753077888a452898f514bbecde84dc0004a4173000d18",
+    "issue_status_overlay.csv": "7f5c74df2c67b4a1f382aadb40a444a00a097eef99d397a6d4e523069ca423d1",
+    "N0091_embedding_diagnostic.json": "a1bc8bd4b121782704b0e366fbbe625a8e5ef786ff0dca1e5054a0c3d23841da",
+    "N0091_lda_frozen_inference_check.json": "c82fd98bb3f5b8945dde334df27930d8174a26f683195b2b0e32366bcd1b539d",
+    "N0091_old_and_repaired_diagnostic_embeddings.npy": "cb3c7e5501091277824718ba839f89acc4548c759730a933348c180fd2d3fa11",
+    "N0091_processing_chain_and_token_comparison.json": "f1b4803ca188eb3c7d074d8bbc76c2240f538a7cdba91b3814fab75dd9e44e3f",
+    "task_definition_sources.json": "b19050ea2ac9be3433a1ea672dc7d4b45de7eb039a80d98ed42908d91eaf1bbb",
+    "两条需求记录_来源核查与版本影响评估.md": "13e4d7749b4e365eafb6c3f71455586940daa7ac21850f67d05adb81f45e5474",
+    "code\\audit_topic_source_issues.py": "7d10e55b2ec1563df99361a66fe10bb81cbba981635b20ffd4f68483e257e192",
+    "code\\package_topic_issue_audit.py": "3f51658b69e50dff96e459cb4fa98fd451929f2e4826cbfa5687fc8172c1b88e",
+    "topics_v3_preparation\\conditional_patch_plan.json": "0ba4690f04ac4aac252a4bc1bdfcb4d87b1c2a1064f87d4a7c28041010748d5f",
+    "topics_v3_preparation\\parent_topics_v2_protocol_snapshot.json": "4f0b6e3f4c5a4bccb69742b8b2909847b3e2b485af6a38b9dc3c8603ff06fda1",
+    "topics_v3_preparation\\topics_v3_pending_protocol.json": "49994f1f7451bb198e629d55e516fadfd323fc4aae8c934e03ac63b6a74e14e9",
+    "topics_v3_preparation\\topics_v3_清理与公平重跑方案_未执行.md": "2c2774f77ae3602c0fd705cf20faa85b74c48ab100b800d740f19845dfb7b94b"
+  }
+}

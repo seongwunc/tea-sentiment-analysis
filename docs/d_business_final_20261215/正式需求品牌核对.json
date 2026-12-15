@@ -1,0 +1,13 @@
+{
+  "formal_excerpts": 400,
+  "unique_doc_ids": 391,
+  "brand_conflicts": 0,
+  "source": "dataset/processed/documents.csv",
+  "by_brand": {
+    "喜茶": 67,
+    "蜜雪冰城": 90,
+    "霸王茶姬": 68,
+    "茉莉奶白": 75,
+    "一点点": 91
+  }
+}

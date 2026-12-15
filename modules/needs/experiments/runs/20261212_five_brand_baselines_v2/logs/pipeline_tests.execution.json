@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "modules/needs/experiments",
+    "-p",
+    "test_experiment_pipeline.py",
+    "-v"
+  ],
+  "returncode": 0
+}

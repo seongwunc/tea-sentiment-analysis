@@ -1,0 +1,29 @@
+{
+  "formal_excerpts": 400,
+  "formal_docs": 391,
+  "formal_topics": 26,
+  "products": [
+    {
+      "topic": "减少甜度",
+      "excerpts": 40,
+      "docs": 40
+    },
+    {
+      "topic": "回归旧品",
+      "excerpts": 61,
+      "docs": 61
+    },
+    {
+      "topic": "口味改进",
+      "excerpts": 200,
+      "docs": 199
+    }
+  ],
+  "brand_denominators": {
+    "喜茶": 67,
+    "蜜雪冰城": 90,
+    "霸王茶姬": 68,
+    "茉莉奶白": 75,
+    "一点点": 91
+  }
+}

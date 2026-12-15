@@ -1,0 +1,110 @@
+{
+  "config": {
+    "candidate_id": "lr_05",
+    "ngram_range": [
+      1,
+      3
+    ],
+    "alpha": 10.0,
+    "equivalent_C": 0.1,
+    "class_weight": null
+  },
+  "train": {
+    "n": 601,
+    "positive_class": "1=has_need",
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "macro_f1": 0.3917004048582996,
+    "accuracy": 0.6439267886855241,
+    "per_class": {
+      "0": {
+        "precision": 0.6439267886855241,
+        "recall": 1.0,
+        "f1": 0.7834008097165992,
+        "support": 387
+      },
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 214
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          387,
+          0
+        ],
+        [
+          214,
+          0
+        ]
+      ],
+      "TN": 387,
+      "FP": 0,
+      "FN": 214,
+      "TP": 0
+    },
+    "zero_division_policy": 0
+  },
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "macro_f1": 0.39465875370919884,
+    "accuracy": 0.6519607843137255,
+    "per_class": {
+      "0": {
+        "precision": 0.6519607843137255,
+        "recall": 1.0,
+        "f1": 0.7893175074183977,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          133,
+          0
+        ],
+        [
+          71,
+          0
+        ]
+      ],
+      "TN": 133,
+      "FP": 0,
+      "FN": 71,
+      "TP": 0
+    },
+    "zero_division_policy": 0
+  },
+  "seconds": 0.2945348000212107,
+  "vocabulary_size": 32554,
+  "iterations": [
+    12
+  ],
+  "warnings": []
+}

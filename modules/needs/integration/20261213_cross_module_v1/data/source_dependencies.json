@@ -1,0 +1,510 @@
+[
+  {
+    "dependency_id": "S001",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\dataset\\processed\\documents.csv",
+    "sha256": "02ad8f3bfe50d63f349ebe7f49dc870381b84a9781ece39f41b9fd579c5e9fd6",
+    "role": "A_authoritative_documents",
+    "authority": "A",
+    "acceptance_status": "authoritative_metadata",
+    "bytes": 39884049,
+    "rows": 77060
+  },
+  {
+    "dependency_id": "S002",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\data\\corpus.csv",
+    "sha256": "1660b8a2aa6bf728e6a2a95cac8745de3f8926f18c2455bf658948c65f6ae19b",
+    "role": "D_frozen_topics_v3_corpus",
+    "authority": "D",
+    "acceptance_status": "frozen",
+    "bytes": 188190,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S003",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\data\\manual26_snapshot.csv",
+    "sha256": "30da3b0539979f2257d459698ad35f47a8ae83802318ed7db4f70f42a2a6179f",
+    "role": "D_original26_manual_themes",
+    "authority": "D",
+    "acceptance_status": "formal_legacy_taxonomy",
+    "bytes": 1014,
+    "rows": 26
+  },
+  {
+    "dependency_id": "S004",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\data\\original400_to399_mapping.csv",
+    "sha256": "efb35fe3d3cf46a067025c70ad567838db690b8501bce3e39a51780760b19df2",
+    "role": "D_original400_to399_map",
+    "authority": "D",
+    "acceptance_status": "frozen_mapping",
+    "bytes": 115650,
+    "rows": 400
+  },
+  {
+    "dependency_id": "S005",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\data\\legacy400_snapshot.csv",
+    "sha256": "d063444f1a0ccd19650f4c9ac1d596667e4bd54806551806e98ae498cee33d60",
+    "role": "D_legacy400_full_context",
+    "authority": "D",
+    "acceptance_status": "frozen_historical_source",
+    "bytes": 215185,
+    "rows": 400
+  },
+  {
+    "dependency_id": "S006",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\voice\\output\\doc_sentiment.csv",
+    "sha256": "ae0a0130cc9a47e271f370f0edd59d8fe8011a3f03877d02b8d590d5082c4cbe",
+    "role": "B_output_csv_prediction",
+    "authority": "B",
+    "acceptance_status": "provisional_unconfirmed",
+    "bytes": 3632841,
+    "rows": 67640
+  },
+  {
+    "dependency_id": "S007",
+    "path": "C:\\Users\\wongc\\Desktop\\tea-sentiment-analysis-main2\\tea-sentiment-analysis-main\\modules\\voice\\experiment\\doc_sentiment_joined.csv.gz",
+    "sha256": "387e4d38a667b0c4342c2b7808bbe054d96110a62c9c63800ef51eabaeb06ef7",
+    "role": "B_experiment_gzip_prediction",
+    "authority": "B",
+    "acceptance_status": "version_lineage_unconfirmed",
+    "bytes": 3882288,
+    "rows": 67640
+  },
+  {
+    "dependency_id": "S008",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\competitor\\output\\brand_opinions.csv",
+    "sha256": "d62ec2f3591d4da432d4e9568193dd5c14ce7e9e0167fce02cc038deebc42317",
+    "role": "C_brand_aspect_opinions",
+    "authority": "C",
+    "acceptance_status": "algorithm_and_manual_review_status_pending",
+    "bytes": 2182748,
+    "rows": 13708
+  },
+  {
+    "dependency_id": "S009",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\competitor\\output\\comparison_pairs.csv",
+    "sha256": "dfa8b1b11cf45c24ed96105b14bfa0c715de5b7c55b21bf522da9e4b37868329",
+    "role": "C_comparison_pairs",
+    "authority": "C",
+    "acceptance_status": "not_independently_evaluated",
+    "bytes": 4442,
+    "rows": 19
+  },
+  {
+    "dependency_id": "S010",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\marketing\\output\\events.csv",
+    "sha256": "e702052cb1e9a82dd3145a9ddc1d95ec669ed64843c0f84a6a0ff6c3e3ee42f8",
+    "role": "E_events",
+    "authority": "E",
+    "acceptance_status": "descriptive_context_only",
+    "bytes": 1902,
+    "rows": 6
+  },
+  {
+    "dependency_id": "S011",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\marketing\\output\\event_cases.csv",
+    "sha256": "eca39d6e2bbe3a65bf00f7575bd3ccf9473ac0aadb52aa640d7ac0b81ae06a3f",
+    "role": "E_event_cases",
+    "authority": "E",
+    "acceptance_status": "source_case_evidence",
+    "bytes": 2911,
+    "rows": 20
+  },
+  {
+    "dependency_id": "S012",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\marketing\\output\\event_daily.csv",
+    "sha256": "0f1ffd7052efeb09551c2b636a17f5281bcd3b50176a3b6f273ea58b734d554e",
+    "role": "E_event_daily",
+    "authority": "E",
+    "acceptance_status": "aggregate_descriptive_only",
+    "bytes": 6653,
+    "rows": 82
+  },
+  {
+    "dependency_id": "S013",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\marketing\\output\\event_impact.csv",
+    "sha256": "93346855b0cff18a8bda8a63842c09a5ba1ac80a8213b7dac8b161d966f91cda",
+    "role": "E_event_impact",
+    "authority": "E",
+    "acceptance_status": "not_causal_estimates",
+    "bytes": 1911,
+    "rows": 12
+  },
+  {
+    "dependency_id": "S014",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m15_s20261212_zh\\assignments.csv",
+    "sha256": "0074e4aad477ce8cd8e4c040200642b3627fd22c28939278571bbb575bb3da34",
+    "role": "D_frozen_topic_assignments_bertopic_m15_s20261212_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 47917,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S015",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m15_s2026_zh\\assignments.csv",
+    "sha256": "9c5f7524468fbcef8d107c2ea7284138d547cb5c1173eb24b0b7f18be369a11f",
+    "role": "D_frozen_topic_assignments_bertopic_m15_s2026_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 48646,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S016",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m15_s42_zh\\assignments.csv",
+    "sha256": "10eb857692ec65500a808ecf665a4c5ccb3649e4c70b3dc44fe7dc109e0239c4",
+    "role": "D_frozen_topic_assignments_bertopic_m15_s42_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 48319,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S017",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m25_s20261212_zh\\assignments.csv",
+    "sha256": "183941e49566af5f6248dbb3d3c89749a62ac73ee1146cbf022c5dcc3b00c687",
+    "role": "D_frozen_topic_assignments_bertopic_m25_s20261212_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 48788,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S018",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m25_s2026_zh\\assignments.csv",
+    "sha256": "f0c695702c05eaf1e74853e8f2c3f991afbef00f6464b670b23110426650c9d6",
+    "role": "D_frozen_topic_assignments_bertopic_m25_s2026_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 48115,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S019",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m25_s42_zh\\assignments.csv",
+    "sha256": "2af5ff84751b98fd1a04be70dd12f8c39fa6aaea58b92a15b034b3468d0dc0b0",
+    "role": "D_frozen_topic_assignments_bertopic_m25_s42_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 48240,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S020",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m8_s20261212_zh\\assignments.csv",
+    "sha256": "747b0e062f888f268690fb69fea1fce473029d64d641872a061a68c7fa6fda79",
+    "role": "D_frozen_topic_assignments_bertopic_m8_s20261212_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 48127,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S021",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m8_s2026_zh\\assignments.csv",
+    "sha256": "6c1c18d47ea0e7c7f261359703a12a96c445d7bc15f86fd61f4c2e9db0c333b9",
+    "role": "D_frozen_topic_assignments_bertopic_m8_s2026_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 47686,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S022",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m8_s42_zh\\assignments.csv",
+    "sha256": "c7f2db1dc710303e870ecc4f555247a2828102864183f56850a32f665962de8c",
+    "role": "D_frozen_topic_assignments_bertopic_m8_s42_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 47769,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S023",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k10_s2026\\assignments.csv",
+    "sha256": "0d22904684be88672d9efa0e9e34a41fe068133bb60334a7c9bd0755715f794e",
+    "role": "D_frozen_topic_assignments_lda_k10_s2026",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51013,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S024",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k10_s20261212\\assignments.csv",
+    "sha256": "080e590d0af77c9d09ac7658e0660a75315f2991cd8b0f4ff263789ad02c5096",
+    "role": "D_frozen_topic_assignments_lda_k10_s20261212",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51013,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S025",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k10_s42\\assignments.csv",
+    "sha256": "11a09134a21f323db1a04a425b71ef45b64b9091d09e6e739dd1edad05ea2822",
+    "role": "D_frozen_topic_assignments_lda_k10_s42",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51013,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S026",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k14_s2026\\assignments.csv",
+    "sha256": "42edf02b77580f7c65409acdf63617366796c7e2b9d69381a84b0a94c66ae12c",
+    "role": "D_frozen_topic_assignments_lda_k14_s2026",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51096,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S027",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k14_s20261212\\assignments.csv",
+    "sha256": "9eb53dfc0c5d193ea48d5cc08ee5117b8072ac79f34bccb402955cfc3e44b5a1",
+    "role": "D_frozen_topic_assignments_lda_k14_s20261212",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51107,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S028",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k14_s42\\assignments.csv",
+    "sha256": "8259e1b94d8306cbe8ce3ba58dc4f3a691ad02452491ca613d85504c2fa158a5",
+    "role": "D_frozen_topic_assignments_lda_k14_s42",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51108,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S029",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k6_s2026\\assignments.csv",
+    "sha256": "69a9408139086ce733b4f80c54264b0d063f55d3774760e44bebcf6d78e21893",
+    "role": "D_frozen_topic_assignments_lda_k6_s2026",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51003,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S030",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k6_s20261212\\assignments.csv",
+    "sha256": "be4ee6297b96a56f252fd4cd88a77ea53c55f9278e906930c92285611359ea1d",
+    "role": "D_frozen_topic_assignments_lda_k6_s20261212",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51007,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S031",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k6_s42\\assignments.csv",
+    "sha256": "55335fb17749dc5171ef0d503df030341264f368291441029c865c99546de4ee",
+    "role": "D_frozen_topic_assignments_lda_k6_s42",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 51027,
+    "rows": 310
+  },
+  {
+    "dependency_id": "S032",
+    "path": "C:\\Users\\wongc\\Downloads\\topics_v3_16个细粒度主题.xlsx",
+    "sha256": "b364202c7ea84646344c3bcf5a893930d3796461c125820d55f5083569700d67",
+    "role": "D_user_returned_theme_review",
+    "authority": "D_user",
+    "acceptance_status": "user_declared_completed; per-row detail audited",
+    "bytes": 31805
+  },
+  {
+    "dependency_id": "S033",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\review\\topics_v3_新主题与原句对应_待人工签核.xlsx",
+    "sha256": "d4f2d1bd74d1952d5781db263ac5833f7d496bb3433f27644e281c35c6588e59",
+    "role": "D_original_v3_review_workbook",
+    "authority": "D",
+    "acceptance_status": "frozen_blank_review",
+    "bytes": 27242
+  },
+  {
+    "dependency_id": "S034",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m15_s20261212_zh\\topics.csv",
+    "sha256": "e3dbc3101d4a7d470acc58db100c141f85cda35a04aca9cabf143388fbbe72f6",
+    "role": "D_frozen_topic_catalog_bertopic_m15_s20261212_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 1086,
+    "rows": 7
+  },
+  {
+    "dependency_id": "S035",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m15_s2026_zh\\topics.csv",
+    "sha256": "4ea6d07495280a1bdc8636781fd88b647bda1a80bb3dddda53bd88bbeaf4ecbc",
+    "role": "D_frozen_topic_catalog_bertopic_m15_s2026_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 773,
+    "rows": 5
+  },
+  {
+    "dependency_id": "S036",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m15_s42_zh\\topics.csv",
+    "sha256": "9a0a9378336d804ac2c7691fb25d26d1ee8971447a098f964bdd9c94b4eff5fe",
+    "role": "D_frozen_topic_catalog_bertopic_m15_s42_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 1061,
+    "rows": 7
+  },
+  {
+    "dependency_id": "S037",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m25_s20261212_zh\\topics.csv",
+    "sha256": "e6491d0e37f20d27c225f3f1af543848d4f6d079881e7f0747ba72984795bc05",
+    "role": "D_frozen_topic_catalog_bertopic_m25_s20261212_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 629,
+    "rows": 4
+  },
+  {
+    "dependency_id": "S038",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m25_s2026_zh\\topics.csv",
+    "sha256": "3c9bb78a700de31105150ff8b5e9f59c7e64065d088d7e6953e3f5abb20aa24d",
+    "role": "D_frozen_topic_catalog_bertopic_m25_s2026_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 633,
+    "rows": 4
+  },
+  {
+    "dependency_id": "S039",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m25_s42_zh\\topics.csv",
+    "sha256": "f94bf2347589bee99626b81e8c48328ff35be8a67b7782d4f22593c646cbacc8",
+    "role": "D_frozen_topic_catalog_bertopic_m25_s42_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 643,
+    "rows": 4
+  },
+  {
+    "dependency_id": "S040",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m8_s20261212_zh\\topics.csv",
+    "sha256": "8e55d1c12c974d7961fa0fa3a16719d301aef12fe05b46b0590305ad237a8ef3",
+    "role": "D_frozen_topic_catalog_bertopic_m8_s20261212_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 2078,
+    "rows": 14
+  },
+  {
+    "dependency_id": "S041",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m8_s2026_zh\\topics.csv",
+    "sha256": "6da66e3cf6d7268098a060ae639525a1db1fa24315c53176f035d74119886dfe",
+    "role": "D_frozen_topic_catalog_bertopic_m8_s2026_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 2398,
+    "rows": 16
+  },
+  {
+    "dependency_id": "S042",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\bertopic_m8_s42_zh\\topics.csv",
+    "sha256": "d7be4555bd56d5dc3ec935a6979b6535e95a7e361b9635afe94d5063e3a37180",
+    "role": "D_frozen_topic_catalog_bertopic_m8_s42_zh",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 2383,
+    "rows": 16
+  },
+  {
+    "dependency_id": "S043",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k10_s2026\\topics.csv",
+    "sha256": "a0fdd6ec17114435f9227e48709788d1487bc6f97c790fe56d0aa97e638a13e2",
+    "role": "D_frozen_topic_catalog_lda_k10_s2026",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 1470,
+    "rows": 10
+  },
+  {
+    "dependency_id": "S044",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k10_s20261212\\topics.csv",
+    "sha256": "ef4b92106a6197e8d7bf16b59231d6b2b385b5456c77c6105f5db24ee27f5993",
+    "role": "D_frozen_topic_catalog_lda_k10_s20261212",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 1472,
+    "rows": 10
+  },
+  {
+    "dependency_id": "S045",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k10_s42\\topics.csv",
+    "sha256": "829e070e1f68379c0273fe31e3e72b396cc03c272913cad221d94e91c03a2200",
+    "role": "D_frozen_topic_catalog_lda_k10_s42",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 1473,
+    "rows": 10
+  },
+  {
+    "dependency_id": "S046",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k14_s2026\\topics.csv",
+    "sha256": "a3d555e25755287ea070b85b1cf7874b30cb12078a42c9a8553e07c7e7f10b1a",
+    "role": "D_frozen_topic_catalog_lda_k14_s2026",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 2029,
+    "rows": 14
+  },
+  {
+    "dependency_id": "S047",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k14_s20261212\\topics.csv",
+    "sha256": "305e40fc1ce708f89dd870b2c7f849be49c9cc651885ea4756213fccafb8541e",
+    "role": "D_frozen_topic_catalog_lda_k14_s20261212",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 2017,
+    "rows": 14
+  },
+  {
+    "dependency_id": "S048",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k14_s42\\topics.csv",
+    "sha256": "b76f1e2a24a7c828658ab679888bdc0c16f4409ea2fcd35e90a5fa07561e5718",
+    "role": "D_frozen_topic_catalog_lda_k14_s42",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 2048,
+    "rows": 14
+  },
+  {
+    "dependency_id": "S049",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k6_s2026\\topics.csv",
+    "sha256": "20a095b1e7fcd177861fb5b3e1721c1b47b6a76835559661265c3a1a64f6d944",
+    "role": "D_frozen_topic_catalog_lda_k6_s2026",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 924,
+    "rows": 6
+  },
+  {
+    "dependency_id": "S050",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k6_s20261212\\topics.csv",
+    "sha256": "af0487625d20967255d0a1f1a485297481f20ee8e4bab5d1f30003028857413d",
+    "role": "D_frozen_topic_catalog_lda_k6_s20261212",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 909,
+    "rows": 6
+  },
+  {
+    "dependency_id": "S051",
+    "path": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\runs\\20261213_topics_v3\\trials\\lda_k6_s42\\topics.csv",
+    "sha256": "06e30fc2d8fe39c9709512195606a954269c217c2d930737aeae9d5bdd2b1764",
+    "role": "D_frozen_topic_catalog_lda_k6_s42",
+    "authority": "D",
+    "acceptance_status": "frozen_unsupervised_output",
+    "bytes": 925,
+    "rows": 6
+  }
+]

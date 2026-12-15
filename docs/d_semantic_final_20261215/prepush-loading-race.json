@@ -1,0 +1,165 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(await frame(`d.querySelector('#supplementScope').textContent.startsWith('补充探索样本 · 随全局筛选变化')`))\n\n    at file:///C:/Users/wongc/tea-sentiment-analysis-integration/scripts/verify-d-semantic-final.mjs:137:2",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "four ordered business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "only three visible key metrics; repeated takeaway cards hidden",
+      "status": "PASS"
+    },
+    {
+      "name": "scatter removed from business DOM; historical trend collapsed",
+      "status": "PASS"
+    },
+    {
+      "name": "formal top8 expands to original26 topics",
+      "status": "PASS"
+    },
+    {
+      "name": "theme opens exact formal evidence and modal Escape closes",
+      "status": "PASS"
+    },
+    {
+      "name": "all heat cells independently recomputed in both modes; clicks reach exact brand/theme quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "heat brand headers open full matching-brand formal evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "all400 formal queries search pagination brand select and source tracing work",
+      "status": "PASS"
+    },
+    {
+      "name": "curated directions exact member IDs match frozen assignments confirmed reviews and verbatim source text",
+      "status": "PASS"
+    },
+    {
+      "name": "current-scope reviewed groups remain accessible; mixed directions keep interpretation boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "three product directions40/61/199 and brand-specific counts verified; evidence and fulltext expand",
+      "status": "PASS"
+    },
+    {
+      "name": "historical monthly SVG matches baseline; each brand monthly value recomputed by unique doc",
+      "status": "PASS"
+    },
+    {
+      "name": "real top mainbrand competitor date category controls update only supplemental evidence with independent source membership",
+      "status": "PASS"
+    },
+    {
+      "name": "complete310 excerpts302 docs separate from formal400; all9 explicit directions and all16 full groups queryable",
+      "status": "PASS"
+    },
+    {
+      "name": "all310 frozen member excerpts and fulltexts verified through actual pagination; no fuzzy group matching",
+      "status": "PASS"
+    },
+    {
+      "name": "neutral sweetness and sleep labels plus dessert cross-brand and future-plan context notes",
+      "status": "PASS"
+    },
+    {
+      "name": "reader visible in parent browser viewport; close button Escape and actual backdrop click work",
+      "status": "PASS"
+    }
+  ],
+  "errors": [
+    {
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "timestamp": 1797351909289.5,
+      "url": "http://127.0.0.1:3000/favicon.ico",
+      "networkRequestId": "9388.774"
+    }
+  ],
+  "network": [
+    {
+      "url": "http://127.0.0.1:3000/favicon.ico",
+      "status": 404,
+      "statusText": "Not Found",
+      "headers": {
+        "Keep-Alive": "timeout=5",
+        "Content-Length": "0",
+        "Date": "Tue, 15 Dec 2026 16:25:09 GMT",
+        "X-Powered-By": "Express",
+        "Vary": "Origin",
+        "Connection": "keep-alive"
+      },
+      "mimeType": "text/plain",
+      "charset": "",
+      "connectionReused": false,
+      "connectionId": 224,
+      "remoteIPAddress": "127.0.0.1",
+      "remotePort": 3000,
+      "fromDiskCache": false,
+      "fromServiceWorker": false,
+      "fromPrefetchCache": false,
+      "encodedDataLength": 166,
+      "timing": {
+        "requestTime": 4621.072595,
+        "proxyStart": -1,
+        "proxyEnd": -1,
+        "dnsStart": 0.698,
+        "dnsEnd": 0.712,
+        "connectStart": 0.712,
+        "connectEnd": 1.552,
+        "sslStart": -1,
+        "sslEnd": -1,
+        "workerStart": -1,
+        "workerReady": -1,
+        "workerFetchStart": -1,
+        "workerRespondWithSettled": -1,
+        "sendStart": 1.632,
+        "sendEnd": 1.745,
+        "pushStart": 0,
+        "pushEnd": 0,
+        "receiveHeadersStart": 26.25,
+        "receiveHeadersEnd": 26.455
+      },
+      "responseTime": 1797351909268.781,
+      "protocol": "http/1.1",
+      "alternateProtocolUsage": "unspecifiedReason",
+      "securityState": "secure"
+    },
+    {
+      "requestId": "9388.782",
+      "timestamp": 4621.30876,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "9388.784",
+      "timestamp": 4621.308787,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "9388.783",
+      "timestamp": 4621.308797,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "4D64654354B540E9AA4FA80D6987E3CC",
+      "timestamp": 4626.374786,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

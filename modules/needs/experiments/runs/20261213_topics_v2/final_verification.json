@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "time": "2026-12-13T01:34:25.989712",
+  "independent_model_metrics_verified": 18,
+  "review_topics": 33,
+  "evidence_rows": 18,
+  "workbook_readback": "PASS",
+  "png_files_checked": [
+    "bertopic_m25_s42_zh_distribution.png",
+    "bertopic_m8_s42_zh_distribution.png",
+    "lda_k14_s42_distribution.png",
+    "topic_comparison.png"
+  ],
+  "self_contained_interactive_html_bytes": 5064067,
+  "classification_files_unchanged": 681,
+  "protected_files_unchanged": 16,
+  "embedding_source_files_unchanged": 13,
+  "original_environment_freezes_unchanged": {
+    "venv-bert": {
+      "freeze_unchanged": true,
+      "entries": 27
+    },
+    "venv-tfidf": {
+      "freeze_unchanged": true,
+      "entries": 9
+    },
+    "topics_pip_check": {
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n"
+    }
+  },
+  "qwen_candidate_files_verified": 212,
+  "independent_test_opened": false,
+  "manual_semantic_signoff": "pending; no fabricated human review",
+  "no_D_UI_or_teammate_code_changed": true
+}

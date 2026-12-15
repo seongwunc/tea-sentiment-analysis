@@ -1,0 +1,11 @@
+{
+  "venv-bert": {
+    "unchanged": true,
+    "entries": 27
+  },
+  "venv-tfidf": {
+    "unchanged": true,
+    "entries": 9
+  },
+  "topics_pip_check": "No broken requirements found."
+}

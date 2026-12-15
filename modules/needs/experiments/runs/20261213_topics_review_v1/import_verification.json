@@ -1,0 +1,46 @@
+{
+  "status": "PASS_IMPORT_NOT_FINAL_HUMAN_SIGNOFF",
+  "source_path": "C:\\Users\\wongc\\Downloads\\主题语义与原句证据_逐条预审已填写.xlsx",
+  "source_sha256": "75b5338ad03bd009d27903b0e6772a67cac547b4770d1cc9bf9cacccd93bd377",
+  "source_bytes": 28322,
+  "source_mtime": "2026-12-13T01:44:16.556693",
+  "review_import_time": "2026-12-13T01:47:32.743095",
+  "topic_rows": 33,
+  "evidence_rows": 18,
+  "changed_cells": 84,
+  "changed_field_counts": {
+    "逐主题审阅/human_label": 33,
+    "逐主题审阅/human_comment": 33,
+    "需求原句证据/caution": 18
+  },
+  "pre_review_decisions": {
+    "同意": 17,
+    "需修改": 15,
+    "不确定": 1
+  },
+  "by_model": {
+    "bertopic_m25_s42_zh": {
+      "同意": 3
+    },
+    "bertopic_m8_s42_zh": {
+      "需修改": 9,
+      "同意": 7
+    },
+    "lda_k14_s42": {
+      "同意": 7,
+      "需修改": 6,
+      "不确定": 1
+    }
+  },
+  "explicit_AI_pending_marks_on_all33": true,
+  "final_human_signoffs_verified": 0,
+  "evidence_identity_text_unchanged": true,
+  "all_referenced_IDs_exist": true,
+  "priority_source_ids": [
+    "D0216-01",
+    "N0091"
+  ],
+  "independent_test_opened": false,
+  "models_retrained": false,
+  "original_topic_artifact_files_unchanged": 300
+}

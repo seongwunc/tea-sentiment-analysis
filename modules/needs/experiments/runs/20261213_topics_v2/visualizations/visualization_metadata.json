@@ -1,0 +1,6 @@
+{
+  "scatter_projection": "PCA2 on shared311x384 embeddings; not the 5D UMAP used for clustering",
+  "no_application_file_modified": true,
+  "html_self_contained": true,
+  "names": "assistant provisional descriptions, not manual gold"
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "gold/reviewer/date columns only; no target text",
+  "A": {
+    "file": ".local-test\\annotation\\独立测试_标注员A.xlsx",
+    "rows": 250,
+    "label_counts": {
+      "": 250
+    },
+    "blank_reviewers": 250,
+    "blank_dates": 250,
+    "reviewers": [],
+    "ready": false
+  },
+  "B": {
+    "file": ".local-test\\annotation\\独立测试_标注员B.xlsx",
+    "rows": 250,
+    "label_counts": {
+      "": 250
+    },
+    "blank_reviewers": 250,
+    "blank_dates": 250,
+    "reviewers": [],
+    "ready": false
+  },
+  "result": "BLOCKED_MISSING_HUMAN_GOLD"
+}

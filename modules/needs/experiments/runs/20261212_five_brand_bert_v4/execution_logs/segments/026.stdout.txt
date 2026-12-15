@@ -1,0 +1,2 @@
+{"seed": 2026, "epoch": 4, "train_loss": 0.042628864666288985, "train_f1": 0.9789227166276346, "dev_loss": 0.634596674173486, "dev_f1": 0.7076923076923076, "dev_macro_f1": 0.7855008301051467, "best_epoch": 4, "seconds": 31.194113699981244}
+EPOCH_EVALUATED_AND_SAVED 2026 4

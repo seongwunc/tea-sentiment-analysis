@@ -1,0 +1,34 @@
+--- needsBusinessView.ts before
++++ needsBusinessView.ts after
+@@ -63,8 +63,8 @@
+   opportunities.querySelector('.sec-desc').textContent='历史需求频次与痛点/未满足占比的相对分布，仅辅助样本内排序；不等于经过正式情感版本验证的未满足需求或新品机会。';
+   opportunities.querySelector('#opportunityChart').previousElementSibling.textContent='历史需求机会分布';
+   const nav=doc.querySelector('.nav-inner');nav.innerHTML='<span class="cap">需求洞察 / 03</span>'+[['types','01 消费者需求概览'],['brands','02 品牌需求差异'],['opportunity','03 需求机会与变化'],['trend','04 消费者证据与改进建议']].map(([id,t])=>'<a href="#'+id+'">'+t+'</a>').join('');
+-  const scopeNote=doc.createElement('p');scopeNote.className='business-muted';scopeNote.id='supplementScope';scopeNote.textContent='清理后补充证据正在加载…';
+-  const clueBox=doc.createElement('div');clueBox.className='panel wide';clueBox.innerHTML='<h3 class="panel-title">细分需求线索</h3><p class="business-muted">来自清理后需求摘录的细分发现，仅作补充线索。正式主题仍为原26类；频次不证明需求尚未满足，也不直接产生机会分数。</p><div class="business-clues" id="needClues"></div>';clueBox.prepend(scopeNote);opportunities.querySelector('.cols').appendChild(clueBox);
++  const scopeNote=doc.createElement('p');scopeNote.className='business-muted';scopeNote.id='supplementScope';scopeNote.textContent='细分需求线索已与统一来源数据核对，可查看原句及其来源信息。';
++  const clueBox=doc.createElement('div');clueBox.className='panel wide';clueBox.innerHTML='<h3 class="panel-title">细分需求线索</h3><p class="business-muted">探索语料共310段摘录、302篇来源文档，与历史400段正式原句分开统计。原26类人工主题仍为正式口径，细分线索不新增正式类别，也不证明需求尚未满足。</p><div class="business-clues" id="needClues"></div>';clueBox.prepend(scopeNote);opportunities.querySelector('.cols').appendChild(clueBox);
+   const quotePanel=byId('evidence').closest('.panel');
+   quotePanel.querySelector('.panel-title').textContent='消费者原句查询';
+   const controls=doc.createElement('div');controls.className='business-controls';controls.innerHTML='<label>证据范围<select aria-label="证据范围" id="evidenceSource"><option value="historical">历史需求摘录（400段）</option><option value="supplement">清理后补充证据（随系统顶部筛选）</option></select></label><label>正式主题<select aria-label="原句主题筛选" id="evidenceTopic"><option value="">全部主题</option></select></label><label>搜索原句或来源ID<input id="evidenceSearch" aria-label="原句搜索" type="search" placeholder="输入关键词或文档ID"></label>';
+@@ -190,7 +190,7 @@
+   let requestNo=0,lastFilters='';
+   async function loadSupplement(filters){
+     const signature=JSON.stringify(filters);if(signature===lastFilters)return;lastFilters=signature;const number=++requestNo;
+-    scopeNote.textContent='正在按系统顶部条件加载清理后补充证据…';
++    scopeNote.textContent='正在按当前全局筛选更新细分需求线索…';
+     try{
+       const response=await fetch('/api/needs/evidence',{method:'POST',headers:{'Content-Type':'application/json'},body:signature});if(!response.ok)throw Error('HTTP '+response.status);
+       const data=await response.json();if(number!==requestNo)return;
+@@ -198,9 +198,9 @@
+       supplemental=data.rows.map(r=>({id:r.sentence_id,doc:r.doc_id,brand:r.doc_primary_brand,month:r.date,topic:r.legacy_topic_label,type:r.legacy_need_type,sentence:r.raw_excerpt}));
+       const indexed=new Map(supplemental.map(r=>[r.id,r]));
+       supplementalTopics=data.topics.filter(t=>t.trial==='bertopic_m8_s42_zh'&&t.model_topic_id!=='-1').map(t=>({id:String(t.model_topic_id),key:t.model_topic_key,comment:t.human_comment,label:t.display_label,members:data.rows.filter(r=>r.topic_keys.includes(t.model_topic_key)).map(r=>indexed.get(r.sentence_id))}));
+-      scopeNote.textContent='系统顶部筛选：'+data.scope.brands.join('、')+'；'+data.scope.selected_excerpts+' 段补充摘录、'+data.scope.selected_docs+' 个来源文档。A模块权威底座 '+data.authority_docs.toLocaleString('zh-CN')+' 条文档。';
++      scopeNote.textContent='当前全局筛选（'+data.scope.brands.join('、')+'）：'+data.scope.selected_excerpts+' 段摘录、'+data.scope.selected_docs+' 篇来源文档。已与统一来源数据核对，可查看原句及来源信息。';
+       activeReaderClue=null;renderClues();page=1;repopulateTopics();renderQuotes();
+-    }catch(error){if(number!==requestNo)return;lastFilters='';supplemental=[];supplementalTopics=[];supplementalDocs.clear();scopeNote.textContent='补充证据加载失败，请刷新重试：'+error.message;scopeNote.classList.add('business-error');activeReaderClue=null;renderClues();page=1;repopulateTopics();renderQuotes();}
++    }catch(error){if(number!==requestNo)return;lastFilters='';supplemental=[];supplementalTopics=[];supplementalDocs.clear();scopeNote.textContent='细分线索加载失败，请刷新重试：'+error.message;scopeNote.classList.add('business-error');activeReaderClue=null;renderClues();page=1;repopulateTopics();renderQuotes();}
+   }
+   window.addEventListener('message',event=>{
+     if(event.source!==parent||event.origin!==location.origin||event.data?.type!=='needs-business-filters')return;

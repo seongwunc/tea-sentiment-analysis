@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-topics\\Scripts\\python.exe",
+    "-u",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_topic_experiments_zh.py",
+    "trial",
+    "--id",
+    "lda_k10_s2026"
+  ],
+  "returncode": 0,
+  "seconds": 2.9561018999957014
+}

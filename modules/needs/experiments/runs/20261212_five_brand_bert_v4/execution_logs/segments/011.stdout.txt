@@ -1,0 +1,2 @@
+{"seed": 42, "epoch": 4, "train_loss": 0.03392772767816774, "train_f1": 0.9883449883449883, "dev_loss": 0.6080739557943946, "dev_f1": 0.671875, "dev_macro_f1": 0.7609375, "best_epoch": 1, "seconds": 31.106151999993017}
+EPOCH_EVALUATED_AND_SAVED 42 4

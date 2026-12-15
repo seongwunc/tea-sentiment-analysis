@@ -1,0 +1,1 @@
+本轮仅新增20261216_needs_classification_extension目录。三种轻量类型模型已训练，26类采用待审核检索，BERT四分类数据不足跳过。完整结论REPORT.md；入口predict.py；环境environment.json；保护verification.json。未接入React/Express，未读取私有250，未修改冻结研究或全局交接文件。

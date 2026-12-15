@@ -1,0 +1,522 @@
+﻿doc_id,frontend_source,field,canonical_value,frontend_value
+c_67eab3dd000000001f029513,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_67eab3dd000000001f029513,need_fallback,date,2025-03-31,2026-11-01
+c_67eab3dd000000001f029513,need_fallback,categories,奶茶,
+c_67eab3dd000000001f029513,need_fallback,products,摇摇奶昔,
+c_68303045000000000702b08e,opinion_evidence,categories,奶茶,
+c_68303045000000000702b08e,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_68497866000000000103eb56,opinion_evidence,categories,奶茶,
+c_68915a54000000002903aeed,opinion_evidence,categories,奶茶|果茶,
+c_68edc6a2000000003902a79f,opinion_evidence,categories,奶茶,
+c_690892f0000000003902823a,need_fallback,brand_primary,一点点,喜茶
+c_690892f0000000003902823a,need_fallback,date,2025-11-03,2026-11-01
+c_690892f0000000003902823a,need_fallback,categories,奶茶,
+c_690a1fb30000000039024167,need_fallback,brand_primary,茉莉奶白,喜茶
+c_690a1fb30000000039024167,need_fallback,date,2025-11-04,2026-11-01
+c_690a1fb30000000039024167,need_fallback,categories,奶茶|果茶,
+c_692e9082000000001d01c580,opinion_evidence,categories,奶茶|纯茶,
+c_693105eb000000001602205d,opinion_evidence,categories,奶茶,
+c_6933045b00000000160238e4,opinion_evidence,categories,果茶,
+c_6933045b00000000160238e4,opinion_evidence,products,芝芝莓莓,
+c_693416c9000000001d02408b,need_fallback,date,2025-12-06,2026-11-01
+c_693416c9000000001d02408b,need_fallback,categories,奶茶,
+c_6940ce9c0000000038032dae,need_fallback,date,2025-12-16,2026-11-01
+c_6940ce9c0000000038032dae,need_fallback,categories,果茶,
+c_6940ce9c0000000038032dae,need_fallback,products,芝芝莓莓,
+c_69462f29000000000e03566a,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_69462f29000000000e03566a,need_fallback,date,2025-12-20,2026-11-01
+c_69462f29000000000e03566a,need_fallback,categories,果茶,
+c_694bd55c000000000f01b7bf,opinion_evidence,categories,奶茶|纯茶,
+c_694e0a36000000001803b630,opinion_evidence,categories,果茶,
+c_69526d70000000001600cdab,opinion_evidence,categories,奶茶|果茶,
+c_695b1ba50000000031033d11,opinion_evidence,categories,奶茶,
+c_695dfe140000000006018aa8,need_fallback,brand_primary,茉莉奶白,喜茶
+c_695dfe140000000006018aa8,need_fallback,date,2026-01-07,2026-11-01
+c_695dfe140000000006018aa8,need_fallback,categories,奶茶,
+c_6964ed7a000000000c014963,opinion_evidence,brand_primary,一点点,沪上阿姨
+c_6964ed7a000000000c014963,opinion_evidence,categories,奶茶,
+c_6964ed7a000000000c014963,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_69686c22000000000b034484,opinion_evidence,categories,奶茶,
+c_69737ce6000000000f024973,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_69737ce6000000000f024973,need_fallback,date,2026-01-23,2026-11-01
+c_69737ce6000000000f024973,need_fallback,categories,奶茶,
+c_69737ce6000000000f024973,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_69770bf2000000000800c38b,need_fallback,brand_primary,一点点,喜茶
+c_69770bf2000000000800c38b,need_fallback,date,2026-01-26,2026-11-01
+c_69770bf2000000000800c38b,need_fallback,categories,奶茶,
+c_69830d1a0000000004001ea1,opinion_evidence,categories,奶茶,
+c_69830d1a0000000004001ea1,opinion_evidence,products,可可芭蕾,
+c_698c24e8000000000f02bb1c,opinion_evidence,categories,奶茶,
+c_699296a7000000001501785d,need_fallback,date,2026-02-16,2026-11-01
+c_699296a7000000001501785d,need_fallback,categories,奶茶,
+c_699296a7000000001501785d,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_699d16b30000000004003588,opinion_evidence,categories,果茶,
+c_699d16b30000000004003588,opinion_evidence,products,棒打鲜橙,
+c_69a2ab450000000009035924,need_fallback,date,2026-02-28,2026-11-01
+c_69a2ab450000000009035924,need_fallback,categories,奶茶,
+c_69a65ebb000000000600c054,opinion_evidence,categories,果茶,
+c_69ac1b80000000001400b404,need_fallback,brand_primary,一点点,喜茶
+c_69ac1b80000000001400b404,need_fallback,date,2026-03-07,2026-11-01
+c_69ac1b80000000001400b404,need_fallback,categories,奶茶,
+c_69ac6c28000000000d03e8eb,need_fallback,date,2026-03-08,2026-11-01
+c_69ac6c28000000000d03e8eb,need_fallback,categories,奶茶,
+c_69acfdd70000000003010fca,need_fallback,date,2026-03-08,2026-11-01
+c_69acfdd70000000003010fca,need_fallback,categories,奶茶|果茶,
+c_69ad760c000000001500df80,opinion_evidence,categories,咖啡|奶茶,
+c_69b4a2a10000000019000c8f,opinion_evidence,categories,奶茶|果茶,
+c_69ba882c0000000001004a59,opinion_evidence,categories,奶茶|果茶,
+c_69c684300000000011019b9e,opinion_evidence,categories,果茶,
+c_69c684300000000011019b9e,opinion_evidence,products,蜜桃四季春,
+c_69cbf6c6000000000301276c,opinion_evidence,categories,奶茶|纯茶,
+c_69cbf6c6000000000301276c,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_69cc2c3c00000000150062a3,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_69cc2c3c00000000150062a3,need_fallback,date,2026-04-01,2026-11-01
+c_69cc2c3c00000000150062a3,need_fallback,categories,果茶,
+c_69cd0f0c000000000f029756,need_fallback,date,2026-04-01,2026-11-01
+c_69cd0f0c000000000f029756,need_fallback,categories,果茶,
+c_69d26d180000000015009b4f,opinion_evidence,categories,奶茶,
+c_69d48a74000000000c031911,need_fallback,brand_primary,茉莉奶白,喜茶
+c_69d48a74000000000c031911,need_fallback,date,2026-04-07,2026-11-01
+c_69d48a74000000000c031911,need_fallback,categories,奶茶|纯茶,
+c_69dca4d00000000035010064,need_fallback,brand_primary,茉莉奶白,喜茶
+c_69dca4d00000000035010064,need_fallback,date,2026-04-13,2026-11-01
+c_69dca4d00000000035010064,need_fallback,categories,奶茶,
+c_69dca4d00000000035010064,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_69ec4d38000000002900dc71,need_fallback,brand_primary,一点点,喜茶
+c_69ec4d38000000002900dc71,need_fallback,date,2026-04-25,2026-11-01
+c_69ec4d38000000002900dc71,need_fallback,categories,果茶,
+c_69ec4d38000000002900dc71,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_69ee0c8e0000000028009156,opinion_evidence,categories,纯茶,
+c_69f1d5e80000000027023a2f,opinion_evidence,categories,奶茶,
+c_69f511bd00000000290262ff,opinion_evidence,categories,奶茶|果茶,
+c_69f5bc8c000000002a02e703,opinion_evidence,categories,奶茶,
+c_69f9708d000000002a0248f7,opinion_evidence,categories,奶茶|果茶,
+c_69f9708d000000002a0248f7,opinion_evidence,products,冰激凌红茶|棒打鲜橙,
+c_69f9708d000000002a0248f7,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_69f9b8a5000000002701e48f,need_fallback,brand_primary,一点点,喜茶
+c_69f9b8a5000000002701e48f,need_fallback,date,2026-05-05,2026-11-01
+c_69f9b8a5000000002701e48f,need_fallback,categories,奶茶,
+c_69f9b8a5000000002701e48f,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a03ebe2000000002701f546,opinion_evidence,categories,奶茶,
+c_6a07f3040000000029024926,opinion_evidence,categories,奶茶,
+c_6a103ff3000000002901b1e4,need_fallback,brand_primary,一点点,喜茶
+c_6a103ff3000000002901b1e4,need_fallback,date,2026-05-22,2026-11-01
+c_6a103ff3000000002901b1e4,need_fallback,categories,纯茶,
+c_6a103ff3000000002901b1e4,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a1803c90000000029026b8e,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a1803c90000000029026b8e,need_fallback,date,2026-05-28,2026-11-01
+c_6a1803c90000000029026b8e,need_fallback,categories,奶茶,
+c_6a180b14000000002902ed99,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a180b14000000002902ed99,need_fallback,date,2026-05-28,2026-11-01
+c_6a180b14000000002902ed99,need_fallback,categories,奶茶,
+c_6a1abfa700000000280360a7,need_fallback,date,2026-05-30,2026-11-01
+c_6a1abfa700000000280360a7,need_fallback,categories,咖啡|奶茶|纯茶,
+c_6a1abfa700000000280360a7,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a1cfef600000000290254f3,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a1cfef600000000290254f3,need_fallback,date,2026-06-01,2026-11-01
+c_6a1cfef600000000290254f3,need_fallback,categories,奶茶,
+c_6a1f9871000000002a006916,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6a1f9871000000002a006916,need_fallback,date,2026-06-03,2026-11-01
+c_6a1f9871000000002a006916,need_fallback,categories,奶茶,
+c_6a201e600000000027022903,opinion_evidence,categories,奶茶,
+c_6a20e45c000000002900f555,need_fallback,date,2026-06-04,2026-11-01
+c_6a20e45c000000002900f555,need_fallback,categories,果茶,
+c_6a23c50f000000002803a0de,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6a23c50f000000002803a0de,need_fallback,date,2026-06-06,2026-11-01
+c_6a23c50f000000002803a0de,need_fallback,categories,奶茶,
+c_6a257b8e000000002702e0ff,need_fallback,date,2026-06-07,2026-11-01
+c_6a257b8e000000002702e0ff,need_fallback,categories,果茶,
+c_6a2c36a30000000028009a9c,opinion_evidence,categories,奶茶,
+c_6a2c36a30000000028009a9c,opinion_evidence,products,白雾红尘,
+c_6a2c36a30000000028009a9c,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6a30da6b00000000270297a9,need_fallback,date,2026-06-16,2026-11-01
+c_6a30da6b00000000270297a9,need_fallback,categories,奶茶|果茶,
+c_6a30da6b00000000270297a9,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a3deb4f000000002203ee59,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6a3deb4f000000002203ee59,need_fallback,date,2026-06-26,2026-11-01
+c_6a41ced5000000002901beed,need_fallback,brand_primary,一点点,喜茶
+c_6a41ced5000000002901beed,need_fallback,date,2026-06-29,2026-11-01
+c_6a41ced5000000002901beed,need_fallback,categories,奶茶,
+c_6a43fcff000000002b000d52,opinion_evidence,categories,果茶,
+c_6a448ad3000000002901aa27,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6a4751e300000000090177da,need_fallback,brand_primary,一点点,喜茶
+c_6a4751e300000000090177da,need_fallback,date,2026-07-03,2026-11-01
+c_6a4751e300000000090177da,need_fallback,categories,奶茶|果茶|纯茶,
+c_6a48db4100000000090140ed,opinion_evidence,categories,奶茶,
+c_6a49d8ba000000001403ae43,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6a49d8ba000000001403ae43,need_fallback,date,2026-07-05,2026-11-01
+c_6a49d8ba000000001403ae43,need_fallback,categories,奶茶,
+c_6a4a0f8a000000002b02be9c,opinion_evidence,categories,奶茶|纯茶,
+c_6a4a0f8a000000002b02be9c,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6a4b4c970000000014038400,need_fallback,brand_primary,一点点,喜茶
+c_6a4b4c970000000014038400,need_fallback,date,2026-07-06,2026-11-01
+c_6a4b4c970000000014038400,need_fallback,categories,奶茶,
+c_6a4df94f000000002b027836,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6a4df94f000000002b027836,need_fallback,date,2026-07-08,2026-11-01
+c_6a4df94f000000002b027836,need_fallback,categories,奶茶,
+c_6a522d2f000000000b03a758,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a522d2f000000000b03a758,need_fallback,date,2026-07-11,2026-11-01
+c_6a522d2f000000000b03a758,need_fallback,categories,果茶,
+c_6a538f510000000005008ff2,opinion_evidence,categories,奶茶,
+c_6a53ce31000000002b02b258,need_fallback,brand_primary,茉莉奶白,蜜雪冰城
+c_6a53ce31000000002b02b258,need_fallback,date,2026-07-13,2026-11-01
+c_6a53ce31000000002b02b258,need_fallback,categories,奶茶,
+c_6a53ce31000000002b02b258,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a572872000000002902d266,opinion_evidence,categories,果茶,
+c_6a5b5dd90000000015001483,opinion_evidence,categories,奶茶,
+c_6a6196f9000000002b027d8b,opinion_evidence,categories,奶茶,
+c_6a620fec000000002a027fb3,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a620fec000000002a027fb3,need_fallback,date,2026-07-23,2026-11-01
+c_6a620fec000000002a027fb3,need_fallback,categories,奶茶,
+c_6a620fec000000002a027fb3,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a6494bd000000002b02623a,opinion_evidence,categories,奶茶,
+c_6a6494bd000000002b02623a,opinion_evidence,products,青青糯山,
+c_6a656f390000000015008487,opinion_evidence,categories,奶茶,
+c_6a656f390000000015008487,opinion_evidence,products,青青糯山,
+c_6a68c2a700000000290366b4,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a68c2a700000000290366b4,need_fallback,date,2026-07-28,2026-11-01
+c_6a68c2a700000000290366b4,need_fallback,categories,果茶,
+c_6a68c2a700000000290366b4,need_fallback,products,蜜桃四季春,
+c_6a68c2a700000000290366b4,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a6e0b8f0000000015000975,opinion_evidence,categories,果茶,
+c_6a6e354b0000000015011bb5,need_fallback,brand_primary,一点点,喜茶
+c_6a6e354b0000000015011bb5,need_fallback,date,2026-08-02,2026-11-01
+c_6a6e354b0000000015011bb5,need_fallback,categories,奶茶|果茶|纯茶,
+c_6a6e354b0000000015011bb5,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a7024320000000009017a49,need_fallback,brand_primary,一点点,喜茶
+c_6a7024320000000009017a49,need_fallback,date,2026-08-03,2026-11-01
+c_6a7024320000000009017a49,need_fallback,categories,奶茶|果茶|纯茶,
+c_6a7201ff0000000007014dee,opinion_evidence,categories,奶茶,
+c_6a7217d90000000003017c58,opinion_evidence,categories,奶茶,
+c_6a73068b000000002b00112b,need_fallback,date,2026-08-05,2026-11-01
+c_6a73068b000000002b00112b,need_fallback,categories,奶茶,
+c_6a73068b000000002b00112b,need_fallback,products,烤黑糖波波牛乳,
+c_6a79f6a4000000001c011dd5,need_fallback,date,2026-08-11,2026-11-01
+c_6a79f6a4000000001c011dd5,need_fallback,categories,咖啡,
+c_6a79f6a4000000001c011dd5,need_fallback,products,拿铁|美式咖啡,
+c_6a79f6a4000000001c011dd5,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a7b9a87000000002a007f3d,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6a7b9a87000000002a007f3d,need_fallback,date,2026-08-12,2026-11-01
+c_6a7b9a87000000002a007f3d,need_fallback,categories,奶茶,
+c_6a7d6370000000000703aa04,opinion_evidence,categories,果茶,
+c_6a7da54d000000002b02a035,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a7da54d000000002b02a035,need_fallback,date,2026-08-13,2026-11-01
+c_6a7da54d000000002b02a035,need_fallback,categories,果茶,
+c_6a7da54d000000002b02a035,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a7da9a600000000030167f4,opinion_evidence,categories,奶茶,
+c_6a7da9a600000000030167f4,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6a856b9d000000001500dacf,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a856b9d000000001500dacf,need_fallback,date,2026-08-19,2026-11-01
+c_6a856b9d000000001500dacf,need_fallback,categories,果茶,
+c_6a856b9d000000001500dacf,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6a86483f000000001402de40,opinion_evidence,categories,奶茶|纯茶|果茶,
+c_6a86e419000000000200ec56,opinion_evidence,categories,果茶,
+c_6a87b209000000000b01f6a2,opinion_evidence,categories,奶茶,
+c_6a8a9eed000000000f02c65d,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6a8a9eed000000000f02c65d,need_fallback,date,2026-08-23,2026-11-01
+c_6a8a9eed000000000f02c65d,need_fallback,categories,果茶,
+c_6a8a9eed000000000f02c65d,need_fallback,products,蜜桃四季春,
+c_6a8d028c000000000b011c91,opinion_evidence,categories,奶茶,
+c_6a8ec55b00000000010094a3,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6a8ec55b00000000010094a3,need_fallback,date,2026-08-26,2026-11-01
+c_6a8ec55b00000000010094a3,need_fallback,categories,奶茶|果茶,
+c_6a8eeb2a000000000b0187ba,opinion_evidence,categories,奶茶,
+c_6a8eeb2a000000000b0187ba,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6a8fc94e0000000015007e99,opinion_evidence,categories,奶茶|果茶,
+c_6a9183bb000000000a026f5b,opinion_evidence,categories,果茶,
+c_6a92fd320000000015012957,opinion_evidence,categories,奶茶,
+c_6a93c57b00000000150073b0,opinion_evidence,categories,奶茶,
+c_6a96dbd8000000001500bf74,opinion_evidence,categories,纯茶,
+c_6a982eb20000000015001f11,need_fallback,brand_primary,一点点,喜茶
+c_6a982eb20000000015001f11,need_fallback,date,2026-09-02,2026-11-01
+c_6a982eb20000000015001f11,need_fallback,categories,奶茶,
+c_6a9ba6ed0000000015009ee7,opinion_evidence,categories,奶茶,
+c_6a9d7ea8000000000f02f138,opinion_evidence,categories,果茶,
+c_6a9d7ea8000000000f02f138,opinion_evidence,products,柠檬水|蜜桃四季春,
+c_6a9fa5e8000000000202a482,opinion_evidence,categories,果茶,
+c_6a9fba8e000000000a01f711,opinion_evidence,categories,奶茶,
+c_6a9fba8e000000000a01f711,opinion_evidence,products,可可芭蕾|阿华田,
+c_6aa166bb000000000a01c472,opinion_evidence,categories,奶茶,
+c_6aa25307000000000a02707e,need_fallback,brand_primary,一点点,喜茶
+c_6aa25307000000000a02707e,need_fallback,date,2026-09-10,2026-11-01
+c_6aa25307000000000a02707e,need_fallback,categories,奶茶|纯茶,
+c_6aa3e4ce000000000a01f400,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6aa3e4ce000000000a01f400,need_fallback,date,2026-09-11,2026-11-01
+c_6aa3e4ce000000000a01f400,need_fallback,categories,咖啡|奶茶|果茶,
+c_6aa51c3a000000000201317a,opinion_evidence,categories,奶茶,
+c_6aa67e23000000000b01a545,opinion_evidence,categories,果茶,
+c_6aa8e7770000000015015d1e,opinion_evidence,categories,奶茶,
+c_6aaa5531000000001403b64d,need_fallback,brand_primary,一点点,喜茶
+c_6aaa5531000000001403b64d,need_fallback,date,2026-09-16,2026-11-01
+c_6aaa5531000000001403b64d,need_fallback,categories,奶茶,
+c_6aaac83d000000000202bf47,opinion_evidence,categories,奶茶,
+c_6aab42bc000000000f02e01f,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6aab42bc000000000f02e01f,need_fallback,date,2026-09-17,2026-11-01
+c_6aab42bc000000000f02e01f,need_fallback,categories,奶茶,
+c_6aab42bc000000000f02e01f,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6aab9c27000000000b0079ab,opinion_evidence,categories,奶茶,
+c_6aadf8af000000000a026df8,need_fallback,date,2026-09-19,2026-11-01
+c_6aadf8af000000000a026df8,need_fallback,categories,奶茶,
+c_6aafa60a000000001403b226,opinion_evidence,categories,奶茶,
+c_6aafa60a000000001403b226,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6ab135ab000000000b01b66d,opinion_evidence,categories,果茶,
+c_6ab3f831000000000b00c023,opinion_evidence,categories,果茶,
+c_6ab49fa1000000001103c211,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6ab49fa1000000001103c211,need_fallback,date,2026-09-24,2026-11-01
+c_6ab4f111000000001200a3ff,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6ab4f111000000001200a3ff,need_fallback,date,2026-09-24,2026-11-01
+c_6ab4f111000000001200a3ff,need_fallback,categories,奶茶,
+c_6ab7feca0000000008031a4f,opinion_evidence,categories,奶茶,
+c_6ab7feca0000000008031a4f,opinion_evidence,products,伯牙绝弦,
+c_6ab869980000000008033636,opinion_evidence,categories,奶茶,
+c_6ab8c7e3000000000303173c,opinion_evidence,categories,奶茶|果茶,
+c_6aba05f80000000006010522,opinion_evidence,categories,奶茶,
+c_6abab50c000000001103881c,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6abab50c000000001103881c,need_fallback,date,2026-09-29,2026-11-01
+c_6abab50c000000001103881c,need_fallback,categories,果茶,
+c_6abdbd1b0000000011031502,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6abdbd1b0000000011031502,need_fallback,date,2026-10-01,2026-11-01
+c_6abdbd1b0000000011031502,need_fallback,categories,果茶,
+c_6abe1fe8000000000702bddd,opinion_evidence,categories,奶茶,
+c_6abed4fa0000000008033d84,opinion_evidence,categories,奶茶|果茶,
+c_6abf7579000000000b000926,need_fallback,brand_primary,一点点,喜茶
+c_6abf7579000000000b000926,need_fallback,date,2026-10-02,2026-11-01
+c_6abf7579000000000b000926,need_fallback,categories,奶茶|果茶,
+c_6ac0e8d600000000110328fe,opinion_evidence,categories,奶茶,
+c_6ac0fe9800000000060121b3,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6ac0fe9800000000060121b3,need_fallback,date,2026-10-03,2026-11-01
+c_6ac0fe9800000000060121b3,need_fallback,categories,奶茶|果茶,
+c_6ac0fe9800000000060121b3,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ac45f97000000000801fffc,opinion_evidence,categories,果茶,
+c_6ac46b1b000000000502a052,opinion_evidence,categories,果茶,
+c_6ac5ef360000000008024510,opinion_evidence,categories,果茶,
+c_6ac8e6ab000000000d024fdf,opinion_evidence,categories,奶茶,
+c_6ac8e6ab000000000d024fdf,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6acb5ac6000000001200838e,need_fallback,date,2026-10-11,2026-11-01
+c_6acb5ac6000000001200838e,need_fallback,categories,奶茶,
+c_6acc83c5000000000d024734,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6acc83c5000000000d024734,need_fallback,date,2026-10-12,2026-11-01
+c_6acc83c5000000000d024734,need_fallback,categories,奶茶,
+c_6acc8616000000000b00102e,opinion_evidence,categories,奶茶|果茶|纯茶,
+c_6accc10f000000000b034e38,opinion_evidence,categories,果茶,
+c_6accf8b6000000000b00e0e6,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6accf8b6000000000b00e0e6,need_fallback,date,2026-10-12,2026-11-01
+c_6accf8b6000000000b00e0e6,need_fallback,categories,奶茶,
+c_6accf8b6000000000b00e0e6,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6acdf2340000000003031acb,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6acdf2340000000003031acb,need_fallback,date,2026-10-13,2026-11-01
+c_6acdf2340000000003031acb,need_fallback,categories,奶茶,
+c_6ace32de0000000008011511,opinion_evidence,categories,咖啡,
+c_6ace32de0000000008011511,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6ace4128000000000702dedd,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6ace4128000000000702dedd,need_fallback,date,2026-10-13,2026-11-01
+c_6ace4128000000000702dedd,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ace79fe0000000007011fe2,opinion_evidence,categories,奶茶,
+c_6acec2290000000008032392,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6acec2290000000008032392,need_fallback,date,2026-10-14,2026-11-01
+c_6acec2290000000008032392,need_fallback,categories,果茶|奶茶|咖啡,
+c_6acf6b4e000000000801eebe,opinion_evidence,categories,奶茶,
+c_6ad0cc38000000001103d76a,opinion_evidence,categories,奶茶,
+c_6ad21d44000000001103bacf,opinion_evidence,categories,果茶|奶茶|咖啡,
+c_6ad463b300000000060104dc,opinion_evidence,categories,奶茶|果茶,
+c_6ad46bb4000000000502a55f,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6ad46bb4000000000502a55f,need_fallback,date,2026-10-18,2026-11-01
+c_6ad46bb4000000000502a55f,need_fallback,categories,咖啡,
+c_6ad46bb4000000000502a55f,need_fallback,products,拿铁,
+c_6ad4ba28000000001103c4e1,opinion_evidence,categories,纯茶,
+c_6ad4c4480000000011036ac0,opinion_evidence,categories,奶茶,
+c_6ad65679000000001303d462,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6ad65679000000001303d462,need_fallback,date,2026-10-20,2026-11-01
+c_6ad65679000000001303d462,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ad702af000000000b01ca03,opinion_evidence,categories,纯茶,
+c_6ad71755000000001203ea6f,opinion_evidence,categories,奶茶|纯茶,
+c_6ad9242100000000010082f6,opinion_evidence,categories,奶茶,
+c_6adbd5d8000000000200d0c4,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6adbd5d8000000000200d0c4,need_fallback,date,2026-10-24,2026-11-01
+c_6adbd5d8000000000200d0c4,need_fallback,categories,奶茶,
+c_6adbd5d8000000000200d0c4,need_fallback,products,桂馥兰香,
+c_6adbd5d8000000000200d0c4,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ade3176000000000f02d72c,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6ade3176000000000f02d72c,need_fallback,date,2026-10-26,2026-11-01
+c_6ade3176000000000f02d72c,need_fallback,categories,奶茶,
+c_6ade3176000000000f02d72c,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ae01b86000000000f032fcc,need_fallback,date,2026-10-27,2026-11-01
+c_6ae01b86000000000f032fcc,need_fallback,categories,纯茶,
+c_6ae0559300000000120363d9,opinion_evidence,categories,奶茶|果茶,
+c_6ae24d9f000000001303cc31,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6ae24d9f000000001303cc31,need_fallback,date,2026-10-29,2026-11-01
+c_6ae24d9f000000001303cc31,need_fallback,categories,果茶,
+c_6ae24d9f000000001303cc31,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ae2bf9a0000000012027764,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6ae2bf9a0000000012027764,need_fallback,date,2026-10-29,2026-11-01
+c_6ae2bf9a0000000012027764,need_fallback,categories,奶茶,
+c_6ae303ea000000000a01e645,opinion_evidence,categories,果茶,
+c_6ae312b10000000002012e37,need_fallback,brand_primary,一点点,喜茶
+c_6ae312b10000000002012e37,need_fallback,date,2026-10-29,2026-11-01
+c_6ae312b10000000002012e37,need_fallback,categories,奶茶|果茶,
+c_6ae353f70000000013004759,need_fallback,brand_primary,一点点,喜茶
+c_6ae353f70000000013004759,need_fallback,date,2026-10-29,2026-11-01
+c_6ae353f70000000013004759,need_fallback,categories,奶茶|果茶,
+c_6ae353f70000000013004759,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6ae403c1000000001300c4c5,opinion_evidence,categories,奶茶,
+c_6ae53cca0000000013017754,need_fallback,brand_primary,一点点,喜茶
+c_6ae53cca0000000013017754,need_fallback,date,2026-10-31,2026-11-01
+c_6ae53cca0000000013017754,need_fallback,categories,奶茶,
+c_6ae53cca0000000013017754,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6aeaf7170000000013009e6f,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6aeaf7170000000013009e6f,need_fallback,date,2026-11-04,2026-11-01
+c_6aeaf7170000000013009e6f,need_fallback,categories,咖啡,
+c_6aeaf7170000000013009e6f,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6aec335e00000000120396e7,opinion_evidence,categories,奶茶,
+c_6aec398d0000000014003088,opinion_evidence,categories,奶茶,
+c_6aec6ea5000000001300a62d,opinion_evidence,categories,奶茶,
+c_6aed274f000000000100a972,opinion_evidence,categories,果茶,
+c_6aedb8cd000000000b01cbaa,opinion_evidence,categories,奶茶,
+c_6aeee438000000000200fc99,need_fallback,date,2026-11-07,2026-11-01
+c_6aeee438000000000200fc99,need_fallback,categories,奶茶|果茶,
+c_6aeee438000000000200fc99,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6aefe97d000000000f033ae5,need_fallback,brand_primary,一点点,喜茶
+c_6aefe97d000000000f033ae5,need_fallback,date,2026-11-08,2026-11-01
+c_6aefe97d000000000f033ae5,need_fallback,categories,纯茶,
+c_6aefe97d000000000f033ae5,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6af18033000000000a01e20f,opinion_evidence,categories,奶茶,
+c_6af2928d000000000b01ffdd,need_fallback,brand_primary,一点点,喜茶
+c_6af2928d000000000b01ffdd,need_fallback,date,2026-11-10,2026-11-01
+c_6af2928d000000000b01ffdd,need_fallback,categories,奶茶|果茶,
+c_6af2928d000000000b01ffdd,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6af29dde000000001301723d,opinion_evidence,categories,奶茶,
+c_6af29dde000000001301723d,opinion_evidence,products,青青糯山,
+c_6af2b56f000000000b016ea6,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6af2b56f000000000b016ea6,need_fallback,date,2026-11-10,2026-11-01
+c_6af2b56f000000000b016ea6,need_fallback,categories,纯茶,
+c_6af2b56f000000000b016ea6,need_fallback,products,玫瑰普洱,
+c_6af2b91200000000130164ca,opinion_evidence,categories,奶茶,
+c_6af2ba99000000000b01bee7,opinion_evidence,categories,奶茶|果茶,
+c_6af468a3000000000100b450,need_fallback,date,2026-11-11,2026-11-01
+c_6af468a3000000000100b450,need_fallback,categories,奶茶,
+c_6af468a3000000000100b450,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6af4a036000000000a023f75,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6af4a036000000000a023f75,need_fallback,date,2026-11-12,2026-11-01
+c_6af4a036000000000a023f75,need_fallback,categories,奶茶,
+c_6af56037000000000b0138d6,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6af56037000000000b0138d6,need_fallback,date,2026-11-12,2026-11-01
+c_6af56037000000000b0138d6,need_fallback,categories,咖啡|奶茶,
+c_6af56ece000000001d0096e9,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6af56ece000000001d0096e9,need_fallback,date,2026-11-12,2026-11-01
+c_6af56ece000000001d0096e9,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6af58e48000000000b01f359,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6af58e48000000000b01f359,need_fallback,date,2026-11-12,2026-11-01
+c_6af58e48000000000b01f359,need_fallback,categories,奶茶,
+c_6af5d1d90000000002012742,opinion_evidence,categories,奶茶,
+c_6af6c35a000000002d010269,opinion_evidence,categories,奶茶,
+c_6af6d606000000003101ceb6,need_fallback,date,2026-11-13,2026-11-01
+c_6af6d606000000003101ceb6,need_fallback,categories,果茶,
+c_6af705c5000000002f037f81,need_fallback,date,2026-11-13,2026-11-01
+c_6af705c5000000002f037f81,need_fallback,categories,纯茶,
+c_6af705c5000000002f037f81,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6af70ff8000000002f028d98,opinion_evidence,categories,奶茶,
+c_6af81ddc000000003101fd75,opinion_evidence,categories,奶茶,
+c_6af85675000000002d014999,opinion_evidence,categories,奶茶,
+c_6af85bef000000002f031a8c,opinion_evidence,categories,奶茶|纯茶,
+c_6af85cc2000000002d0148f5,opinion_evidence,categories,奶茶,
+c_6af8710c000000002d01b2b0,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6af8710c000000002d01b2b0,need_fallback,date,2026-11-14,2026-11-01
+c_6af8710c000000002d01b2b0,need_fallback,categories,奶茶,
+c_6af92b4c000000002d016ea4,need_fallback,date,2026-11-15,2026-11-01
+c_6af92b4c000000002d016ea4,need_fallback,categories,奶茶,
+c_6af99b31000000002f0298c5,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6af99b31000000002f0298c5,need_fallback,date,2026-11-15,2026-11-01
+c_6af99b31000000002f0298c5,need_fallback,categories,奶茶,
+c_6af99b31000000002f0298c5,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6afa5924000000002d023b02,need_fallback,date,2026-11-16,2026-11-01
+c_6afa5924000000002d023b02,need_fallback,categories,奶茶|果茶,
+c_6afb082e000000003100934c,need_fallback,date,2026-11-16,2026-11-01
+c_6afb082e000000003100934c,need_fallback,categories,奶茶,
+c_6afc112e000000002d0132da,need_fallback,brand_primary,一点点,喜茶
+c_6afc112e000000002d0132da,need_fallback,date,2026-11-17,2026-11-01
+c_6afc112e000000002d0132da,need_fallback,categories,奶茶,
+c_6afc112e000000002d0132da,need_fallback,text_clean,[full text omitted],[reconstructed text differs]
+c_6afc1a570000000031026762,need_fallback,brand_primary,蜜雪冰城,喜茶
+c_6afc1a570000000031026762,need_fallback,date,2026-11-17,2026-11-01
+c_6afc1a570000000031026762,need_fallback,categories,奶茶,
+c_6afd2aae000000002f033047,opinion_evidence,categories,奶茶|果茶,
+c_6afd69a6000000002d021756,need_fallback,brand_primary,霸王茶姬,喜茶
+c_6afd69a6000000002d021756,need_fallback,date,2026-11-18,2026-11-01
+c_6afd69a6000000002d021756,need_fallback,categories,奶茶,
+c_6afd6e8f0000000031018f19,opinion_evidence,text_clean,[full text omitted],[reconstructed text differs]
+c_6afd8af7000000002f02bf22,need_fallback,date,2026-11-18,2026-11-01
+c_6afd8af7000000002f02bf22,need_fallback,categories,咖啡|奶茶|纯茶,
+c_6b006a12000000003100474e,need_fallback,brand_primary,茉莉奶白,喜茶
+c_6b006a12000000003100474e,need_fallback,date,2026-11-20,2026-11-01
+c_6b006a12000000003100474e,need_fallback,categories,奶茶,
+n_6839bddf000000002002b5e4,raw_note,categories,果茶,奶茶|果茶|纯茶
+n_6888dac000000000250154ca,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_68fba0b40000000005003f5b,raw_note,categories,奶茶,奶茶|纯茶|果茶
+n_68fba0b40000000005003f5b,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_693130f3000000000d0367e9,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_69342d4a000000001e00f65d,raw_note,categories,果茶,果茶|奶茶
+n_69447fcd000000001e03b5db,raw_note,categories,果茶,奶茶|果茶|纯茶
+n_69a800f00000000028023fc9,raw_note,categories,果茶,果茶|奶茶
+n_69cb7767000000001a02e53a,raw_note,categories,奶茶|果茶,奶茶
+n_69e47b9a0000000020038c05,raw_note,categories,果茶,果茶|纯茶
+n_69e47b9a0000000020038c05,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_69e895ea000000001a026274,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a2a6b300000000022014554,raw_note,categories,奶茶|纯茶,纯茶|奶茶|咖啡
+n_6a2f9def0000000021020dee,raw_note,categories,咖啡|奶茶|果茶,果茶|奶茶|咖啡
+n_6a2f9def0000000021020dee,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a3fe15b000000000f01d079,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a4b39f00000000017029b7d,raw_note,categories,纯茶,果茶|纯茶
+n_6a4b39f00000000017029b7d,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a507a8b000000002200bf05,raw_note,categories,果茶,果茶|奶茶
+n_6a51c309000000002103ecdf,raw_note,categories,奶茶,奶茶|咖啡
+n_6a5399ad000000000702676c,raw_note,categories,咖啡|果茶,奶茶|咖啡|果茶|纯茶
+n_6a5399ad000000000702676c,raw_note,products,拿铁|柠檬水|美式咖啡,拿铁|柠檬水
+n_6a5399ad000000000702676c,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a5695af00000000070226e5,raw_note,categories,奶茶,奶茶|纯茶|咖啡
+n_6a5870bc000000000f011ae9,raw_note,categories,奶茶|果茶,纯茶|奶茶|果茶
+n_6a5870bc000000000f011ae9,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a591614000000001b01ca0c,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a6011a2000000000301ddd2,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a7f31760000000028031056,raw_note,categories,果茶,果茶|奶茶
+n_6a7f31760000000028031056,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a858b3e0000000032022b91,raw_note,categories,奶茶|果茶|纯茶,果茶|纯茶|奶茶
+n_6a858b3e0000000032022b91,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a8aab2a000000002802797b,raw_note,categories,奶茶,奶茶|纯茶
+n_6a8aab2a000000002802797b,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a9c1e72000000000b0004f3,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6a9d3336000000000b03581e,raw_note,categories,果茶,果茶|奶茶
+n_6aa66ac2000000002802eae3,raw_note,categories,奶茶|纯茶,纯茶|奶茶
+n_6aa66ac2000000002802eae3,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6ab39757000000001303d48d,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6abca97c000000001b01d235,raw_note,categories,奶茶,纯茶|奶茶|咖啡
+n_6abca97c000000001b01d235,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6ac94f42000000001303d520,raw_note,categories,奶茶|咖啡,奶茶|纯茶|咖啡
+n_6ac94f42000000001303d520,raw_note,products,波霸奶茶|美式咖啡,波霸奶茶
+n_6acf7fd80000000015016191,raw_note,categories,奶茶,
+n_6adf2af4000000001802a02d,raw_note,categories,奶茶|果茶,果茶|奶茶
+n_6ae2a6d1000000003303cb98,raw_note,categories,奶茶,纯茶|奶茶
+n_6ae9b5050000000003008bb2,raw_note,categories,奶茶|果茶,果茶|奶茶
+n_6aed5afd000000002b039cd7,raw_note,categories,奶茶,纯茶|奶茶
+n_6aed5afd000000002b039cd7,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6aed6017000000002a01b256,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6aed9e5e000000000b03331d,raw_note,categories,奶茶|纯茶,纯茶|奶茶|咖啡
+n_6af41140000000002a01efe0,raw_note,categories,奶茶,奶茶|纯茶|果茶
+n_6af41140000000002a01efe0,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6af6b510000000002b02a479,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6af84b25000000002a02b52d,raw_note,products,生打椰椰,
+n_6af84b25000000002a02b52d,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6afa3b36000000002203b869,raw_note,categories,奶茶|果茶|纯茶,奶茶|果茶
+n_6afa76f0000000002b02a729,raw_note,categories,奶茶,果茶|奶茶
+n_6afa76f0000000002b02a729,raw_note,products,生打椰椰,
+n_6afa76f0000000002b02a729,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6afbe766000000002b02abea,raw_note,categories,奶茶,奶茶|果茶
+n_6afbe766000000002b02abea,raw_note,products,生打椰椰,
+n_6afc36a7000000002b033730,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6afc55a8000000002a012678,raw_note,categories,果茶,
+n_6afd1910000000002a02fb1c,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6afe19da000000002b01c54b,raw_note,categories,果茶|奶茶,果茶|奶茶|纯茶
+n_6afe19da000000002b01c54b,raw_note,text_clean,[full text omitted],[reconstructed text differs]
+n_6afe9543000000002b01b739,raw_note,categories,果茶|咖啡,咖啡|果茶
+n_6afe9543000000002b01b739,raw_note,products,棒打鲜橙|美式咖啡,棒打鲜橙
+n_6afea9af000000001603e574,raw_note,categories,奶茶,纯茶|奶茶
+n_6afea9af000000001603e574,raw_note,text_clean,[full text omitted],[reconstructed text differs]

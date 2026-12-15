@@ -1,0 +1,24 @@
+{
+  "review_provenance": "AI assistant qualitative source reading; human decision fields blank",
+  "corpus_version": "topics_v3",
+  "new_review_count": 30,
+  "prior_v2_reviews": 33,
+  "by_trial": {
+    "lda_k10_s42": {
+      "混杂": 8,
+      "部分明确": 2
+    },
+    "bertopic_m25_s42_zh": {
+      "部分明确": 1,
+      "混杂": 3
+    },
+    "bertopic_m8_s42_zh": {
+      "部分明确": 5,
+      "较明确": 5,
+      "混杂": 6
+    }
+  },
+  "not_human_accuracy": true,
+  "user_approved_corpus_patches": 2,
+  "evidence_quotes_retained": 18
+}

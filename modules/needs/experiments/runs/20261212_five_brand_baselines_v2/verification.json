@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "same204_ids_text_gold_order": true,
+  "train_only_vocabulary_idf_verified": true,
+  "dev_exclusive_features_in_vocabulary": 0,
+  "metrics_match_sklearn": true,
+  "all12_models_converged": true,
+  "environment_packages_unchanged": true,
+  "prior_files_unchanged": 510,
+  "independent_test_opened": false,
+  "fresh_model_used_not_old_task_checkpoint": true
+}

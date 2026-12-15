@@ -1,0 +1,16 @@
+{
+  "status": "AUDIT_COMPLETE_NO_RETRAINING",
+  "time": "2026-12-13T01:55:56.370869",
+  "original_labels_changed": false,
+  "scope_status": "任务范围待人工确认",
+  "formal_v3_created": false,
+  "independent_test_content_read": false,
+  "frozen_topics_files_unchanged": 300,
+  "classification_frozen_files_unchanged": 681,
+  "protected_files_unchanged": 16,
+  "human_decisions_pending": [
+    "D0216_scope",
+    "N0091_source_boundary_repair",
+    "future_v3_execution"
+  ]
+}

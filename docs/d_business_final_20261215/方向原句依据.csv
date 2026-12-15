@@ -1,0 +1,35 @@
+﻿direction_key,review_topic_id,sentence_id,doc_id,raw_excerpt,review_source,frozen_assignment_matches,formal_mapping_shown
+sweet-after-adjustment,13,D0143-01,n_6ab39757000000001303d48d,美中不足就是太甜了🌝虽然做了心理准备 也调糖了，但是依旧好甜哦,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-after-adjustment,13,D0161-01,c_6ac8e6ab000000000d024fdf,鲜牛乳实在是太甜了,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-after-adjustment,13,D0232-01,c_6aedb8cd000000000b01cbaa,我也感觉挺好喝 点了五分甜 太甜了 下次试试三分甜,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-after-adjustment,13,D0266-01,n_6afc36a7000000002b033730,但是仍然甜的齁嗓子,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-after-adjustment,13,D0014-01,n_6a591614000000001b01ca0c,[种草R]葡萄巴斯克：跟着其他两款一起吃，就显得有点太甜了,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-opposites,3,D0170-01,c_693105eb000000001602205d,我买了 难喝[哭惹R]我看说很甜我点的三分糖 跟白水一样[哭惹R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-opposites,3,D0187-01,c_6a43fcff000000002b000d52,现在网上你敢说蜜雪不好就会被围攻[微笑R]我就是说了句齁甜被指点无糖，但是无糖就是难喝，三分糖就是齁甜[捂脸R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-opposites,3,D0378-01,n_6a4dcd77000000001503f37d,）降低了，我一般都点七分糖，但最近七分糖对我来讲好像普遍变得有点太甜了,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-opposites,3,D0434-01,c_690a1fb30000000039024167,我七分糖咋没味道[呃R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+sweet-opposites,3,D0235-01,c_69a65ebb000000000600c054,我倒是觉得新的好喝，原来的太甜了，每次我都得点不额外加糖[呃R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+old-products,2,D0096-01,c_69cd0f0c000000000f029756,三年前上过一次，之后再也没回归过,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+old-products,2,D0308-01,c_6a8ec55b00000000010094a3,宝贝你看看标签上日期 7月初的 已经下架了哈哈 一起静待回归吧[扯脸H],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+old-products,2,D0333-01,c_6af4a036000000000a023f75,晴山栖谷到底什么时候回归[哭惹R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+old-products,2,D0416-01,c_6acdf2340000000003031acb,啥时候回归,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+old-products,2,D0535-01,c_6ae353f70000000013004759,焦糖什么时候回归,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+texture,6,D0135-01,n_6a9d3336000000000b03581e,全是碎沫，喝到嘴里就像，手打豆浆最后那一杯混着豆渣的那种口感，喇嗓子，不好喝,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+texture,6,D0213-01,c_6aeaf7170000000013009e6f,主要是麻薯口感特别渣,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+texture,6,D0262-01,n_6aed9e5e000000000b03331d,喝一口，塑料红提味，涩，油脂感，糊嘴,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+texture,6,D0366-补01,n_6a858b3e0000000032022b91,下层喝起来絮状物很多，很影响口感,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+ice-execution,8,D0160-01,c_6af99b31000000002f0298c5,➕1 少冰还是很多冰，谁要在木薯桃胶里吃出冰块啊，能不能去冰啊[笑哭R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+ice-execution,8,D0363-01,n_6ae9b5050000000003008bb2,以及每次的少冰都是正常冰吧 这个冰块可以装一杯小料了,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+odor,12,D0149-01,n_6afefc0e000000002203b226,看见新品想着买来尝尝结果一股怪味，感觉臭臭的[哭惹R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+odor,12,D0156-01,c_6a86e419000000000200ec56,一股怪味，我也来搜了，好难喝,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+odor,12,D0175-01,c_6af8710c000000002d01b2b0,他家的芋泥真的很臭，去年我就发现了，今年我以为改进了结果还是臭，我就搜搜难道没人吐槽这个所以不改进吗,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+odor,12,D0258-01,n_6a51c309000000002103ecdf,听说评价很极端，觉得好喝的人说特别好喝，不好喝的人说特别难喝，于是特地尝尝，想知道自己是哪派，结果是，说不上难喝也还行，但是味道有点奇怪，重点来了，喝完嘴里哈气特别恶心，口气是衣服呕搜了一般的酸臭味，我避雷了，第一次即是最后一次喝#霸王茶姬青青糯山[话题]#,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+odor,12,D0383-01,n_678cb8ab00000000190318ef,巨无敌难喝有一股脚臭味[扶墙R][扶墙R][扶墙R][扶墙R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+value,0,D0032-01,c_6afa5924000000002d023b02,喜茶最近感觉券都很少了，之前好多团购直播啥的，现在有也就是打九折，便宜一两块，感觉销售策略重心转移到别处了，是主要搞联名了吗,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+value,0,D0034-01,c_69ac6c28000000000d03e8eb,27块太贵了 我感觉也没网上说的那么好喝,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+evening,7,D0458-01,c_6a7b9a87000000002a007f3d,九点喝的，一黑夜睡不着，我不知道和他有没有关系[捂脸R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+evening,7,D0485-01,n_6ac94f42000000001303d520,只因昨晚九点多，极其难得一次想喝奶茶，破天荒点了杯一点点的波霸奶绿加茶冻，现在凌晨四点半还没睡着，压根没睡意，又熬穿了，眼光光等天光[捂脸R]催眠都不好使了,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+evening,7,D0492-补01,n_68fba0b40000000005003f5b,除了让人有点睡不着没别的缺点,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+evening,7,N0017,c_69ad760c000000001500df80,第一次喝这个就失眠了,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+evening,7,N0043,c_6afd69a6000000002d021756,下午四点喝 心慌手抖失眠到凌晨两点后 我就再也不敢喝了[捂脸R],modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false
+spoon-single,8,D0382-补01,n_6a5870bc000000000f011ae9,冰淇淋还没有配勺子，对于喜欢先吃冰淇淋的只能用吸管挑起来吃。,modules/needs/integration/20261214_review_confirmed_v3/data/topic_review_confirmed_v3.csv,True,false

@@ -1,0 +1,138 @@
+{
+  "data_version": "five_brand_v2",
+  "data_audit_passed_for_current_scope": true,
+  "scope": "five-source-brand development data only; not independent test",
+  "input_rows": 866,
+  "usable_rows": 805,
+  "train_rows": 601,
+  "dev_rows": 204,
+  "excluded_rows": 61,
+  "labels_usable": {
+    "0": 520,
+    "1": 285
+  },
+  "exclusion_reason_counts": {
+    "uncertain_not_binary_gold": 60,
+    "requires_resegmentation_and_human_review": 1
+  },
+  "duplicate_pairs": 0,
+  "binary_conflict_pairs": 0,
+  "largest_groups": [
+    {
+      "group_id": "67ca93220000000029008fce",
+      "included": 259,
+      "excluded": 21,
+      "split": "train",
+      "positive": 79,
+      "negative": 180,
+      "note_count": 106,
+      "doc_count": 201
+    },
+    {
+      "group_id": "6a0db860000000003700d53c",
+      "included": 18,
+      "excluded": 3,
+      "split": "dev",
+      "positive": 13,
+      "negative": 5,
+      "note_count": 1,
+      "doc_count": 1
+    },
+    {
+      "group_id": "6abe0a0f000000001501586f",
+      "included": 17,
+      "excluded": 0,
+      "split": "dev",
+      "positive": 0,
+      "negative": 17,
+      "note_count": 1,
+      "doc_count": 1
+    },
+    {
+      "group_id": "6a1bb19b00000000070294fe",
+      "included": 8,
+      "excluded": 0,
+      "split": "dev",
+      "positive": 2,
+      "negative": 6,
+      "note_count": 1,
+      "doc_count": 4
+    },
+    {
+      "group_id": "6ad1a4810000000018016eae",
+      "included": 5,
+      "excluded": 0,
+      "split": "dev",
+      "positive": 3,
+      "negative": 2,
+      "note_count": 1,
+      "doc_count": 4
+    },
+    {
+      "group_id": "6af6ccf3000000002601259b",
+      "included": 5,
+      "excluded": 0,
+      "split": "dev",
+      "positive": 0,
+      "negative": 5,
+      "note_count": 1,
+      "doc_count": 1
+    },
+    {
+      "group_id": "6af91c9a000000002b01cb3e",
+      "included": 5,
+      "excluded": 0,
+      "split": "dev",
+      "positive": 1,
+      "negative": 4,
+      "note_count": 1,
+      "doc_count": 1
+    },
+    {
+      "group_id": "6afeb5060000000009021eaf",
+      "included": 5,
+      "excluded": 1,
+      "split": "dev",
+      "positive": 2,
+      "negative": 3,
+      "note_count": 1,
+      "doc_count": 1
+    },
+    {
+      "group_id": "6a6366a50000000011015fd7",
+      "included": 4,
+      "excluded": 0,
+      "split": "dev",
+      "positive": 0,
+      "negative": 4,
+      "note_count": 1,
+      "doc_count": 2
+    },
+    {
+      "group_id": "6a8e3e98000000000303e74b",
+      "included": 4,
+      "excluded": 1,
+      "split": "dev",
+      "positive": 0,
+      "negative": 4,
+      "note_count": 1,
+      "doc_count": 3
+    }
+  ],
+  "cross_split_overlap_counts": {
+    "sentence_id": 0,
+    "doc_id": 0,
+    "note_id": 0,
+    "group_id": 0,
+    "experiment_group_id": 0,
+    "normalized_target_text": 0
+  },
+  "reserved_test_group_overlap": 0,
+  "independent_test_content_opened": false,
+  "conservative_groups_split": 0,
+  "previous_dev_rows_moved_to_train": 54,
+  "no_model_results_used_for_split": true,
+  "models_trained": false,
+  "UI_modified": false,
+  "historical_experiment_files_verified": 449
+}

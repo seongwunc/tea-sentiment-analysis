@@ -1,0 +1,95 @@
+{
+  "scope": "functional tests only; synthetic examples are not consumer data or accuracy evaluation",
+  "checks": [
+    {
+      "name": "resource_failure_missing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resource_failure_sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resource_failure_omitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resource_failure_bert_missing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "missing_metadata_not_inferred",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cli_refuses_overwrite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outside_output_rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "private_test_input_rejected_without_access",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "retry_keeps_good_rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "possible_unknown_not_forced",
+      "passed": true,
+      "detail": {
+        "binary": 0,
+        "candidate": null,
+        "unknown": null
+      }
+    },
+    {
+      "name": "minority_case_executed_no_quality_claim",
+      "passed": true,
+      "detail": {
+        "binary": 0,
+        "type": null
+      }
+    },
+    {
+      "name": "optional_type_baselines_load",
+      "passed": true,
+      "detail": {
+        "type_svm": {
+          "loaded": true,
+          "classes": [
+            "建议",
+            "期望",
+            "未满足",
+            "痛点"
+          ]
+        },
+        "type_embedding_lr": {
+          "loaded": true,
+          "classes": [
+            "建议",
+            "期望",
+            "未满足",
+            "痛点"
+          ]
+        }
+      }
+    }
+  ],
+  "passed": 12,
+  "failed": 0,
+  "phase": "edge",
+  "lda_bertopic": "Not used by default pipeline; prior transform checks referenced in parent verification.json, not rerun in stage1."
+}

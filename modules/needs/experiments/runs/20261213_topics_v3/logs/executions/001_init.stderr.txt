@@ -1,0 +1,20 @@
+C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\wongc\AppData\Local\Temp\jieba.cache
+Loading model cost 0.648 seconds.
+Prefix dict has been built successfully.
+Traceback (most recent call last):
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topics_v3.py", line 143, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topics_v3.py", line 140, in main
+    if a.action=='init':init()
+                        ~~~~^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topics_v3.py", line 32, in init
+    initialize(Path(__file__))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\prepare_topics_v3.py", line 92, in initialize
+    for p in [runner,Path(__file__),BASE/'prepare_annotation.py']:shutil.copy2(p,RUN/'code'/p.name)
+                                    ^^^^
+NameError: name 'BASE' is not defined

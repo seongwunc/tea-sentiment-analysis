@@ -1,0 +1,112 @@
+--- before/needsChartsView.ts
++++ after/needsChartsView.ts
+@@ -19,6 +19,16 @@
+ .heat-scale{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--muted);margin:12px 0}.heat-scale i{width:20px;height:10px;display:inline-block;border-radius:2px}.heat-detail{font-size:13px;line-height:1.85;background:var(--mint);padding:12px 16px;margin:12px 0;border-radius:5px}.heat-detail:empty{display:none}
+ .chart-dialog{max-width:min(620px,calc(100vw - 32px));width:100%;max-height:80vh;overflow:auto;margin:auto;padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:14px/1.9 system-ui,sans-serif}.chart-dialog::backdrop{background:rgba(20,40,30,.35)}.chart-dialog h3{font-size:18px;margin:0 0 12px}.chart-dialog p{margin:10px 0}.chart-dialog button{float:right;background:var(--mint);border:1px solid var(--line);color:#2f6b4f;padding:5px 12px;border-radius:4px;cursor:pointer}
+ @media(max-width:700px){:is(#types,#brands) .panel,#opportunity .chart-refine-panel{padding:14px}#heatmap .hm-t{min-width:600px}}
++
++/* Brand-first business reading; existing statistical charts remain available on demand. */
++.brand-reading{grid-column:1/-1;min-width:0}.brand-reading h3{margin-top:0}.brand-reading .brand-lead{font-size:17px;line-height:1.8;margin:4px 0 16px;color:var(--ink)}
++.brand-overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.brand-overview-card,.brand-need-card{padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:0}
++.brand-overview-card h4,.brand-need-card h4{margin:0 0 10px;font-size:19px;color:#2f6b4f}.brand-overview-card p,.brand-need-card p{font-size:14px;line-height:1.85;margin:8px 0}.brand-need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
++.brand-reading blockquote{margin:14px 0;padding:12px 14px;border-left:3px solid #2f6b4f;background:var(--mint);font-size:14px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere;max-height:185px;overflow:auto}.brand-reading small{display:block;font-size:12px;color:var(--muted);line-height:1.8;overflow-wrap:anywhere}
++.brand-topic-list{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.brand-topic-list span{background:var(--mint);border:1px solid var(--line);padding:4px 8px;border-radius:4px;font-size:12px}
++.brand-need-card .comparison{padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.brand-reading button{font:600 13px/1.6 system-ui,sans-serif;color:#2f6b4f;background:var(--mint);border:1px solid var(--line);border-radius:5px;padding:8px 12px;cursor:pointer}.brand-reading button:focus-visible{outline:2px solid #a07828;outline-offset:3px}
++.brand-validation{padding-top:10px;margin-top:12px;border-top:1px solid var(--line)}.brand-auxiliary{grid-column:1/-1;min-width:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:14px 18px}.brand-auxiliary>summary{cursor:pointer;color:#2f6b4f;font-size:14px;font-weight:600;line-height:1.8}.brand-auxiliary[open]>summary{margin-bottom:16px}.brand-auxiliary>.cols{margin-top:12px}.brand-auxiliary>.panel{margin-top:16px}.brand-auxiliary .panel{min-width:0}.brand-reading .business-muted{font-size:12px}
++@media(max-width:1200px){.brand-need-grid{grid-template-columns:1fr}.brand-reading blockquote{max-height:145px}}@media(max-width:760px){.brand-overview-grid{grid-template-columns:1fr}.brand-overview-card,.brand-need-card{padding:16px}}
+ `;
+ export const NEEDS_CHARTS_JS = String.raw`
+ (function(){
+@@ -30,9 +40,9 @@
+  const legend=scatterPanel.querySelector('.legend');legend.textContent='占比基于当前样本内的需求摘录计算，不代表市场整体消费者比例；纵轴为历史标签占比，无新版机会评分。';
+  const overview=$('types'),brands=$('brands'),change=$('opportunity');
+  ['01 需求概览','02 品牌差异','03 需求变化与机会'].forEach((t,i)=>$(sections[i]).querySelector('.sec-label').textContent=t);
+- overview.querySelector('.sec-desc').textContent='类型按摘录计数，主题按来源文档去重；使用报告内品牌按钮查看。';
++ overview.querySelector('.sec-desc').textContent='选择报告内品牌，查看主要反馈、真实原句和可进一步验证的方向。';
+  brands.querySelector('.sec-desc').textContent='横向比较五品牌；可切换品牌内占比与文档数，点击单元格查看明细。';
+- change.querySelector('.sec-desc').textContent='比较历史样本中的主题频次、标签构成和月度分布。';
++ change.querySelector('.sec-desc').textContent='结合历史样本变化与补充原句理解需求线索，不能据此判断市场需求增长。';
+  const globalNote=d.querySelector('.business-note');globalNote.textContent='历史正式需求样本：400段原句 · 391篇来源文档 · 26类人工主题。本报告品牌按钮控制历史统计；顶部主品牌、竞品、日期和品类控制细分线索及其补充证据，两套筛选独立。';
+  const info={
+  types:{title:'需求概览 · 数据口径',text:['类型分布统计当前报告品牌范围内的历史摘录段数；四类原标签不变。同一文档可有多段摘录。','主题频次按同主题唯一来源文档ID去重；跨主题文档可重叠。400段历史摘录合并后形成399条标准记录，本图沿用原400段摘录，不与310段探索语料相加。','样本经候选线索筛选，不代表所有消费者或市场总体；原标签不等同每段都含明确改进请求。']},
+@@ -93,15 +103,77 @@
+   months.forEach((m,i)=>{if(i%2===0||i===months.length-1)svg+='<text x="'+(L+i*pw/Math.max(1,months.length-1))+'" y="'+(B+25)+'" text-anchor="middle">'+esc(m)+'</text>';});
+   $('trendChart').innerHTML=svg+'</svg>';$('trendLegend').innerHTML='';
+  };
++
++ // Editorial readings point to exact existing excerpts. They are not new labels or model output.
++ const readings={
++  '喜茶':{
++   '口味改进':{id:'D0001-01',reading:'这条反馈比较了同款饮品的冰沙质地与配料体验。',action:'按具体产品收集质地和配料反馈，核对与历史体验的差异。'},
++   '回归旧品':{id:'D0003-01',reading:'这条原句明确表达了对芝芝莓莓回归的期待。',action:'调查具体旧款的购买意愿，再评估限时返场。'},
++   '配料升级':{id:'D0008-01',reading:'这条反馈将波波配料与原有饮用体验联系起来。',action:'调查配料保留、增减及搭配偏好。'},
++   '减少甜度':{id:'D0069-01',reading:'这条原句表达了喜甜但仍觉得过甜的体验。',action:'分产品调查甜感偏好，核对甜度档位。'}},
++  '蜜雪冰城':{
++   '口味改进':{id:'D0135-01',reading:'这条反馈具体提到了碎沫和入口口感。',action:'收集同款产品口感反馈，核查颗粒和质地体验。'},
++   '回归旧品':{id:'D0127-01',reading:'这条原句明确提出了柠檬奶回归的愿望。',action:'调查具体旧款的回归意愿与购买场景。'},
++   '减少甜度':{id:'D0143-01',reading:'这条反馈表示调整糖度后仍觉得偏甜。',action:'结合配料与糖度选项调查实际甜感。'}},
++  '霸王茶姬':{
++   '口味改进':{id:'D0264-01',reading:'这条反馈提到茶味较浓，但未感受到预期花香。',action:'分产品收集茶香、花香与浓淡偏好，区分主观口味差异。'},
++   '回归旧品':{id:'D0333-01',reading:'这条原句询问晴山栖谷何时回归。',action:'调查具体旧款购买意愿及返场时间偏好。'},
++   '出餐速度':{id:'D0254-补01',reading:'这条原句报告了较长的订单等待时间。',action:'结合对应订单和活动时段核实等待原因，调查等待提示需求。'}},
++  '茉莉奶白':{
++   '口味改进':{id:'D0369-01',reading:'这条反馈提到了茉莉与可可的风味主次，以及冷热饮用体验。',action:'分冷热条件调查风味搭配和配料体验。'},
++   '回归旧品':{id:'D0421-01',reading:'这条原句表达了对白兰金萱的喜爱和下架遗憾，未直接提出回归请求。',action:'区分怀念与实际购买意愿，再调查旧款需求。'},
++   '减少甜度':{id:'D0420-01',reading:'这条反馈表示不加糖时仍觉得偏甜。',action:'核对饮品和配料甜感，调查不同糖度偏好。'}},
++  '一点点':{
++   '口味改进':{id:'D0495-01',reading:'这条反馈认为当次饮品比此前更稀，尚不能据此认定制作有误。',action:'结合具体产品与订单收集浓淡体验，核查风味差异。'},
++   '减少甜度':{id:'D0496-01',reading:'这条反馈提到不另外加糖时，米麻薯仍带来较强甜感。',action:'调查配料自身甜感与整杯糖度的匹配。'},
++   '回归旧品':{id:'D0539-01',reading:'这条原句明确询问黄梅吉茶能否回归。',action:'调查具体旧款回归意愿与实际购买场景。'}}
++ };
++ const brandReading=d.createElement('div');brandReading.className='brand-reading';brandReading.id='brandNeedsReading';brandReading.setAttribute('aria-live','polite');overview.querySelector('.cols').prepend(brandReading);
++ const statsDisclosure=d.createElement('details');statsDisclosure.className='brand-auxiliary';statsDisclosure.id='brandSupportingStats';statsDisclosure.innerHTML='<summary>查看需求分布辅助统计</summary><div class="cols"></div>';overview.querySelector('.cols').appendChild(statsDisclosure);
++ [$('typesChart').closest('.panel'),$('takeaways').closest('.panel'),topicPanel].forEach(panel=>statsDisclosure.querySelector('.cols').appendChild(panel));
++ function foldPanel(panel,id,label){const box=d.createElement('details');box.id=id;box.className='brand-auxiliary';box.innerHTML='<summary>'+esc(label)+'</summary>';panel.before(box);box.appendChild(panel);return box;}
++ foldPanel(scatterPanel,'brandScatterDetails','查看主题分布辅助图');
++ const cluePanel=$('needClues').closest('.panel');foldPanel(cluePanel,'brandSupplementDetails','查看补充反馈线索与原句（按顶部筛选）');
++ cluePanel.querySelector('.panel-title').textContent='补充反馈线索';
++ const clueIntro=cluePanel.querySelector('p:not(#supplementScope)');if(clueIntro)clueIntro.textContent='以下补充反馈来自另一个310段摘录、302篇来源文档范围，不能与400段历史需求原句合并计数；它们用于查找更具体的反馈，不新增正式需求类别。';
++ const typeTitle=$('typesChart').closest('.panel').querySelector('.panel-title');typeTitle.textContent='反馈类型构成 · 辅助统计';
++ $('trend').querySelector('.sec-label').textContent='04 消费者证据与行动';
++ function jumpToEvidence(topic){
++  $('evidenceSource').value='historical';$('evidenceSource').dispatchEvent(new Event('change'));
++  $('evidenceTopic').value=topic;$('evidenceTopic').dispatchEvent(new Event('change'));
++  $('evidenceSearch').value='';$('evidenceSearch').dispatchEvent(new Event('input'));
++  $('evidence').closest('.panel').scrollIntoView({behavior:'smooth',block:'start'});
++ }
++ function reference(brand,topic){const list=ROWS.filter(r=>r.brand===brand&&r.topic===topic),config=readings[brand]?.[topic];return {row:list.find(r=>r.id===config?.id)||list[0],config:config&&list.some(r=>r.id===config.id)?config:null};}
++ function sourceQuote(row){return row?'<blockquote data-insight-evidence="'+esc(row.id)+'">'+esc(row.sentence)+'</blockquote><small>'+esc(row.brand)+' · 来源 '+esc(row.doc)+' · 原句 '+esc(row.id)+'</small>':'';}
++ function renderBrandReading(){
++  if(selected==='全部品牌'){
++   const leaders=BRANDS.map(b=>topicStats(ROWS.filter(r=>r.brand===b))[0]?.topic);const common=leaders.length&&leaders.every(t=>t&&t===leaders[0])?leaders[0]+'是五品牌各自样本中涉及文档最多的主题；具体反馈需要分品牌、分产品阅读。':'不同品牌的具体反馈需要分别核对原句与使用场景。';
++   brandReading.innerHTML='<h3 class="panel-title">先选品牌，再看需求与证据</h3><p class="brand-lead">'+esc(common)+'</p><div class="brand-overview-grid">'+BRANDS.map(b=>{
++    const rows=ROWS.filter(r=>r.brand===b),top=topicStats(rows).slice(0,3),specific=reference(b,top[0]?.topic),den=uniqueDocs(rows);
++    return '<article class="brand-overview-card" data-insight-brand-card="'+esc(b)+'"><h4>'+esc(b)+'</h4><small>本批历史需求来源 '+den+' 篇；品牌按来源文档主品牌统计</small><div class="brand-topic-list">'+top.map(t=>'<span>'+esc(t.topic)+' · '+t.docs+'篇</span>').join('')+'</div><p>'+esc(specific.config?.reading||'查看原句，了解具体产品与使用体验。')+'</p>'+sourceQuote(specific.row)+'<button type="button" data-insight-select="'+esc(b)+'">查看'+esc(b)+'需求洞察 →</button></article>';
++   }).join('')+'</div><p class="business-muted">这些是当前样本中的反馈线索，不代表品牌全部消费者。相同主题下的表达可能不同，不能仅凭文档数量判断品牌优劣。</p>';
++  }else{
++   const rows=getRows(),den=uniqueDocs(rows),others=ROWS.filter(r=>r.brand!==selected),otherDen=uniqueDocs(others),top=topicStats(rows).slice(0,3);
++   brandReading.innerHTML='<h3 class="panel-title">'+esc(selected)+' · 主要反馈与验证方向</h3><p class="brand-lead">从原句理解具体诉求，再与其他品牌的样本结构对照。</p><p class="business-muted">当前品牌 '+den+' 篇历史需求来源；下方选择文档数最多的三个正式主题。解读仅对应展示原句，不代表该主题全部反馈。</p><div class="brand-need-grid">'+top.map(t=>{
++    const otherN=uniqueDocs(others.filter(r=>r.topic===t.topic)),share=den?t.docs/den:0,otherShare=otherDen?otherN/otherDen:0,ref=reference(selected,t.topic);
++    return '<article class="brand-need-card" data-insight-topic="'+esc(t.topic)+'" data-insight-docs="'+t.docs+'" data-insight-den="'+den+'" data-other-docs="'+otherN+'" data-other-den="'+otherDen+'"><h4>'+esc(t.topic)+'</h4><p>'+esc(ref.config?.reading||'先核对原句中的具体表达，区分体验反馈、明确诉求与相关讨论。')+'</p>'+sourceQuote(ref.row)+'<p class="comparison">历史需求文档内占比<br><strong>'+esc(selected)+' '+(share*100).toFixed(1)+'%</strong>（'+t.docs+'/'+den+'篇）<br>其他四品牌合计 '+(otherShare*100).toFixed(1)+'%（'+otherN+'/'+otherDen+'篇）</p><div class="brand-validation"><small>建议进一步验证</small><p>'+esc(ref.config?.action||'核对具体产品和使用场景，再调查消费者偏好；当前不直接提出改款结论。')+'</p></div><button type="button" data-insight-read="'+esc(t.topic)+'">查看该主题全部原句</button></article>';
++   }).join('')+'</div><p class="business-muted">占比按主题来源文档去重；同文档可涉及多个主题。其他四品牌合计是样本对照，不是市场基准、投诉率或质量排名。味道变化也不能单独证明配方或制作错误。</p>';
++  }
++  brandReading.querySelectorAll('[data-insight-select]').forEach(b=>b.onclick=()=>{const control=[...$('brandSwitch').querySelectorAll('button')].find(x=>x.dataset.brand===b.dataset.insightSelect);if(control)control.click();});
++  brandReading.querySelectorAll('[data-insight-read]').forEach(b=>b.onclick=()=>jumpToEvidence(b.dataset.insightRead));
++ }
++
+  const previousRender=render;
+  render=function(){previousRender();
+   const data=getRows(),stats=topicStats(data),top=stats[0];
+-  overview.querySelector('.sec-title').textContent=top?top.topic+'是当前样本提及最多的需求主题':'当前品牌暂无可展示的需求摘录';
+-  brands.querySelector('.sec-title').textContent='五品牌的需求主题构成可在同一历史样本中对照';
+-  change.querySelector('.sec-title').textContent=stats.length?'主要需求主题在历史月份中的样本分布':'当前范围暂无需求主题';
++  overview.querySelector('.sec-title').textContent=selected==='全部品牌'?'各品牌消费者在反馈什么':selected+'：从消费者原句理解需求';
++  brands.querySelector('.sec-title').textContent=selected==='全部品牌'?'比较品牌需求结构，而不是只比数量':selected+'与其他品牌的需求结构对照';
++  change.querySelector('.sec-title').textContent='跟踪反馈变化，寻找值得核查的产品线索';
+   const cards=$('takeaways').querySelectorAll('.finding');if(cards[2])cards[2].remove();if(cards[0])cards[0].querySelector('.finding-h').textContent='需求来源文档';if(cards[1]){cards[1].querySelector('.finding-h').textContent='痛点/未满足摘录占比';cards[1].querySelector('.finding-b').textContent='原人工类型标签，非消费者不满率';}
+   $('topicChart').querySelectorAll('.rowbar').forEach((r,i)=>{const rail=r.querySelector('.rail i');if(rail)rail.style.background=color(stats[i].topic);});
+   const p=$('brandPain');if(p)p.innerHTML='';
++  renderBrandReading();
+  };
+  render();
+ })();

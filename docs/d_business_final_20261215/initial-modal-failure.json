@@ -1,0 +1,92 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(await frame(`!d.querySelector('#needsEvidenceDialog').open`))\n\n    at file:///C:/Users/wongc/tea-sentiment-analysis-integration/.local/d_business_final_20261215/verify.mjs:104:2",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "four ordered business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "only three visible key metrics; repeated takeaway cards hidden",
+      "status": "PASS"
+    },
+    {
+      "name": "scatter removed from business DOM; historical trend collapsed",
+      "status": "PASS"
+    },
+    {
+      "name": "formal top8 expands to original26 topics",
+      "status": "PASS"
+    },
+    {
+      "name": "theme opens exact formal evidence and modal Escape closes",
+      "status": "PASS"
+    },
+    {
+      "name": "all heat cells independently recomputed in both modes; clicks reach exact brand/theme quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "all400 formal queries search pagination brand select and source tracing work",
+      "status": "PASS"
+    },
+    {
+      "name": "curated directions exact member IDs match frozen assignments confirmed reviews and verbatim source text",
+      "status": "PASS"
+    },
+    {
+      "name": "current-scope reviewed groups remain accessible; mixed directions keep interpretation boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "three product directions40/61/199 and brand-specific counts verified; evidence and fulltext expand",
+      "status": "PASS"
+    },
+    {
+      "name": "historical monthly SVG matches baseline; each brand monthly value recomputed by unique doc",
+      "status": "PASS"
+    },
+    {
+      "name": "real top mainbrand competitor date category controls update only supplemental evidence with independent source membership",
+      "status": "PASS"
+    },
+    {
+      "name": "complete310 excerpts302 docs separate from formal400; all9 explicit directions and all16 full groups queryable",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "37676.761",
+      "timestamp": 400113.005168,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "37676.762",
+      "timestamp": 400113.005192,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "37676.760",
+      "timestamp": 400113.00521,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "37676.759",
+      "timestamp": 400113.005403,
+      "type": "Stylesheet",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

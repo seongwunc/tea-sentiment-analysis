@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "styles": {
+    "labels": [
+      {
+        "text": "01 需求概览",
+        "size": "17px",
+        "weight": "700",
+        "color": "rgb(47, 107, 79)"
+      },
+      {
+        "text": "02 品牌差异",
+        "size": "17px",
+        "weight": "700",
+        "color": "rgb(47, 107, 79)"
+      },
+      {
+        "text": "03 需求变化与机会",
+        "size": "17px",
+        "weight": "700",
+        "color": "rgb(47, 107, 79)"
+      },
+      {
+        "text": "04 · Evidence & Actions",
+        "size": "17px",
+        "weight": "700",
+        "color": "rgb(47, 107, 79)"
+      }
+    ],
+    "titles": [
+      {
+        "text": "需求类型分布 · 摘录段数",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "本次样本的发现",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "高频需求主题 · 来源文档数",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "五品牌需求主题对照",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "主题频次与痛点标签 · 历史探索",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "主要需求主题 · 月度来源文档数",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "细分需求线索",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "消费者原句查询",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "基于消费者反馈的产品改进线索",
+        "size": "20px",
+        "weight": "700"
+      },
+      {
+        "text": "统计口径",
+        "size": "20px",
+        "weight": "700"
+      }
+    ]
+  },
+  "errors": []
+}

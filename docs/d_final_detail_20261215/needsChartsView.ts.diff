@@ -1,0 +1,29 @@
+--- needsChartsView.ts before
++++ needsChartsView.ts after
+@@ -27,13 +27,13 @@
+  const legacyList=$('opportunityList');if(legacyList)legacyList.closest('.panel').remove();
+  const pain=$('brandPain');if(pain){const retained=d.createElement('div');retained.id='brandPain';retained.hidden=true;pain.closest('.panel').replaceWith(retained);}
+  const scatterPanel=$('opportunityChart').closest('.panel');scatterPanel.classList.add('wide','chart-refine-panel');scatterPanel.querySelector('.panel-title').textContent='主题频次与痛点标签 · 历史探索';
+- const legend=scatterPanel.querySelector('.legend');legend.textContent='纵轴为历史摘录标签占比，不是消费者不满率；圆面积随文档数变化，无新版机会评分。';
++ const legend=scatterPanel.querySelector('.legend');legend.textContent='占比基于当前样本内的需求摘录计算，不代表市场整体消费者比例；纵轴为历史标签占比，无新版机会评分。';
+  const overview=$('types'),brands=$('brands'),change=$('opportunity');
+  ['01 需求概览','02 品牌差异','03 需求变化与机会'].forEach((t,i)=>$(sections[i]).querySelector('.sec-label').textContent=t);
+  overview.querySelector('.sec-desc').textContent='类型按摘录计数，主题按来源文档去重；使用报告内品牌按钮查看。';
+  brands.querySelector('.sec-desc').textContent='横向比较五品牌；可切换品牌内占比与文档数，点击单元格查看明细。';
+  change.querySelector('.sec-desc').textContent='比较历史样本中的主题频次、标签构成和月度分布。';
+- const globalNote=d.querySelector('.business-note');globalNote.textContent='历史正式需求样本：400段原句 · 391篇来源文档 · 26类人工主题。报告内品牌按钮控制历史图表；顶部条件仅控制细分线索补充证据。';
++ const globalNote=d.querySelector('.business-note');globalNote.textContent='历史正式需求样本：400段原句 · 391篇来源文档 · 26类人工主题。本报告品牌按钮控制历史统计；顶部主品牌、竞品、日期和品类控制细分线索及其补充证据，两套筛选独立。';
+  const info={
+  types:{title:'需求概览 · 数据口径',text:['类型分布统计当前报告品牌范围内的历史摘录段数；四类原标签不变。同一文档可有多段摘录。','主题频次按同主题唯一来源文档ID去重；跨主题文档可重叠。400段历史摘录合并后形成399条标准记录，本图沿用原400段摘录，不与310段探索语料相加。','样本经候选线索筛选，不代表所有消费者或市场总体；原标签不等同每段都含明确改进请求。']},
+  brands:{title:'品牌差异 · 数据口径',text:['每个单元格为同品牌、同正式主题的唯一来源文档数；分母为该品牌在历史400段范围内所有唯一需求来源文档数。','全表对照相同历史样本范围的五品牌；报告内单品牌按钮只改变优先显示的主题行，不把其他品牌分母变成零。顶部日期、品类条件不筛选本历史表。','品牌内占比＝主题命中文档数÷该品牌纳入文档数。同文档可含多个主题，占比不要求合计100%；不代表市场份额、投诉率或品牌质量。','下划线加粗标出各品牌在痛点/未满足摘录范围内按文档数排序的前三主题；单元格仍统计该主题全部历史类型。点击品牌可查看这三项的痛点范围和全部类型文档数。']},
+@@ -71,8 +71,8 @@
+   for(let i=0;i<=4;i++){const f=i/4,x=L+f*pw,y=B-f*ph;svg+='<line x1="'+L+'" x2="'+(w-R)+'" y1="'+y+'" y2="'+y+'" stroke="#e0e7df"/><text x="'+(L-12)+'" y="'+(y+4)+'" text-anchor="end">'+i*25+'%</text><text x="'+x+'" y="'+(B+23)+'" text-anchor="middle">'+i*25+'%</text>';}
+   svg+='<line class="axis" x1="'+L+'" y1="'+B+'" x2="'+(w-R)+'" y2="'+B+'"/><text x="'+L+'" y="18">痛点/未满足摘录占比</text><text x="'+(L+pw/2)+'" y="'+(h-16)+'" text-anchor="middle">相对主题文档频次（当前最大主题＝'+max+'篇）</text>';
+   const labelYs=[];
+-  stats.slice(0,14).forEach((t,i)=>{const x=L+t.docs/max*pw,y=B-t.dissatisfaction*ph,r=5+Math.sqrt(t.docs/max)*12,rs=getRows().filter(r=>r.topic===t.topic),pain=rs.filter(r=>r.type==='痛点'||r.type==='未满足').length,tip=t.topic+'：'+t.docs+'篇来源文档；相对频次 '+(t.docs/max*100).toFixed(1)+'%；痛点/未满足 '+pain+'/'+rs.length+'段＝'+(t.dissatisfaction*100).toFixed(1)+'%';
+-   svg+='<circle tabindex="0" data-scatter-topic="'+esc(t.topic)+'" data-docs="'+t.docs+'" data-share="'+t.dissatisfaction+'" data-relative="'+t.docs/max+'" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+color(t.topic)+'" fill-opacity=".55" stroke="'+color(t.topic)+'" aria-label="'+esc(tip)+'"><title>'+esc(tip)+'</title></circle>';
++  stats.slice(0,14).forEach((t,i)=>{const x=L+t.docs/max*pw,y=B-t.dissatisfaction*ph,r=5+Math.sqrt(t.docs/max)*12,rs=getRows().filter(r=>r.topic===t.topic),pain=rs.filter(r=>r.type==='痛点'||r.type==='未满足').length,tip='主题：'+t.topic+'\n需求摘录：'+rs.length+'段\n其中痛点／未满足：'+pain+'段\n痛点／未满足摘录占比：'+(t.dissatisfaction*100).toFixed(1)+'%（'+pain+'÷'+rs.length+'）\n来源文档：'+t.docs+'篇（按文档ID去重）\n横轴：相对主题文档频次 '+(t.docs/max*100).toFixed(1)+'%（'+t.docs+'篇÷当前最大主题'+max+'篇）\n占比仅基于当前样本，不代表市场整体消费者比例；小样本100%不表示普遍问题。';
++   svg+='<circle tabindex="0" data-scatter-topic="'+esc(t.topic)+'" data-docs="'+t.docs+'" data-excerpts="'+rs.length+'" data-pain="'+pain+'" data-share="'+t.dissatisfaction+'" data-relative="'+t.docs/max+'" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+color(t.topic)+'" fill-opacity=".55" stroke="'+color(t.topic)+'" aria-label="'+esc(tip)+'"><title>'+esc(tip)+'</title></circle>';
+    if(i<4){let ly=Math.max(T+12,y-20);while(labelYs.some(v=>Math.abs(v-ly)<20))ly+=22;labelYs.push(ly);const right=x>700,lx=right?x-24:x+24;svg+='<line x1="'+x+'" y1="'+y+'" x2="'+lx+'" y2="'+ly+'" stroke="'+color(t.topic)+'" stroke-opacity=".55"/><text class="direct-label" x="'+lx+'" y="'+(ly-3)+'" text-anchor="'+(right?'end':'start')+'">'+esc(t.topic)+'</text>';}
+   });$('opportunityChart').innerHTML=svg+'</svg>';
+  };

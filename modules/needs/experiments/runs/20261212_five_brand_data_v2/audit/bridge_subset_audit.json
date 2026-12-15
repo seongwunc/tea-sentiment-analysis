@@ -1,0 +1,8 @@
+{
+  "subset_unique_exposed_docs": 689,
+  "multi_thread_shared_eligible_sentences": 0,
+  "evidence": [],
+  "full_corpus_reconstructed": false,
+  "removed_group_edges": 0,
+  "conclusion": "No full bridge chain is available from exposed subset; preserve all original components. No claim that the giant group was safely dismantled."
+}

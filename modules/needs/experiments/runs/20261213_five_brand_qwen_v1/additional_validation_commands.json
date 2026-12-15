@@ -1,0 +1,32 @@
+{
+  "commands_completed_successfully": [
+    [
+      "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "modules/needs/experiments/benchmark_five_brand_deployment.py",
+      "rules"
+    ],
+    [
+      "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "modules/needs/experiments/benchmark_five_brand_deployment.py",
+      "tfidf"
+    ],
+    [
+      "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-bert\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "modules/needs/experiments/benchmark_five_brand_deployment.py",
+      "bert"
+    ],
+    [
+      "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-bert\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "modules/needs/experiments/verify_five_brand_qwen_complete.py"
+    ]
+  ],
+  "note": "Measured timings and benchmark results in deployment_*.json; supplementary metrics/tests in supplemental_verification.json and logs/protocol_tests.*. No elapsed times fabricated for commands without wrapper."
+}

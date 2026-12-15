@@ -1,0 +1,44 @@
+{
+  "legacy_excerpt_rows": 400,
+  "standard_dashboard_rows": 399,
+  "merged_dashboard_groups": 1,
+  "manual_topics": 26,
+  "source_docs": 391,
+  "model_rows": 311,
+  "excluded_rows": 89,
+  "excluded_reason_counts": {
+    "fewer_than_two_informative_tokens": 89
+  },
+  "model_docs": 303,
+  "brands": {
+    "喜茶": 51,
+    "蜜雪冰城": 70,
+    "霸王茶姬": 58,
+    "茉莉奶白": 61,
+    "一点点": 71
+  },
+  "legacy_review_status": {
+    "原表标签；人工确认范围以原文件为准": 293,
+    "用户已确认该条标签": 2,
+    "用户已复核（依据本次对话声明）": 100,
+    "用户已确认保留现状（2026-12-04）": 4,
+    "用户已确认（2026-12-04）": 1
+  },
+  "sentence_units": "original author-selected excerpts, may contain multiple clauses; no automatic splitting or full-document expansion",
+  "multi_clause_excerpt_count": 9,
+  "exact_normalized_duplicates_removed": 0,
+  "near_duplicate_pairs_flagged_not_removed": 0,
+  "current_clean_excerpt_mismatch_count": 1,
+  "current_brand_mismatch": 0,
+  "source_selected_low_info": 0,
+  "source_selected_duplicate_marked": 0,
+  "reserved_test_group_overlap_before_filter": 0,
+  "blind_files_opened": false,
+  "B_status": "partial",
+  "B_notes": "文档情感=TF-IDF+LR，方面=词典法（按 5 折 CV 选择）。标注为临时预标注，status=partial；人工标注完成后重跑并改为 ready。",
+  "B_benchmark_notes": "583 条临时预标注，5 折交叉验证；BERT 为最佳方法，主交付用 TF-IDF+LR。",
+  "B_negative_filter_used": false,
+  "manual26_used_in_fit": false,
+  "vocabulary_size": 788,
+  "limitations": "historical single-human/AI-assisted confirmation uncertain; selected positives exploratory only, not binary test gold or market prevalence"
+}

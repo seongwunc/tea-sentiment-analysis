@@ -1,0 +1,21 @@
+{
+  "model": "bert",
+  "n": 204,
+  "device": "cuda FP32 batch4",
+  "load_including_method_imports_seconds": 5.124291799991624,
+  "warmup_full_dev_runs": 1,
+  "measured_repetitions": 3,
+  "inference_including_text_preprocessing_seconds": [
+    1.12210119998781,
+    1.1040655999968294,
+    1.1130626999947708
+  ],
+  "median_seconds": 1.1130626999947708,
+  "median_ms_per_sentence": 5.45618970585672,
+  "model_artifact_bytes": 409100240,
+  "peak_gpu_allocated_bytes": 619289088,
+  "predictions_match_frozen_all_repetitions": true,
+  "new_training_or_selection": false,
+  "independent_test_opened": false,
+  "note": "Baseline repeated warm measurements; Qwen primary is once-per-row sequential generation with first-call overhead. Approximate hardware feasibility, not controlled cross-device throughput ranking; timing excludes metrics/CSV serialization."
+}

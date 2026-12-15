@@ -1,0 +1,5 @@
+{
+  "error_type": "ValueError",
+  "reason": "Input contains NaN.",
+  "seconds": 21.4016575999849
+}

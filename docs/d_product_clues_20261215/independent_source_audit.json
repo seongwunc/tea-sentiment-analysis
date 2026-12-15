@@ -1,0 +1,75 @@
+{
+  "raw_excerpts": 400,
+  "unique_docs": 391,
+  "formal_topics": 26,
+  "A_docs": 77060,
+  "A_missing": [],
+  "stats": [
+    {
+      "topic": "减少甜度",
+      "excerpts": 40,
+      "unique_source_docs": 40,
+      "extra_excerpts_same_doc": 0,
+      "duplicate_doc_ids": {},
+      "legacy_types": {
+        "痛点": 39,
+        "期望": 1
+      },
+      "A_missing": [],
+      "A_brand_differences": []
+    },
+    {
+      "topic": "回归旧品",
+      "excerpts": 61,
+      "unique_source_docs": 61,
+      "extra_excerpts_same_doc": 0,
+      "duplicate_doc_ids": {},
+      "legacy_types": {
+        "期望": 22,
+        "痛点": 2,
+        "未满足": 37
+      },
+      "A_missing": [],
+      "A_brand_differences": []
+    },
+    {
+      "topic": "口味改进",
+      "excerpts": 200,
+      "unique_source_docs": 199,
+      "extra_excerpts_same_doc": 1,
+      "duplicate_doc_ids": {
+        "n_6a858b3e0000000032022b91": 2
+      },
+      "legacy_types": {
+        "痛点": 195,
+        "期望": 4,
+        "建议": 1
+      },
+      "A_missing": [],
+      "A_brand_differences": []
+    }
+  ],
+  "source_hashes": [
+    {
+      "path": "server/needsBusinessView.ts",
+      "sha256": "6c6b237c519ed8604236578f810a9beb729e590e665c543092175611089e76f5"
+    },
+    {
+      "path": "server.ts",
+      "sha256": "e204bdb26fc3661942d3854ddda6ac262b902bc666033811d2857739dfbc5d2d"
+    },
+    {
+      "path": "server/htmlEnhancer.ts",
+      "sha256": "af59b6ff93230ea8913b7cfca97856bb0186fb2fa81c4aa4913f90f6e73ca4ed"
+    },
+    {
+      "path": "src/components/NeedsBusinessPage.tsx",
+      "sha256": "047501f98ccc756e39be982958956158b9381660bc8eeb77dfa1950b721c3bf7"
+    },
+    {
+      "path": "modules/needs/output/assets/需求洞察报告.html",
+      "sha256": "b0131d0a70d45e49fd47be20b5757e2307d7d4ea31a9867ded485a8f7925a069"
+    }
+  ],
+  "A_sha256": "e47605866d92bee88b5c95c8e0aa560858fb1abaa8d1caa309a88e9ceda734a5"
+}

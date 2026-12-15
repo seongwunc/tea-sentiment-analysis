@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\train_five_brand_bert_chunked.py",
+    "--resume"
+  ],
+  "completed_at": "2026-12-13T00:21:36.475842",
+  "final_invocation_seconds": 6.021957099990686,
+  "total_epoch_seconds": 422.47087089996785,
+  "seeds": 3,
+  "epochs_each": 5,
+  "independent_test_used": false
+}

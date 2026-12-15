@@ -1,0 +1,7 @@
+{
+  "error": "prepare helper missing BASE variable after all corpus/protocol outputs had been saved",
+  "stage": "before any embedding or model fit",
+  "correction": "define BASE, finish code and data-hash snapshots; existing generated corpus/protocol unchanged",
+  "original_failure_log": "setup_logs_topics_v3/executions/001_init",
+  "no_trial_or_score_existed": true
+}

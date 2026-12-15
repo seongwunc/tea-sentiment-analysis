@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "checks": {
+    "type_no_group_doc_normalized_overlap": true,
+    "topic_no_group_doc_normalized_overlap": true,
+    "topic_no_self_match_and_metrics_recomputed": true,
+    "all3_saved_type_models_reload_and_label_legality": true,
+    "saved_label_mapping_matches_probability_column_order": true,
+    "known_binary_disagreement_retained": true,
+    "unavailable_layers_null_no_fabricated_prediction": true,
+    "refuses_overwrite": true,
+    "refuses_output_outside_new_run": true,
+    "retry_preserves_success_records_and_retries_error": true,
+    "malformed_record_isolated_and_logged": true,
+    "all3_type_methods_supported_at_inference": true,
+    "fresh_process_final_batch_matches_initial": true,
+    "all_new_python_sources_syntax_valid": true,
+    "lda_and_both_bertopic_transform_checked": true,
+    "all_type_oof_metrics_independently_recomputed": true,
+    "frozen_sources_models_web_othermodules_unchanged": true
+  },
+  "protected_files": 1793,
+  "protected_mismatches": [],
+  "private250_opened": false,
+  "api_calls": 0,
+  "git_commit": false,
+  "notes": [
+    "Assertions exercise data splits, saved models and real CLI; generated examples are not independent consumer gold.",
+    "Missing-layer test disables only in-memory references; no model files removed."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "branch": "integration/d-needs-20261215",
+  "base_commit": "de29092cd5d505eb7346e302fefad3323c2b90d8",
+  "preparation": "PASS",
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "D_runtime_data": "PASS",
+    "secret_pattern_scan": "PASS",
+    "forbidden_local_artifact_scan": "PASS"
+  },
+  "network_observation": "GitHub fetch failed with connection reset and TCP connection failure; publication requires successful subsequent push",
+  "private_test_details_included": false,
+  "large_model_weights_included": false,
+  "main_merge_requested": false,
+  "staged_index_audit": {
+    "status": "PASS",
+    "staged_files": 1725,
+    "staged_bytes": 96252821,
+    "frozen_publishable_protocol_assets_exact": 18,
+    "private_artifacts_or_secret_patterns_found": false
+  },
+  "final_test_COMPLETE_index_hashes": "PASS",
+  "line_ending_preservation": "Frozen scripts and protocol artifacts are -text; byte hashes verified in index"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "EXPERIMENT_COMPLETE_NOT_PRODUCTION",
+  "completed_at": "2026-12-16T03:16:47.109693+08:00",
+  "trained_type_models": [
+    "tfidf_lr",
+    "tfidf_svm",
+    "embedding_lr"
+  ],
+  "bert4": "SKIPPED_DATA_GATE",
+  "topic26": "review-only nearest-example retrieval, not26class supervised training",
+  "standalone_prediction": "predict.py",
+  "verification_checks": 17,
+  "protected_files_unchanged": 1793,
+  "new_holdout_evaluation": false,
+  "private250_accessed": false,
+  "official_web_or_statistics_changed": false,
+  "git_commit": false
+}

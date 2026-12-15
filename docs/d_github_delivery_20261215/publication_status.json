@@ -1,0 +1,20 @@
+{
+  "status": "PUBLISHED",
+  "date": "2026-12-15",
+  "branch": "integration/d-needs-20261215",
+  "delivery_commit": "e4853556a8b97b589229198a3dbb98eb9f3c2ca2",
+  "local_commit_created": true,
+  "worktree_clean_after_delivery_commit": true,
+  "remote_branch_found": false,
+  "noninteractive_push_error": "could not read Username; no usable GitHub credential",
+  "remote_main_modified": false,
+  "next_action": "User GitHub authentication is still required; use per-command proxy or process HTTPS_PROXY=http://127.0.0.1:7897 for credential login and push",
+  "connectivity": "PASS through per-command local HTTP proxy127.0.0.1:7897 with TLS verification enabled",
+  "remote_main_observed": "555719c1411cebdd76fb6d11c0b6856ae1edb439",
+  "remote_main_changes": "Competitor report/model update; fetched only, not merged",
+  "published_commit": "3da0cfb214157bd3b54460ccfb0402eb643b4600",
+  "remote_branch": "origin/integration/d-needs-20261215",
+  "remote_verified": true,
+  "worktree_tracking": "PASS",
+  "pull_request_url": "https://github.com/taelly73/tea-sentiment-analysis/pull/new/integration/d-needs-20261215"
+}

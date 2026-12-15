@@ -1,0 +1,31 @@
+{
+  "historical_excerpt_audit_rows": 400,
+  "historical_display_groups": 399,
+  "historical_full_source_docs_preserved": 391,
+  "model_rows": 310,
+  "model_docs": 302,
+  "excluded_rows": 90,
+  "excluded_reasons": {
+    "fewer_than_two_informative_tokens": 89,
+    "outside_current_consumer_product_purchase_service_scope": 1
+  },
+  "brand_counts": {
+    "喜茶": 51,
+    "蜜雪冰城": 69,
+    "霸王茶姬": 58,
+    "茉莉奶白": 61,
+    "一点点": 71
+  },
+  "vocabulary_size": 783,
+  "reserved_group_overlap": 0,
+  "normalized_exact_duplicates_removed": 0,
+  "near_duplicate_pairs": 0,
+  "model_source_normalized_mismatches": 0,
+  "historical_labels_modified": false,
+  "old_display_modified": false,
+  "mapping_rows": 400,
+  "source_documents_deleted": false,
+  "user_approved_revision_rows": 2,
+  "manual_topic_signoff_not_inferred": true,
+  "blind_test_contents_opened": false
+}

@@ -10,9 +10,9 @@ import {
 } from 'lucide-react';
 import { AiInsightData, BootstrapData, FilterState } from './types';
 import { AutoIframe } from './components/AutoIframe';
+import { NeedsBusinessPage } from './components/NeedsBusinessPage';
 import { CompetitorTab } from './components/CompetitorTab';
 import { CommentUploadPanel } from './components/CommentUploadPanel';
-import { NeedsSupportPanel } from './components/NeedsSupportPanel';
 import { VoiceArtifactsPanel } from './components/VoiceArtifactsPanel';
 import { ReportModal } from './components/ReportModal';
 
@@ -637,14 +637,7 @@ export const App: React.FC = () => {
 
         {activeTab === 'needs' && (
           <div className="module-stage" key="needs">
-            <div className="module-frame-shell">
-              <AutoIframe
-                src="/api/modules/needs/html"
-                title="消费者需求洞察报告"
-                minHeight={1800}
-              />
-            </div>
-            <NeedsSupportPanel filters={filters} />
+            <NeedsBusinessPage filters={filters} />
           </div>
         )}
 

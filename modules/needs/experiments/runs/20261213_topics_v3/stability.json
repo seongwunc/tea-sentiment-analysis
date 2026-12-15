@@ -1,0 +1,272 @@
+[
+  {
+    "method": "lda",
+    "parameter_name": "k",
+    "parameter_value": 6,
+    "keyword_jaccard_mean": 0.22281193179025996,
+    "ari_all_mean": 0.010451260017037495,
+    "ari_common_inliers_mean": 0.010451260017037495,
+    "topic_counts": [
+      6,
+      6,
+      6
+    ],
+    "npmi_mean": -0.575951754020254,
+    "npmi_sample_std": 0.003726085576172197,
+    "outlier_ratio_mean": 0.0,
+    "pair_details": [
+      {
+        "seed_a": 42,
+        "seed_b": 2026,
+        "matched_keyword_jaccard": 0.230119825708061,
+        "ari_all_including_outlier": 0.014691963715442655,
+        "ari_common_inliers": 0.014691963715442655,
+        "common_inlier_n": 310,
+        "all_n": 310
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.18681917211328977,
+        "ari_all_including_outlier": 0.0039416536618077135,
+        "ari_common_inliers": 0.0039416536618077135,
+        "common_inlier_n": 310,
+        "all_n": 310
+      },
+      {
+        "seed_a": 2026,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.2514967975494291,
+        "ari_all_including_outlier": 0.01272016267386212,
+        "ari_common_inliers": 0.01272016267386212,
+        "common_inlier_n": 310,
+        "all_n": 310
+      }
+    ]
+  },
+  {
+    "method": "lda",
+    "parameter_name": "k",
+    "parameter_value": 10,
+    "keyword_jaccard_mean": 0.21037561223319737,
+    "ari_all_mean": 0.015419266535551103,
+    "ari_common_inliers_mean": 0.015419266535551103,
+    "topic_counts": [
+      10,
+      10,
+      10
+    ],
+    "npmi_mean": -0.5572224687875781,
+    "npmi_sample_std": 0.012475110857789656,
+    "outlier_ratio_mean": 0.0,
+    "pair_details": [
+      {
+        "seed_a": 42,
+        "seed_b": 2026,
+        "matched_keyword_jaccard": 0.24452552951004963,
+        "ari_all_including_outlier": 0.026562275519449133,
+        "ari_common_inliers": 0.026562275519449133,
+        "common_inlier_n": 310,
+        "all_n": 310
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.18267973856209152,
+        "ari_all_including_outlier": 0.005504653108717986,
+        "ari_common_inliers": 0.005504653108717986,
+        "common_inlier_n": 310,
+        "all_n": 310
+      },
+      {
+        "seed_a": 2026,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.20392156862745098,
+        "ari_all_including_outlier": 0.014190870978486187,
+        "ari_common_inliers": 0.014190870978486187,
+        "common_inlier_n": 310,
+        "all_n": 310
+      }
+    ]
+  },
+  {
+    "method": "lda",
+    "parameter_name": "k",
+    "parameter_value": 14,
+    "keyword_jaccard_mean": 0.189083820662768,
+    "ari_all_mean": 0.004744015629840277,
+    "ari_common_inliers_mean": 0.004744015629840277,
+    "topic_counts": [
+      14,
+      14,
+      14
+    ],
+    "npmi_mean": -0.6210716774562949,
+    "npmi_sample_std": 0.021538213500299684,
+    "outlier_ratio_mean": 0.0,
+    "pair_details": [
+      {
+        "seed_a": 42,
+        "seed_b": 2026,
+        "matched_keyword_jaccard": 0.2026143790849673,
+        "ari_all_including_outlier": 1.3331568487600214e-05,
+        "ari_common_inliers": 1.3331568487600214e-05,
+        "common_inlier_n": 310,
+        "all_n": 310
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.17007592510688485,
+        "ari_all_including_outlier": 0.005595370405855977,
+        "ari_common_inliers": 0.005595370405855977,
+        "common_inlier_n": 310,
+        "all_n": 310
+      },
+      {
+        "seed_a": 2026,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.19456115779645192,
+        "ari_all_including_outlier": 0.008623344915177253,
+        "ari_common_inliers": 0.008623344915177253,
+        "common_inlier_n": 310,
+        "all_n": 310
+      }
+    ]
+  },
+  {
+    "method": "bertopic",
+    "parameter_name": "min_cluster_size",
+    "parameter_value": 8,
+    "keyword_jaccard_mean": 0.40995702533047734,
+    "ari_all_mean": 0.4709701357702866,
+    "ari_common_inliers_mean": 0.7435810728631606,
+    "topic_counts": [
+      16,
+      16,
+      14
+    ],
+    "npmi_mean": -0.5842733299644948,
+    "npmi_sample_std": 0.04526004118100001,
+    "outlier_ratio_mean": 0.1860215053763441,
+    "pair_details": [
+      {
+        "seed_a": 42,
+        "seed_b": 2026,
+        "matched_keyword_jaccard": 0.3814529016734899,
+        "ari_all_including_outlier": 0.3972359133180641,
+        "ari_common_inliers": 0.7400369187081972,
+        "common_inlier_n": 217,
+        "all_n": 310
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.39460636113112885,
+        "ari_all_including_outlier": 0.4702579289260105,
+        "ari_common_inliers": 0.7259909617899699,
+        "common_inlier_n": 231,
+        "all_n": 310
+      },
+      {
+        "seed_a": 2026,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.45381181318681313,
+        "ari_all_including_outlier": 0.5454165650667854,
+        "ari_common_inliers": 0.7647153380913142,
+        "common_inlier_n": 229,
+        "all_n": 310
+      }
+    ]
+  },
+  {
+    "method": "bertopic",
+    "parameter_name": "min_cluster_size",
+    "parameter_value": 15,
+    "keyword_jaccard_mean": 0.36581569199879677,
+    "ari_all_mean": 0.478851089994186,
+    "ari_common_inliers_mean": 0.6535774001800948,
+    "topic_counts": [
+      7,
+      5,
+      7
+    ],
+    "npmi_mean": -0.5667620177877976,
+    "npmi_sample_std": 0.030524083309718873,
+    "outlier_ratio_mean": 0.19354838709677416,
+    "pair_details": [
+      {
+        "seed_a": 42,
+        "seed_b": 2026,
+        "matched_keyword_jaccard": 0.30621479360975157,
+        "ari_all_including_outlier": 0.5426536455478325,
+        "ari_common_inliers": 0.6083091990153947,
+        "common_inlier_n": 241,
+        "all_n": 310
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.4204839830669109,
+        "ari_all_including_outlier": 0.518951226666065,
+        "ari_common_inliers": 0.7795508235704909,
+        "common_inlier_n": 221,
+        "all_n": 310
+      },
+      {
+        "seed_a": 2026,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.37074829931972786,
+        "ari_all_including_outlier": 0.37494839776866057,
+        "ari_common_inliers": 0.5728721779543988,
+        "common_inlier_n": 222,
+        "all_n": 310
+      }
+    ]
+  },
+  {
+    "method": "bertopic",
+    "parameter_name": "min_cluster_size",
+    "parameter_value": 25,
+    "keyword_jaccard_mean": 0.4357702482702483,
+    "ari_all_mean": 0.4341001768854542,
+    "ari_common_inliers_mean": 0.6437895303995506,
+    "topic_counts": [
+      4,
+      4,
+      4
+    ],
+    "npmi_mean": -0.5302068482744909,
+    "npmi_sample_std": 0.026514032280805587,
+    "outlier_ratio_mean": 0.2032258064516129,
+    "pair_details": [
+      {
+        "seed_a": 42,
+        "seed_b": 2026,
+        "matched_keyword_jaccard": 0.43162393162393164,
+        "ari_all_including_outlier": 0.5001800834315803,
+        "ari_common_inliers": 0.4677365275875355,
+        "common_inlier_n": 222,
+        "all_n": 310
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.49175824175824173,
+        "ari_all_including_outlier": 0.523216160995433,
+        "ari_common_inliers": 0.9552292912814936,
+        "common_inlier_n": 209,
+        "all_n": 310
+      },
+      {
+        "seed_a": 2026,
+        "seed_b": 20261212,
+        "matched_keyword_jaccard": 0.38392857142857145,
+        "ari_all_including_outlier": 0.2789042862293493,
+        "ari_common_inliers": 0.5084027723296225,
+        "common_inlier_n": 209,
+        "all_n": 310
+      }
+    ]
+  }
+]

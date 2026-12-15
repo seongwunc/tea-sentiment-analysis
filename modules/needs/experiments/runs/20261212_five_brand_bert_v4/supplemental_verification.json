@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "all_seed_brand_metrics_match_shared_evaluator": true,
+  "all_epoch_error_types_correct": true,
+  "isolated_environment_pip_freeze_unchanged": true,
+  "pip_check": "No broken requirements found.",
+  "five_new_scripts_compile": true,
+  "final_manifest_verified_before_this_record": true,
+  "independent_test_opened": false
+}

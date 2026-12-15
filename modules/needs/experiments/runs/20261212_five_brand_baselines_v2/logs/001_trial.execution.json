@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-tfidf\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\run_five_brand_baselines.py",
+    "trial",
+    "--count",
+    "3"
+  ],
+  "returncode": 0,
+  "seconds": 3.1758248999831267
+}

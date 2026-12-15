@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "status": "PASS"
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "warning": "existing Plotly bundle approximately4.97MB"
+    },
+    {
+      "command": "node scripts/verify-d-single-web.mjs",
+      "status": "PASS",
+      "note": "sandbox EPERM retried with approved local-server and Chrome launch"
+    },
+    {
+      "command": ".venv-topics/Scripts/python.exe -X utf8 scripts/verify_d_single_delivery.py",
+      "status": "PASS"
+    }
+  ],
+  "frozen_scripts_edited": false,
+  "test_prediction_reruns": false,
+  "api_calls": 0,
+  "git_push": false
+}

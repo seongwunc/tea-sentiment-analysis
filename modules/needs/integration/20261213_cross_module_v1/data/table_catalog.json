@@ -1,0 +1,576 @@
+{
+  "a_documents_302": {
+    "path": "data\\a_documents_302.csv",
+    "rows": 302,
+    "fields": [
+      "doc_id",
+      "doc_type",
+      "platform",
+      "source_id",
+      "note_id",
+      "parent_comment_id",
+      "author",
+      "author_id",
+      "publish_time",
+      "date",
+      "month",
+      "week",
+      "time_source",
+      "title",
+      "text_raw",
+      "text_clean",
+      "text_len",
+      "emoji_count",
+      "tags",
+      "likes",
+      "likes_raw",
+      "collects",
+      "comment_count",
+      "share_count",
+      "brands_text",
+      "brands_note",
+      "brands_raw",
+      "brands_all",
+      "brand_primary",
+      "brand_attribution",
+      "brand_suspect",
+      "products",
+      "products_legacy",
+      "categories",
+      "categories_legacy",
+      "category_source",
+      "ip_region",
+      "city",
+      "is_official",
+      "is_ad",
+      "is_reply",
+      "is_dup_text",
+      "dup_group_size",
+      "is_low_info",
+      "note_title",
+      "relevance",
+      "note_type",
+      "image_count"
+    ],
+    "primary_key": [
+      "doc_id"
+    ],
+    "unit": "document",
+    "sources": "S001",
+    "status": "authoritative_metadata_snapshot"
+  },
+  "document_context": {
+    "path": "data\\document_context.csv",
+    "rows": 302,
+    "fields": [
+      "doc_id",
+      "note_id",
+      "doc_type",
+      "doc_primary_brand",
+      "doc_brands_all",
+      "doc_brand_attribution",
+      "doc_brand_suspect",
+      "doc_date",
+      "doc_month",
+      "doc_time_source",
+      "doc_categories",
+      "doc_products",
+      "doc_source_id",
+      "doc_likes",
+      "doc_is_low_info",
+      "doc_is_dup_text",
+      "source_dependency_id"
+    ],
+    "primary_key": [
+      "doc_id"
+    ],
+    "unit": "document",
+    "sources": "S001",
+    "status": "A_metadata_aliases_only"
+  },
+  "need_excerpts": {
+    "path": "data\\need_excerpts.csv",
+    "rows": 310,
+    "fields": [
+      "sentence_id",
+      "doc_id",
+      "note_id",
+      "corpus_version",
+      "raw_excerpt",
+      "model_text",
+      "legacy_sample_brand",
+      "legacy_need_type",
+      "legacy_topic_id",
+      "legacy_topic_label",
+      "legacy_annotator",
+      "legacy_review_status",
+      "legacy_annotation_scope",
+      "need_involved_brands_json",
+      "need_brand_review_status",
+      "need_sentence_sentiment_gold",
+      "need_sentence_sentiment_status",
+      "legacy_source_dependency_id"
+    ],
+    "primary_key": [
+      "sentence_id"
+    ],
+    "unit": "historical_need_excerpt",
+    "sources": "S002;S004",
+    "status": "frozen_content_with_empty_new_annotation_fields"
+  },
+  "manual26_topics": {
+    "path": "data\\manual26_topics.csv",
+    "rows": 26,
+    "fields": [
+      "topic_id",
+      "topic_label",
+      "keywords",
+      "doc_count",
+      "share_pct"
+    ],
+    "primary_key": [
+      "topic_id"
+    ],
+    "unit": "manual_taxonomy_topic",
+    "sources": "S003",
+    "status": "existing_formal_taxonomy_unchanged"
+  },
+  "b_sentiment_versions": {
+    "path": "data\\b_sentiment_versions.csv",
+    "rows": 2,
+    "fields": [
+      "sentiment_version",
+      "source_dependency_id",
+      "source_sha256",
+      "unit",
+      "model_lineage_status",
+      "chosen_for_formal_integration"
+    ],
+    "primary_key": [
+      "sentiment_version"
+    ],
+    "unit": "prediction_file_version",
+    "sources": "S006;S007",
+    "status": "audit_only"
+  },
+  "b_document_sentiments": {
+    "path": "data\\b_document_sentiments.csv",
+    "rows": 604,
+    "fields": [
+      "doc_id",
+      "sentiment_version",
+      "doc_sentiment_prediction",
+      "doc_sentiment_score",
+      "doc_sentiment_confidence",
+      "aspect_names_raw",
+      "aspect_sentiments_raw",
+      "is_analyzed",
+      "label_level",
+      "annotation_status"
+    ],
+    "primary_key": [
+      "doc_id",
+      "sentiment_version"
+    ],
+    "unit": "document_per_prediction_version",
+    "sources": "S006;S007",
+    "status": "audit_only"
+  },
+  "b_excerpt_version_audit": {
+    "path": "data\\b_excerpt_version_audit.csv",
+    "rows": 310,
+    "fields": [
+      "sentence_id",
+      "doc_id",
+      "B_output_csv_sentiment",
+      "B_experiment_gzip_sentiment",
+      "both_matched",
+      "doc_sentiment_differs",
+      "relationship",
+      "need_sentence_sentiment_inferred"
+    ],
+    "primary_key": [
+      "sentence_id"
+    ],
+    "unit": "need_excerpt_sentiment_context_comparison",
+    "sources": "S006;S007",
+    "status": "audit_only"
+  },
+  "c_opinions": {
+    "path": "data\\c_opinions.csv",
+    "rows": 319,
+    "fields": [
+      "opinion_id",
+      "doc_id",
+      "opinion_brand",
+      "opinion_aspect",
+      "opinion_sentiment_prediction",
+      "opinion_evidence",
+      "opinion_date_original",
+      "opinion_doc_type_original",
+      "evidence_literal_in_A_text_clean",
+      "opinion_brand_equals_doc_primary",
+      "label_level",
+      "source_dependency_id",
+      "source_data_row"
+    ],
+    "primary_key": [
+      "opinion_id"
+    ],
+    "unit": "source_opinion_row",
+    "sources": "S008",
+    "status": "audit_only"
+  },
+  "need_c_opinion_links": {
+    "path": "data\\need_c_opinion_links.csv",
+    "rows": 321,
+    "fields": [
+      "sentence_id",
+      "opinion_id",
+      "doc_id",
+      "association_scope",
+      "opinion_quote_literal_in_need_excerpt",
+      "need_excerpt_literal_in_opinion_quote",
+      "semantic_or_target_brand_match_confirmed",
+      "link_reason"
+    ],
+    "primary_key": [
+      "sentence_id",
+      "opinion_id"
+    ],
+    "unit": "excerpt_to_opinion_relation",
+    "sources": "S008",
+    "status": "audit_only"
+  },
+  "c_direct_comparison_pairs": {
+    "path": "data\\c_direct_comparison_pairs.csv",
+    "rows": 0,
+    "fields": [
+      "pair_id",
+      "doc_id",
+      "sentence",
+      "brand_a",
+      "brand_b",
+      "dimension",
+      "winner",
+      "confidence",
+      "source"
+    ],
+    "primary_key": [
+      "pair_id"
+    ],
+    "unit": "explicit_comparison_sentence",
+    "sources": "S009",
+    "status": "audit_only"
+  },
+  "e_events": {
+    "path": "data\\e_events.csv",
+    "rows": 6,
+    "fields": [
+      "event_id",
+      "brand",
+      "event_name",
+      "start_date",
+      "end_date",
+      "event_type",
+      "channel",
+      "source_url",
+      "notes",
+      "event_brand",
+      "evidence_scope",
+      "source_dependency_id"
+    ],
+    "primary_key": [
+      "event_id"
+    ],
+    "unit": "event",
+    "sources": "S010",
+    "status": "audit_only"
+  },
+  "e_event_cases": {
+    "path": "data\\e_event_cases.csv",
+    "rows": 20,
+    "fields": [
+      "event_case_id",
+      "event_id",
+      "doc_id",
+      "case_type",
+      "reason",
+      "source_note_id",
+      "case_source_found_in_A",
+      "source_dependency_id",
+      "source_data_row"
+    ],
+    "primary_key": [
+      "event_case_id"
+    ],
+    "unit": "event_to_source_document_case",
+    "sources": "S011",
+    "status": "audit_only"
+  },
+  "need_e_case_links": {
+    "path": "data\\need_e_case_links.csv",
+    "rows": 2,
+    "fields": [
+      "sentence_id",
+      "doc_id",
+      "event_id",
+      "event_case_id",
+      "case_doc_id",
+      "association_scope",
+      "link_reason",
+      "source_case_reason",
+      "need_sentence_activity_mention_verified",
+      "source_dependency_id"
+    ],
+    "primary_key": [
+      "sentence_id",
+      "event_case_id"
+    ],
+    "unit": "excerpt_to_event_case_relation",
+    "sources": "S011",
+    "status": "audit_only"
+  },
+  "need_e_context_candidates": {
+    "path": "data\\need_e_context_candidates.csv",
+    "rows": 47,
+    "fields": [
+      "sentence_id",
+      "doc_id",
+      "event_id",
+      "doc_primary_brand",
+      "event_brand",
+      "doc_date",
+      "doc_time_source",
+      "days_from_event_start",
+      "window_days",
+      "association_scope",
+      "link_reason",
+      "activity_mention_verified",
+      "causal_claim_allowed",
+      "source_dependency_id"
+    ],
+    "primary_key": [
+      "sentence_id",
+      "event_id"
+    ],
+    "unit": "unverified_excerpt_event_background_candidate",
+    "sources": "S010",
+    "status": "audit_only"
+  },
+  "d_all18_assignments": {
+    "path": "data\\d_all18_assignments.csv",
+    "rows": 5580,
+    "fields": [
+      "sentence_id",
+      "doc_id",
+      "corpus_version",
+      "trial",
+      "model_topic_id",
+      "model_topic_key",
+      "model_confidence",
+      "topic_status",
+      "legacy_label_used_for_fit",
+      "source_dependency_id"
+    ],
+    "primary_key": [
+      "sentence_id",
+      "trial"
+    ],
+    "unit": "excerpt_per_frozen_topic_trial",
+    "sources": "D frozen assignments; see source_dependency_id",
+    "status": "audit_only"
+  },
+  "d_topic_review_overlay": {
+    "path": "data\\d_topic_review_overlay.csv",
+    "rows": 30,
+    "fields": [
+      "corpus_version",
+      "trial",
+      "topic_id",
+      "assigned_texts",
+      "proposed_label",
+      "assistant_semantic_clarity",
+      "assistant_note",
+      "keywords",
+      "representative_ids",
+      "representative_quotes",
+      "v2_overlap_topic_candidates",
+      "v2_review_transferred",
+      "review_provenance",
+      "human_signoff_status",
+      "human_decision",
+      "human_reviewer",
+      "human_comment",
+      "human_signoff_status_original",
+      "normalized_review_state",
+      "review_source_dependency_id",
+      "review_attribution",
+      "human_review_date",
+      "received_at",
+      "review_date_status",
+      "approval_scope"
+    ],
+    "primary_key": [
+      "corpus_version",
+      "trial",
+      "topic_id"
+    ],
+    "unit": "returned_topic_review",
+    "sources": "S032",
+    "status": "separate_review_overlay_not_frozen_edits"
+  },
+  "d_human_label_proposals": {
+    "path": "data\\d_human_label_proposals.csv",
+    "rows": 6,
+    "fields": [
+      "trial",
+      "topic_id",
+      "original_proposed_label",
+      "human_suggested_label",
+      "human_comment",
+      "application_status",
+      "reviewer"
+    ],
+    "primary_key": [
+      "trial",
+      "topic_id"
+    ],
+    "unit": "unapplied_human_semantic_revision",
+    "sources": "S032",
+    "status": "audit_only"
+  },
+  "d_prior18_evidence_review": {
+    "path": "data\\d_prior18_evidence_review.csv",
+    "rows": 18,
+    "fields": [
+      "candidate",
+      "claim_status",
+      "sentence_id",
+      "doc_id",
+      "corpus_group_id",
+      "brand_primary",
+      "raw_excerpt",
+      "legacy_label",
+      "caution",
+      "human_confirmed_new_theme",
+      "comparison_trial",
+      "v2_topic",
+      "v3_topic",
+      "v3_topic_keywords",
+      "evidence_retained",
+      "v3_human_signoff",
+      "evidence_transfer_scope"
+    ],
+    "primary_key": [
+      "sentence_id"
+    ],
+    "unit": "legacy_evidence_quote_review_position",
+    "sources": "S032",
+    "status": "preserve_source_pending_states_no_inferred_signoff"
+  },
+  "d_T14_all8_members": {
+    "path": "data\\d_T14_all8_members.csv",
+    "rows": 8,
+    "fields": [
+      "sentence_id",
+      "doc_id",
+      "note_id",
+      "trial",
+      "model_topic_id",
+      "doc_primary_brand",
+      "raw_excerpt_complete_stored",
+      "source_full_text_raw_A",
+      "source_full_text_clean_A",
+      "historical_source_full_text",
+      "legacy_topic",
+      "legacy_need_type",
+      "stored_excerpt_contains_ellipsis",
+      "scope_note",
+      "human_member_decision",
+      "human_member_reviewer",
+      "human_member_comment",
+      "human_member_review_date"
+    ],
+    "primary_key": [
+      "sentence_id"
+    ],
+    "unit": "all_members_of_frozen_auxiliary_T14",
+    "sources": "S002;S001",
+    "status": "full_member_evidence_pending_human_review"
+  },
+  "c_opinion_duplicate_groups": {
+    "path": "data\\c_opinion_duplicate_groups.csv",
+    "rows": 228,
+    "fields": [
+      "opinion_duplicate_group_id",
+      "doc_id",
+      "member_count",
+      "representative_opinion_id",
+      "duplicate_definition",
+      "dedup_applied_to_source"
+    ],
+    "primary_key": [
+      "opinion_duplicate_group_id"
+    ],
+    "unit": "exact_duplicate_equivalence_class",
+    "sources": "S008",
+    "status": "audit_only"
+  },
+  "c_opinion_duplicate_members": {
+    "path": "data\\c_opinion_duplicate_members.csv",
+    "rows": 319,
+    "fields": [
+      "opinion_id",
+      "opinion_duplicate_group_id",
+      "representative_opinion_id"
+    ],
+    "primary_key": [
+      "opinion_id"
+    ],
+    "unit": "opinion_row_to_equivalence_class",
+    "sources": "S008",
+    "status": "audit_only"
+  },
+  "d_topic_catalog": {
+    "path": "data\\d_topic_catalog.csv",
+    "rows": 176,
+    "fields": [
+      "corpus_version",
+      "trial",
+      "model_topic_id",
+      "model_topic_key",
+      "assigned_texts",
+      "unique_source_docs",
+      "keywords",
+      "topic_status",
+      "source_dependency_id"
+    ],
+    "primary_key": [
+      "model_topic_key"
+    ],
+    "unit": "frozen_trial_topic_including_explicit_outlier",
+    "sources": "per-row source_dependency_id",
+    "status": "audit_only"
+  },
+  "d_manual26_fine_topic_crosswalk": {
+    "path": "data\\d_manual26_fine_topic_crosswalk.csv",
+    "rows": 83,
+    "fields": [
+      "manual26_topic_id",
+      "model_topic_key",
+      "excerpt_count",
+      "source_doc_count",
+      "sentence_ids_json",
+      "mapping_basis",
+      "semantic_equivalence_confirmed"
+    ],
+    "primary_key": [
+      "manual26_topic_id",
+      "model_topic_key"
+    ],
+    "unit": "empirical_legacy_label_and_aux_cluster_comembership",
+    "sources": "D frozen corpus and bertopic_m8_s42_zh assignments",
+    "status": "audit_only"
+  }
+}

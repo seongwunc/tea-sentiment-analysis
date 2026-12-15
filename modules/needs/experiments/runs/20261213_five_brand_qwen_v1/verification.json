@@ -1,0 +1,13 @@
+{
+  "same_204_ids_text_gold": true,
+  "no_truncation": true,
+  "all_raw_inputs_match_frozen_prompt": true,
+  "baselines_and_data_unchanged": true,
+  "UI_and_bawang_workbook_unchanged": true,
+  "environment_packages_unchanged": true,
+  "paid_api_calls": 0,
+  "candidate501_used": false,
+  "reviewed_bawang465_in_frozen_splits": true,
+  "independent_test_opened": false,
+  "no_fewshot_or_fitting": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": {
+    "exactly15previously_pending_topics": true,
+    "30topics_confirmed": true,
+    "topic_decisions_unchanged_15agree15modify": true,
+    "topic_content_preserved": true,
+    "8members_confirmed": true,
+    "member_text_and_decisions_preserved": true,
+    "D0234uncertainty_preserved": true,
+    "15proposals_unapplied": true,
+    "download_identical": true,
+    "workbook_roundtrip": true,
+    "historical_interfaces_unchanged": true,
+    "1294frozen_files_unchanged": true
+  },
+  "frozen_files_checked": 1294,
+  "prior_interface_files_checked": 78,
+  "independent250_read": false
+}

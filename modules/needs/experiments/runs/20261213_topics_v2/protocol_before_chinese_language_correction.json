@@ -1,0 +1,186 @@
+{
+  "frozen_at": "2026-12-13T01:14:11.071293",
+  "primary_seed": 42,
+  "seeds": [
+    42,
+    2026,
+    20261212
+  ],
+  "configs": [
+    {
+      "id": "lda_k6_s42",
+      "method": "lda",
+      "k": 6,
+      "seed": 42
+    },
+    {
+      "id": "lda_k6_s2026",
+      "method": "lda",
+      "k": 6,
+      "seed": 2026
+    },
+    {
+      "id": "lda_k6_s20261212",
+      "method": "lda",
+      "k": 6,
+      "seed": 20261212
+    },
+    {
+      "id": "lda_k10_s42",
+      "method": "lda",
+      "k": 10,
+      "seed": 42
+    },
+    {
+      "id": "lda_k10_s2026",
+      "method": "lda",
+      "k": 10,
+      "seed": 2026
+    },
+    {
+      "id": "lda_k10_s20261212",
+      "method": "lda",
+      "k": 10,
+      "seed": 20261212
+    },
+    {
+      "id": "lda_k14_s42",
+      "method": "lda",
+      "k": 14,
+      "seed": 42
+    },
+    {
+      "id": "lda_k14_s2026",
+      "method": "lda",
+      "k": 14,
+      "seed": 2026
+    },
+    {
+      "id": "lda_k14_s20261212",
+      "method": "lda",
+      "k": 14,
+      "seed": 20261212
+    },
+    {
+      "id": "bertopic_m8_s42",
+      "method": "bertopic",
+      "min_cluster_size": 8,
+      "seed": 42
+    },
+    {
+      "id": "bertopic_m8_s2026",
+      "method": "bertopic",
+      "min_cluster_size": 8,
+      "seed": 2026
+    },
+    {
+      "id": "bertopic_m8_s20261212",
+      "method": "bertopic",
+      "min_cluster_size": 8,
+      "seed": 20261212
+    },
+    {
+      "id": "bertopic_m15_s42",
+      "method": "bertopic",
+      "min_cluster_size": 15,
+      "seed": 42
+    },
+    {
+      "id": "bertopic_m15_s2026",
+      "method": "bertopic",
+      "min_cluster_size": 15,
+      "seed": 2026
+    },
+    {
+      "id": "bertopic_m15_s20261212",
+      "method": "bertopic",
+      "min_cluster_size": 15,
+      "seed": 20261212
+    },
+    {
+      "id": "bertopic_m25_s42",
+      "method": "bertopic",
+      "min_cluster_size": 25,
+      "seed": 42
+    },
+    {
+      "id": "bertopic_m25_s2026",
+      "method": "bertopic",
+      "min_cluster_size": 25,
+      "seed": 2026
+    },
+    {
+      "id": "bertopic_m25_s20261212",
+      "method": "bertopic",
+      "min_cluster_size": 25,
+      "seed": 20261212
+    }
+  ],
+  "corpus_sha256": "6d482915b81e93c8889bcbc8601138b5958dbea2e47a45eccaffe6dfb48473f2",
+  "n": 311,
+  "selection": "seed42 configurations per method: max mean top10 sliding-window NPMI, then diversity, then assigned coverage, then first config. Other seeds stability only; no classification F1 used. All configurations retained.",
+  "lda": {
+    "learning_method": "batch",
+    "max_iter": 40,
+    "doc_topic_prior": "1/K default",
+    "topic_word_prior": "1/K default",
+    "n_jobs": 1
+  },
+  "bertopic": {
+    "umap_n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0.0,
+    "metric": "euclidean",
+    "n_epochs": 200,
+    "n_jobs": 1,
+    "hdbscan_min_samples": 3,
+    "cluster_selection_method": "eom",
+    "prediction_data": true,
+    "nr_topics": null,
+    "calculate_probabilities": false,
+    "representation": "c-TF-IDF same shared word vocabulary, top_n_words10",
+    "outliers": "retain -1; no reduce_outliers or forced reassignment"
+  },
+  "preprocessing": {
+    "jieba_version": "0.42.1",
+    "HMM": false,
+    "brands_added_only_to_remove_as_stopwords": true,
+    "tokens": "Chinese terms length>=2; frozen stopwords; shared unigram vocab min_df1 max_df.85",
+    "no_manual_topic_terms_added": true,
+    "short_filter": "fewer than2 informative tokens removed",
+    "dedup": "normalized exact once; near duplicates>=.9 flagged and retained, report their effect as limitation"
+  },
+  "embedding": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "source_sha256": {
+      "1_Pooling\\config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "config.json": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+      "config_sentence_transformers.json": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8",
+      "download_manifest.json": "ddc305fc6a8e606bdaa7b7b1df64119bae042ef586c03b5120d62acb9bc8584c",
+      "model.safetensors": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+      "modules.json": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+      "README.md": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23",
+      "sentence_bert_config.json": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f",
+      "source_metadata.json": "93d00f4dbdc5b0ca69ef8de8e528d6c078f9946efd6380a0d350fcc736469612",
+      "special_tokens_map.json": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+      "tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+      "tokenizer_config.json": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b",
+      "unigram.json": "71b44701d7efd054205115acfa6ef126c5d2f84bd3affe0c59e48163674d19a6"
+    },
+    "device": "cuda FP32",
+    "encoding": "native max_seq_length; long texts split by fast-tokenizer character offsets into <=limit chunks; token-count weighted normalized mean, no suffix truncation"
+  },
+  "coherence": {
+    "name": "c_npmi",
+    "reference": "same corpus segmented token lists, contiguous windows20; short texts one window",
+    "pair_formula": "ln(P(wi,wj)/(P(wi)*P(wj)))/(-ln(P(wi,wj))); zero co-occurrence=-1; no smoothing; top10 words; per-topic pair mean then unweighted topic mean; exclude outlier topic",
+    "evaluation_scope": "in-sample unsupervised intrinsic diagnostic, not generalization accuracy"
+  },
+  "diversity": "unique words among top10 lists / total words in those lists; exclude outlier -1",
+  "stability": "all seed pairs, Hungarian mean keyword-Jaccard with unmatched topics scored0; ARI on commonly non-outlier documents and all-doc ARI separately; coverage reported",
+  "classification_policy": "BERT42 provisional candidate only, no further dev204 F1 selection",
+  "independent_test_opened": false,
+  "B_sentiment_used": false,
+  "paid_api_calls": 0
+}

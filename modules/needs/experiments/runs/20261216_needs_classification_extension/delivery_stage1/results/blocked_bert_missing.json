@@ -1,0 +1,57 @@
+{
+  "doc_id": "DEMO_explicit",
+  "text": "这杯奶茶太甜了，希望以后可以增加三分糖选项。",
+  "brand": "演示品牌",
+  "source": "synthetic_functional_demo",
+  "record_id": "explicit",
+  "binary_prediction": null,
+  "binary_model": "frozen_tfidf_lr_v2",
+  "binary_score": null,
+  "binary_comparators": {},
+  "binary_disagreement": null,
+  "type_candidate": null,
+  "type_prediction": null,
+  "type_model": "extension_v1:tfidf_lr",
+  "type_score": null,
+  "type_candidates": [],
+  "formal_topic_prediction": null,
+  "topic_candidate": null,
+  "topic_method": "frozen_MiniLM_nearest_confirmed_example_extension_v1",
+  "topic_score": null,
+  "topic_top3": [],
+  "topic_tfidf_top3": [],
+  "topic_unknown": null,
+  "status": "blocked_resource_error",
+  "requires_human_review": true,
+  "human_confirmed": false,
+  "review_reasons": [],
+  "errors": [
+    "resource_validation_failed"
+  ],
+  "resource_errors": [
+    {
+      "resource": "bert_comparator",
+      "path": "delivery_nonexistent_bert.bin",
+      "error": "FileNotFoundError: delivery_nonexistent_bert.bin"
+    }
+  ],
+  "pipeline_version": "d_needs_delivery_stage1_v1",
+  "resource_catalog_sha256": "708abbfc0fa96386f4584f52c2ac5841807fd70e3ad08d5e637787dade4c7972",
+  "model_versions": {
+    "binary_tfidf": "five_brand_baselines_v2/tfidf_lr/lr_02",
+    "rules": "frozen_rules_v1",
+    "type_tfidf_lr": "extension_20261216/type_tfidf_lr",
+    "topic_index": "extension_20261216/reference397",
+    "semantic_encoder": "paraphrase-multilingual-MiniLM-L12-v2/local_snapshot",
+    "bert_comparator": "bert_v4/seed42/selected_epoch1"
+  },
+  "inference_device": "cpu",
+  "score_interpretation": "uncalibrated classifier probabilities / cosine similarities; not satisfaction, severity or opportunity scores",
+  "input_metadata": {
+    "record_id": "explicit",
+    "doc_id": "DEMO_explicit",
+    "brand": "演示品牌",
+    "source": "synthetic_functional_demo",
+    "source_url": "demo://explicit"
+  }
+}

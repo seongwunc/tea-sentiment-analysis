@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "all_four_same204_ids_text_gold_order": true,
+  "all_four_overall_and_20_brand_metrics_independently_recomputed": true,
+  "per_class_metrics_independently_checked": true,
+  "original_prompt_file_byte_identical": true,
+  "original_parser_and_messages_ast_identical": true,
+  "same_model_revision_weights_and_inference_settings": true,
+  "original_fallback_policy_unchanged": true,
+  "all204_strict_parse_status_reasons_and_fallbacks_verified": true,
+  "format_counts_and_valid_only_metrics_checked": true,
+  "one_primary_generation_attempt_each": true,
+  "primary_invocation_completed_id_union_order_exact204": true,
+  "synthetic_parser_prompt_tests_passed": true,
+  "pip_check": "No broken requirements found.",
+  "environment_unchanged": true,
+  "baselines_and_UI_unchanged": true,
+  "independent_test_opened": false,
+  "metrics_evidence": {
+    "rules_v1": {
+      "fractions": {
+        "precision": "25/29",
+        "recall": "25/71",
+        "f1": "1/2",
+        "macro_f1": "103/154",
+        "accuracy": "77/102"
+      },
+      "n": 204
+    },
+    "tfidf_lr": {
+      "fractions": {
+        "precision": "24/37",
+        "recall": "48/71",
+        "f1": "96/145",
+        "macro_f1": "28139/38135",
+        "accuracy": "155/204"
+      },
+      "n": 204
+    },
+    "bert_seed42_primary": {
+      "fractions": {
+        "precision": "23/28",
+        "recall": "46/71",
+        "f1": "92/127",
+        "macro_f1": "28547/35687",
+        "accuracy": "169/204"
+      },
+      "n": 204
+    },
+    "qwen_1_5b_zero_shot": {
+      "fractions": {
+        "precision": "55/122",
+        "recall": "55/71",
+        "f1": "110/193",
+        "macro_f1": "24563/41495",
+        "accuracy": "121/204"
+      },
+      "n": 204
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "health 77060 docs",
+      "status": "PASS"
+    },
+    {
+      "check": "original HTML route and all visualization anchors",
+      "status": "PASS",
+      "bytes": 79209
+    },
+    {
+      "check": "bootstrap authority",
+      "status": "PASS"
+    },
+    {
+      "check": "five-brand filter API and source evidence",
+      "status": "PASS",
+      "combined_rows": 180,
+      "bawang_rows": 58,
+      "authority_docs": 77060
+    },
+    {
+      "check": "browser original visualization iframe and all charts filled",
+      "status": "PASS",
+      "result": {
+        "iframeCount": 1,
+        "anchors": {
+          "typesChart": true,
+          "topicChart": true,
+          "opportunityChart": true,
+          "heatmap": true,
+          "trendChart": true,
+          "evidence": true,
+          "ideas": true
+        },
+        "filled": {
+          "typesChart": true,
+          "topicChart": true,
+          "opportunityChart": true,
+          "heatmap": true,
+          "trendChart": true,
+          "evidence": true,
+          "ideas": true
+        },
+        "bodyText": "Module 03 · 消费者需求洞察\n奶茶消费者需求洞察\n\n从已确认的原句出发，比较五个品牌的需求类型、主题、机会与月度变化。选择品牌即可查看对应证据。\n\n400\n需求句\n391\n来源文档\n26\n需求主题\n5\n品牌覆盖\n全部品牌\n喜茶\n蜜雪冰城\n霸王茶姬\n茉莉奶白\n一点点\n需求洞察 / 03\n01 需求类型\n02 主题分布\n03 机会与品牌\n04 时间与证据\n\n01 · NEED TYPES\n\n先看消费者遇到了什么\n\n痛点、未满足、期望和建议均来自这批已确认的需求句；切换品牌后统计同步更新。\n\n需求类型分布\n痛点\n312\n未满足\n41\n期望\n42\n建议\n5\n本次样本的发现\n391\n有需求的文档\n一篇来源文档可提出多个需求\n88%\n痛点与未满足占比\n按本批需求句计数\n口味改进\n最常见主题\n199 篇来源文档命中\n\n02 · DEMAND TOPICS\n\n哪些需求反复出现\n\n同一文档对同一主题只计一次；主题可同时出现在一篇文档中，因此各主题占比不要求相加为 100%。\n\n高频主题 · 命中文档数\n口味改进\n199\n回归旧品\n61\n减少甜度\n40\n分量不足\n12\n降低价格\n12\n服务改进\n9\n咖啡因\n9\n配料升级\n7\n品控稳定\n7\n出餐速度\n6\n奶香调整\n5\n\n03 · OPPORTUNITY\n\n需求频次 × 不满程度\n\n频次和不满只用于当前标注样本的相对排序；每个圆点代表一个需求主题，悬停可看数值。\n\n需求机会分布\n主题频次（相对最大主题）\n不满比例\n圆越大，命中的文档越多\n前五个值得跟进的主题\n口味改进\n1.98\n回归旧品\n0.5\n减少甜度\n0.4\n分量不足\n0.12\n降低价格\n0.11\n五品牌主题对照 · 命中文档数\n主题\t喜茶\t蜜雪冰城\t霸王茶姬\t茉莉奶白\t一点点\n口味改进\t\n33\n\t\n38\n\t\n42\n\t\n45\n\t\n41\n\n回归旧品\t\n11\n\t\n16\n\t\n9\n\t\n10\n\t\n15\n\n减少甜度\t\n4\n\t\n14\n\t\n1\n\t\n5\n\t\n16\n\n分量不足\t\n3\n\t\n6\n\t\n·\n\t\n2\n\t\n1\n\n降低价格\t\n4\n\t\n2\n\t\n1\n\t\n1\n\t\n4\n\n服务改进\t\n1\n\t\n3\n\t\n1\n\t\n1\n\t\n3\n\n咖啡因\t\n2\n\t\n·\n\t\n3\n\t\n2\n\t\n2\n\n配料升级\t\n4\n\t\n·\n\t\n·\n\t\n1\n\t\n2\n\n04 · EVIDENCE & TIME\n\n变化与原句\n\n月度趋势按已标注文档统计。下"
+      }
+    },
+    {
+      "check": "original five-brand selector changes chart content",
+      "status": "PASS"
+    },
+    {
+      "check": "new evidence panel retained below original visualization",
+      "status": "PASS"
+    }
+  ],
+  "console_errors": [],
+  "restoration_reason": "Original needs HTML remained intact but was placed inside a closed details element after the new evidence panel",
+  "old_report_scope": "400需求摘录、391来源文档、原26个人工主题、旧机会图；仅作历史可视化口径",
+  "new_panel_scope": "topics_v3细粒度证据、A权威77060文档筛选、跨模块证据"
+}

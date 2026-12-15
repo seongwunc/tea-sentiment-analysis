@@ -1,0 +1,252 @@
+{
+  "checks": [
+    {
+      "name": "catalog_malformed_fails_closed",
+      "passed": true,
+      "result": {
+        "doc_id": "DEMO_failure",
+        "text": "希望减少甜度",
+        "brand": null,
+        "source": "synthetic_functional_demo",
+        "record_id": null,
+        "binary_prediction": null,
+        "binary_model": "frozen_tfidf_lr_v2",
+        "binary_score": null,
+        "binary_comparators": {},
+        "binary_disagreement": null,
+        "type_candidate": null,
+        "type_prediction": null,
+        "type_model": "extension_v1:tfidf_lr",
+        "type_score": null,
+        "type_candidates": [],
+        "formal_topic_prediction": null,
+        "topic_candidate": null,
+        "topic_method": "frozen_MiniLM_nearest_confirmed_example_extension_v1",
+        "topic_score": null,
+        "topic_top3": [],
+        "topic_tfidf_top3": [],
+        "topic_unknown": null,
+        "status": "blocked_resource_error",
+        "requires_human_review": true,
+        "human_confirmed": false,
+        "review_reasons": [
+          "brand_not_supplied_not_inferred"
+        ],
+        "errors": [
+          "resource_validation_failed"
+        ],
+        "resource_errors": [
+          {
+            "resource": "catalog",
+            "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)"
+          }
+        ],
+        "pipeline_version": "d_needs_delivery_stage1_v1",
+        "resource_catalog_sha256": "9ff0e9578c9d552b1b05b559fb60c457559ddb52484bc0532abba80266e28b89",
+        "model_versions": {},
+        "inference_device": "cpu",
+        "score_interpretation": "uncalibrated classifier probabilities / cosine similarities; not satisfaction, severity or opportunity scores",
+        "input_metadata": {
+          "doc_id": "DEMO_failure",
+          "source": "synthetic_functional_demo"
+        }
+      }
+    },
+    {
+      "name": "catalog_missing_fails_closed",
+      "passed": true,
+      "result": {
+        "doc_id": "DEMO_failure",
+        "text": "希望减少甜度",
+        "brand": null,
+        "source": "synthetic_functional_demo",
+        "record_id": null,
+        "binary_prediction": null,
+        "binary_model": "frozen_tfidf_lr_v2",
+        "binary_score": null,
+        "binary_comparators": {},
+        "binary_disagreement": null,
+        "type_candidate": null,
+        "type_prediction": null,
+        "type_model": "extension_v1:tfidf_lr",
+        "type_score": null,
+        "type_candidates": [],
+        "formal_topic_prediction": null,
+        "topic_candidate": null,
+        "topic_method": "frozen_MiniLM_nearest_confirmed_example_extension_v1",
+        "topic_score": null,
+        "topic_top3": [],
+        "topic_tfidf_top3": [],
+        "topic_unknown": null,
+        "status": "blocked_resource_error",
+        "requires_human_review": true,
+        "human_confirmed": false,
+        "review_reasons": [
+          "brand_not_supplied_not_inferred"
+        ],
+        "errors": [
+          "resource_validation_failed"
+        ],
+        "resource_errors": [
+          {
+            "resource": "catalog",
+            "error": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\wongc\\\\tea-sentiment-analysis-integration\\\\modules\\\\needs\\\\experiments\\\\runs\\\\20261216_needs_classification_extension\\\\delivery_stage1\\\\examples\\\\missing_catalog_check.json'"
+          }
+        ],
+        "pipeline_version": "d_needs_delivery_stage1_v1",
+        "resource_catalog_sha256": null,
+        "model_versions": {},
+        "inference_device": "cpu",
+        "score_interpretation": "uncalibrated classifier probabilities / cosine similarities; not satisfaction, severity or opportunity scores",
+        "input_metadata": {
+          "doc_id": "DEMO_failure",
+          "source": "synthetic_functional_demo"
+        }
+      }
+    },
+    {
+      "name": "nested_source_metadata_retained",
+      "passed": true,
+      "result": {
+        "doc_id": "DEMO_nested",
+        "text": "这杯奶茶太甜了，希望以后可以增加三分糖选项。",
+        "brand": "演示品牌",
+        "source": {
+          "platform": "synthetic",
+          "ref": "demo_only"
+        },
+        "binary_prediction": 1,
+        "binary_model": "frozen_tfidf_lr_v2",
+        "binary_score": 0.5739781392682386,
+        "binary_comparators": {
+          "rules": {
+            "prediction": "1",
+            "matched_rules": "explicit_expectation|taste_dissatisfaction",
+            "matched_evidence": "希望|太甜",
+            "suppressed_evidence": ""
+          },
+          "tfidf": {
+            "prediction": 1,
+            "probability_need": 0.5739781392682386
+          }
+        },
+        "binary_disagreement": false,
+        "type_prediction": null,
+        "type_candidate": "痛点",
+        "type_model": "extension_v1:tfidf_lr",
+        "type_score": 0.4627560715348637,
+        "type_score_kind": "uncalibrated_model_probability",
+        "formal_topic_prediction": null,
+        "topic_candidate": "口味改进",
+        "topic_method": "frozen_MiniLM_nearest_confirmed_example_extension_v1",
+        "topic_score": 0.7910219430923462,
+        "topic_unknown": true,
+        "status": "pending_review",
+        "requires_human_review": true,
+        "human_confirmed": false,
+        "review_reasons": [
+          "all_extension_predictions_are_unconfirmed",
+          "type_low_confidence_uncalibrated_policy",
+          "topic_unresolved_not_proof_of_novelty",
+          "topic_retrieval_requires_manual_semantic_check"
+        ],
+        "errors": [],
+        "type_margin": 0.21390483391874043,
+        "topic_margin": 0.012328565120697021,
+        "topic_top3": [
+          {
+            "label": "口味改进",
+            "score": 0.7910219430923462,
+            "reference_id": "400:D0259-01",
+            "doc_id": "n_6aeb4a7c000000000e027f47",
+            "reference_text": "怎么会有一杯这么难喝的奶茶"
+          },
+          {
+            "label": "减少甜度",
+            "score": 0.7786933779716492,
+            "reference_id": "400:N0038",
+            "doc_id": "c_6ab869980000000008033636",
+            "reference_text": "这杯我真吸不来 太甜了 不加糖也甜到发麻"
+          },
+          {
+            "label": "增加甜度",
+            "score": 0.7247257232666016,
+            "reference_id": "400:N0066",
+            "doc_id": "c_698c24e8000000000f02bb1c",
+            "reference_text": "我的三分糖 一点不甜 好难喝 这个最难喝的新品[捂脸R]"
+          }
+        ],
+        "topic_tfidf_top3": [
+          {
+            "label": "减少甜度",
+            "score": 0.3371409588343608,
+            "reference_id": "400:D0427-01",
+            "doc_id": "c_6ac495e3000000000b000ead",
+            "reference_text": "三分糖都太甜了"
+          },
+          {
+            "label": "口味改进",
+            "score": 0.130892696365348,
+            "reference_id": "400:D0406-01",
+            "doc_id": "c_6af81ddc000000003101fd75",
+            "reference_text": "冰的三分糖豆乳，巨难喝"
+          },
+          {
+            "label": "区域覆盖",
+            "score": 0.12025225319240021,
+            "reference_id": "400:D0444-01",
+            "doc_id": "c_6a1f9871000000002a006916",
+            "reference_text": "我也好喜欢针王和开心果的，希望能开到长沙来[害羞R]"
+          }
+        ],
+        "record_id": null,
+        "type_candidates": [
+          {
+            "label": "痛点",
+            "score": 0.4627560715348637
+          },
+          {
+            "label": "期望",
+            "score": 0.24885123761612327
+          },
+          {
+            "label": "建议",
+            "score": 0.16363296702092156
+          },
+          {
+            "label": "未满足",
+            "score": 0.12475972382809149
+          }
+        ],
+        "pipeline_version": "d_needs_delivery_stage1_v1",
+        "resource_catalog_sha256": "58fa5b3fe134be060622624924bac22d997bc973e685c14421c314168ebfc19e",
+        "model_versions": {
+          "binary_tfidf": "five_brand_baselines_v2/tfidf_lr/lr_02",
+          "rules": "frozen_rules_v1",
+          "type_tfidf_lr": "extension_20261216/type_tfidf_lr",
+          "topic_index": "extension_20261216/reference397",
+          "semantic_encoder": "paraphrase-multilingual-MiniLM-L12-v2/local_snapshot"
+        },
+        "inference_device": "cpu",
+        "score_interpretation": "uncalibrated classifier probabilities / cosine similarities; not satisfaction, severity or opportunity scores",
+        "input_metadata": {
+          "doc_id": "DEMO_nested",
+          "brand": "演示品牌",
+          "source": {
+            "platform": "synthetic",
+            "ref": "demo_only"
+          },
+          "custom_trace": {
+            "batch": "demo"
+          }
+        }
+      }
+    },
+    {
+      "name": "delivery_python_sources_syntax",
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "failed": 0
+}

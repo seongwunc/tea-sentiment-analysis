@@ -1,0 +1,12 @@
+{
+  "environments": [
+    {
+      "name": ".venv-topics",
+      "base_python": "C:\\Users\\wongc\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "package_lines": 54,
+      "environment_recreated_at_destination": true
+    }
+  ],
+  "seconds": 8.793851852416992,
+  "base_python_required_on_other_computers": true
+}

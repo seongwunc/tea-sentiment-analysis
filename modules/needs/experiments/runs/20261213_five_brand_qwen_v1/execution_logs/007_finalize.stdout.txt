@@ -1,0 +1,66 @@
+{
+  "status": "LOCAL_LLM_COMPLETE",
+  "dev": {
+    "n": 204,
+    "positive_class": "1=has_need",
+    "precision": 0.45081967213114754,
+    "recall": 0.7746478873239436,
+    "f1": 0.5699481865284973,
+    "macro_f1": 0.5919508374502952,
+    "accuracy": 0.5931372549019608,
+    "per_class": {
+      "0": {
+        "precision": 0.8048780487804879,
+        "recall": 0.49624060150375937,
+        "f1": 0.6139534883720931,
+        "support": 133
+      },
+      "1": {
+        "precision": 0.45081967213114754,
+        "recall": 0.7746478873239436,
+        "f1": 0.5699481865284973,
+        "support": 71
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "row": "gold",
+      "column": "prediction",
+      "matrix": [
+        [
+          66,
+          67
+        ],
+        [
+          16,
+          55
+        ]
+      ],
+      "TN": 66,
+      "FP": 67,
+      "FN": 16,
+      "TP": 55
+    },
+    "zero_division_policy": 0
+  },
+  "successful_parses": 148,
+  "cost": {
+    "paid_api_calls": 0,
+    "api_input_tokens_billed": 0,
+    "api_output_tokens_billed": 0,
+    "api_fee_cny": 0,
+    "local_input_tokens": 64679,
+    "local_generated_tokens_including_eos": 1284,
+    "output_token_accounting": "exact locally generated IDs including EOS; failed runtime output count may be unknown, not asserted measured zero",
+    "unknown_output_token_rows": 0,
+    "inference_seconds_excluding_loads": 90.23218710019137,
+    "electricity_fee_cny": null,
+    "electricity_note": "not metered; local inference is zero API fee, not zero total hardware/electricity cost",
+    "model_weight_download_bytes": 3087467144,
+    "peak_gpu_memory_bytes": 3223041536,
+    "privacy": "model downloaded, comments inferred locally offline; no external text transmission"
+  }
+}

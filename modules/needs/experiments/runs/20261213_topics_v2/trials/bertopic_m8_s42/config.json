@@ -1,0 +1,6 @@
+{
+  "id": "bertopic_m8_s42",
+  "method": "bertopic",
+  "min_cluster_size": 8,
+  "seed": 42
+}

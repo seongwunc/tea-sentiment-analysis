@@ -1,0 +1,176 @@
+--- before/needsChartsView.ts
++++ after/needsChartsView.ts
+@@ -20,15 +20,14 @@
+ .chart-dialog{max-width:min(620px,calc(100vw - 32px));width:100%;max-height:80vh;overflow:auto;margin:auto;padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:14px/1.9 system-ui,sans-serif}.chart-dialog::backdrop{background:rgba(20,40,30,.35)}.chart-dialog h3{font-size:18px;margin:0 0 12px}.chart-dialog p{margin:10px 0}.chart-dialog button{float:right;background:var(--mint);border:1px solid var(--line);color:#2f6b4f;padding:5px 12px;border-radius:4px;cursor:pointer}
+ @media(max-width:700px){:is(#types,#brands) .panel,#opportunity .chart-refine-panel{padding:14px}#heatmap .hm-t{min-width:600px}}
+ 
+-/* Brand-first business reading; existing statistical charts remain available on demand. */
+-.brand-reading{grid-column:1/-1;min-width:0}.brand-reading h3{margin-top:0}.brand-reading .brand-lead{font-size:17px;line-height:1.8;margin:4px 0 16px;color:var(--ink)}
+-.brand-overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.brand-overview-card,.brand-need-card{padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:0}
+-.brand-overview-card h4,.brand-need-card h4{margin:0 0 10px;font-size:19px;color:#2f6b4f}.brand-overview-card p,.brand-need-card p{font-size:14px;line-height:1.85;margin:8px 0}.brand-need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+-.brand-reading blockquote{margin:14px 0;padding:12px 14px;border-left:3px solid #2f6b4f;background:var(--mint);font-size:14px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere;max-height:185px;overflow:auto}.brand-reading small{display:block;font-size:12px;color:var(--muted);line-height:1.8;overflow-wrap:anywhere}
+-.brand-topic-list{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.brand-topic-list span{background:var(--mint);border:1px solid var(--line);padding:4px 8px;border-radius:4px;font-size:12px}
+-.brand-need-card .comparison{padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.brand-reading button{font:600 13px/1.6 system-ui,sans-serif;color:#2f6b4f;background:var(--mint);border:1px solid var(--line);border-radius:5px;padding:8px 12px;cursor:pointer}.brand-reading button:focus-visible{outline:2px solid #a07828;outline-offset:3px}
+-.brand-validation{padding-top:10px;margin-top:12px;border-top:1px solid var(--line)}.brand-auxiliary{grid-column:1/-1;min-width:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:14px 18px}.brand-auxiliary>summary{cursor:pointer;color:#2f6b4f;font-size:14px;font-weight:600;line-height:1.8}.brand-auxiliary[open]>summary{margin-bottom:16px}.brand-auxiliary>.cols{margin-top:12px}.brand-auxiliary>.panel{margin-top:16px}.brand-auxiliary .panel{min-width:0}.brand-reading .business-muted{font-size:12px}
+-@media(max-width:1200px){.brand-need-grid{grid-template-columns:1fr}.brand-reading blockquote{max-height:145px}}@media(max-width:760px){.brand-overview-grid{grid-template-columns:1fr}.brand-overview-card,.brand-need-card{padding:16px}}
++/* D-only final business hierarchy */
++#types .rowbar{cursor:pointer;border-radius:4px;padding:5px 0}#types .rowbar:hover{background:var(--mint)}#types .rowbar:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
++#types .rowbar .value{font-variant-numeric:tabular-nums}.need-summary{display:flex;gap:24px;flex-wrap:wrap;margin:0 0 24px;padding:16px 0;border-bottom:1px solid var(--line)}.need-summary strong{font-size:25px;color:var(--accent);font-variant-numeric:tabular-nums}.need-summary span{font-size:13px;color:var(--muted)}
++.need-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.need-actions button,.topic-expand{background:var(--mint);border:1px solid var(--line);color:var(--accent);border-radius:5px;padding:8px 12px;font-size:13px;cursor:pointer}
++#types .cols{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}#typesChart .rowbar{margin:9px 0}.history-trend{grid-column:1/-1;border:1px solid var(--line);padding:16px;border-radius:8px;background:var(--surface)}.history-trend>summary{color:var(--accent);font-weight:600;cursor:pointer}.history-trend .panel{margin-top:16px}
++.need-explorer-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}#needClues{max-height:530px;overflow:auto}#clueDetail{margin:0;padding:18px;border:1px solid var(--line);border-radius:7px;background:var(--surface);min-width:0}#clueDetail h4{font-size:21px;color:var(--accent);margin:0 0 12px}#clueDetail .clue-boundary{font-size:13px;padding:10px;border-left:3px solid #a07828;background:#f7f3e9}#clueDetail blockquote{font-size:14px;max-height:180px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
++.need-reader{margin:0 auto;bottom:auto;left:0;right:0;width:min(960px,calc(100vw - 32px));max-width:960px;max-height:86vh;padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);overflow:auto}.need-reader::backdrop{background:rgba(15,40,29,.4)}.need-reader .panel{padding:8px;border:0}.reader-close{float:right;padding:8px 13px;border:1px solid var(--line);border-radius:5px;background:var(--mint);color:var(--accent);cursor:pointer}.need-reader .business-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.need-reader .business-controls input{min-width:0}.need-reader #evidence .quote>p{max-height:240px;overflow:auto}
++@media(max-width:1000px){.need-explorer-layout,#types .cols{grid-template-columns:1fr}.need-reader .business-controls{grid-template-columns:1fr}#needClues{max-height:320px}}
+ `;
+ export const NEEDS_CHARTS_JS = String.raw`
+ (function(){
+@@ -46,8 +45,8 @@
+  const globalNote=d.querySelector('.business-note');globalNote.textContent='历史正式需求样本：400段原句 · 391篇来源文档 · 26类人工主题。本报告品牌按钮控制历史统计；顶部主品牌、竞品、日期和品类控制细分线索及其补充证据，两套筛选独立。';
+  const info={
+  types:{title:'需求概览 · 数据口径',text:['类型分布统计当前报告品牌范围内的历史摘录段数；四类原标签不变。同一文档可有多段摘录。','主题频次按同主题唯一来源文档ID去重；跨主题文档可重叠。400段历史摘录合并后形成399条标准记录，本图沿用原400段摘录，不与310段探索语料相加。','样本经候选线索筛选，不代表所有消费者或市场总体；原标签不等同每段都含明确改进请求。']},
+- brands:{title:'品牌差异 · 数据口径',text:['每个单元格为同品牌、同正式主题的唯一来源文档数；分母为该品牌在历史400段范围内所有唯一需求来源文档数。','全表对照相同历史样本范围的五品牌；报告内单品牌按钮只改变优先显示的主题行，不把其他品牌分母变成零。顶部日期、品类条件不筛选本历史表。','品牌内占比＝主题命中文档数÷该品牌纳入文档数。同文档可含多个主题，占比不要求合计100%；不代表市场份额、投诉率或品牌质量。','下划线加粗标出各品牌在痛点/未满足摘录范围内按文档数排序的前三主题；单元格仍统计该主题全部历史类型。点击品牌可查看这三项的痛点范围和全部类型文档数。']},
+- opportunity:{title:'历史探索与月度趋势 · 数据口径',text:['散点横轴为主题唯一来源文档数÷当前品牌范围最大主题文档数（相对频次）；纵轴为该主题痛点或未满足摘录段数÷该主题全部摘录段数。分子分母是历史人工类型标签，不是B模块情感预测，也不是消费者满意度。','散点保留频次最多14个主题；半径沿用5＋12×√相对频次。点位不加抖动，标签可用引导线避让。主题重叠可通过悬停或键盘聚焦核查数值。','旧排名使用相对频次×（1＋标签占比），没有经过正式机会评分验证且与频次图重复，因此已从业务页面移除；原报告与历史计算均保留。','月度趋势沿用当前报告品牌中最后12个有样本月份、频次前三主题。每点按主题和月份对来源文档ID去重。历史月份来自原摘录，未受顶部日期条件筛选；A文档底座截至2026-11-22，11月不完整。','月度样本量受采样方式影响，趋势仅反映当前样本分布。不能据后期数量较多认定需求持续增长。B情感正式版本未统一，本页没有生成新版正式机会分数。']}
++ brands:{title:'品牌差异 · 数据口径',text:['每个单元格为同品牌、同正式主题的唯一来源文档数；分母为该品牌在历史400段范围内所有唯一需求来源文档数。','全表对照相同历史样本范围的五品牌；报告内单品牌按钮只改变优先显示的主题行，不把其他品牌分母变成零。顶部日期、品类条件不筛选本历史表。','品牌内占比＝主题命中文档数÷该品牌纳入文档数。同文档可含多个主题，占比不要求合计100%；不代表市场份额、投诉率或品牌质量。','下划线加粗标出各品牌在全部历史需求范围内占比最高的前三主题；同品牌分母相同，因此与文档数前三一致。点击品牌查看数量与占比，点击单元格查对应原句。']},
++ opportunity:{title:'具体需求与历史变化 · 数据口径',text:['细分需求仅使用310段探索摘录中的明确成员；左侧方向依据已审阅原句ID配置，不按关键词自动归类，不替代26类正式主题。','原句代表当前筛选内的具体反馈。混杂组不能整体视为单一需求，主观体验不证明卫生、制作或医学因果。','历史趋势按主题和月份对来源文档ID去重；仅随报告内品牌按钮变化，不随顶部日期或品类筛选。2026年11月仅截至22日，样本分布受采样方式影响。','当前证据不足以验证满足度、行业空白或竞品产品短板；本页不提供正式机会评分。']}
+  };
+  const dialog=d.createElement('dialog');dialog.className='chart-dialog';dialog.innerHTML='<button type="button" aria-label="关闭数据口径">关闭</button><h3></h3><div></div>';d.body.appendChild(dialog);dialog.querySelector('button').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+  sections.forEach(id=>{const button=d.createElement('button');button.className='chart-scope-button';button.type='button';button.textContent='ⓘ 数据口径';button.onclick=()=>{dialog.querySelector('h3').textContent=info[id].title;dialog.querySelector('div').innerHTML=info[id].text.map(t=>'<p>'+esc(t)+'</p>').join('');dialog.showModal();};$(id).querySelector('.cols').before(button);});
+@@ -61,18 +60,18 @@
+  const heatScale=d.createElement('div');heatScale.className='heat-scale';$('heatmap').after(heatScale);
+  const heatDetail=d.createElement('div');heatDetail.className='heat-detail';heatDetail.setAttribute('aria-live','polite');heatScale.after(heatDetail);
+  const brandDen=b=>uniqueDocs(ROWS.filter(r=>r.brand===b));
+- const brandPainStats=b=>topicStats(ROWS.filter(r=>r.brand===b&&(r.type==='痛点'||r.type==='未满足'))).slice(0,3);
+- function heatCaption(b){const top=brandPainStats(b);return esc(b)+' · 历史需求来源 '+brandDen(b)+' 篇；痛点/未满足前三主题：'+top.map(t=>esc(t.topic)+' '+t.docs+'篇（全类型 '+uniqueDocs(ROWS.filter(r=>r.brand===b&&r.topic===t.topic))+'篇）').join('；')+'。';}
++ const brandPainStats=b=>topicStats(ROWS.filter(r=>r.brand===b)).slice(0,3);
++ function heatCaption(b){const top=brandPainStats(b);return esc(b)+' · 历史需求来源 '+brandDen(b)+' 篇；样本内占比前三主题：'+top.map(t=>esc(t.topic)+' '+t.docs+'篇（'+(100*t.docs/brandDen(b)).toFixed(1)+'%）').join('；')+'。';}
+  renderHeatmap=function(stats){
+   const topicSet=new Set(stats.slice(0,8).map(t=>t.topic));BRANDS.forEach(b=>brandPainStats(b).forEach(t=>topicSet.add(t.topic)));
+   const topics=[...topicSet],cells=topics.flatMap(t=>BRANDS.map(b=>{const n=uniqueDocs(ROWS.filter(r=>r.brand===b&&r.topic===t)),den=brandDen(b);return {t,b,n,den,share:den?n/den:0};}));
+   const max=Math.max(1e-9,...cells.map(c=>heatMode==='share'?c.share:c.n));
+-  $('heatmap').innerHTML='<table class="hm-t"><thead><tr><th>正式需求主题</th>'+BRANDS.map(b=>'<th><button type="button" class="brand-head" data-heat-brand="'+esc(b)+'" title="查看'+esc(b)+'痛点前三主题">'+esc(b)+'<br><small>纳入 '+brandDen(b)+' 篇</small></button></th>').join('')+'</tr></thead><tbody>'+topics.map(t=>'<tr><td>'+esc(t)+'</td>'+BRANDS.map(b=>{const c=cells.find(c=>c.t===t&&c.b===b),v=heatMode==='share'?c.share:c.n,ratio=v/max,top=brandPainStats(b).some(x=>x.topic===t),label=c.n?(heatMode==='share'?(c.share*100).toFixed(1)+'%':c.n+''):'—',tip=t+' · '+b+'：命中 '+c.n+'篇 / 品牌纳入 '+c.den+'篇，品牌内占比 '+(c.share*100).toFixed(1)+'%'+(top?'；痛点/未满足前三主题':'');return '<td><button type="button" class="heat-cell" data-brand="'+esc(b)+'" data-topic="'+esc(t)+'" data-count="'+c.n+'" data-den="'+c.den+'" data-share="'+c.share+'" data-value="'+v+'" data-top="'+top+'" style="background:'+(c.n?'rgba(47,107,79,'+(.08+.72*ratio).toFixed(3)+')':'#f3f4ef')+';color:'+(ratio>.65&&c.n?'#fff':'var(--ink)')+'" title="'+esc(tip)+'" aria-label="'+esc(tip)+'">'+label+'</button></td>';}).join('')+'</tr>').join('')+'</tbody></table>';
++  $('heatmap').innerHTML='<table class="hm-t"><thead><tr><th>正式需求主题</th>'+BRANDS.map(b=>'<th><button type="button" class="brand-head" data-heat-brand="'+esc(b)+'" title="查看'+esc(b)+'需求前三主题">'+esc(b)+'<br><small>纳入 '+brandDen(b)+' 篇</small></button></th>').join('')+'</tr></thead><tbody>'+topics.map(t=>'<tr><td>'+esc(t)+'</td>'+BRANDS.map(b=>{const c=cells.find(c=>c.t===t&&c.b===b),v=heatMode==='share'?c.share:c.n,ratio=v/max,top=topicStats(ROWS.filter(r=>r.brand===b)).slice(0,3).some(x=>x.topic===t),label=c.n?(heatMode==='share'?(c.share*100).toFixed(1)+'%':c.n+''):'—',tip=t+' · '+b+'：命中 '+c.n+'篇 / 品牌纳入 '+c.den+'篇，品牌内占比 '+(c.share*100).toFixed(1)+'%'+(top?'；品牌内占比前三主题':'');return '<td><button type="button" class="heat-cell" data-brand="'+esc(b)+'" data-topic="'+esc(t)+'" data-count="'+c.n+'" data-den="'+c.den+'" data-share="'+c.share+'" data-value="'+v+'" data-top="'+top+'" style="background:'+(c.n?'rgba(47,107,79,'+(.08+.72*ratio).toFixed(3)+')':'#f3f4ef')+';color:'+(ratio>.65&&c.n?'#fff':'var(--ink)')+'" title="'+esc(tip)+'" aria-label="'+esc(tip)+'">'+label+'</button></td>';}).join('')+'</tr>').join('')+'</tbody></table>';
+   heatControls.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.heatMode===heatMode)));
+-  heatScale.innerHTML='<span>全表统一色阶 · '+(heatMode==='share'?'占比':'文档数')+'</span>'+[.08,.32,.56,.8].map(a=>'<i style="background:rgba(47,107,79,'+a+')"></i>').join('')+'<span>0 → '+(heatMode==='share'?(max*100).toFixed(1)+'%':max+'篇')+'</span><span>加粗下划线＝品牌痛点前三主题</span>';
++  heatScale.innerHTML='<span>全表统一色阶 · '+(heatMode==='share'?'占比':'文档数')+'</span>'+[.08,.32,.56,.8].map(a=>'<i style="background:rgba(47,107,79,'+a+')"></i>').join('')+'<span>0 → '+(heatMode==='share'?(max*100).toFixed(1)+'%':max+'篇')+'</span><span>加粗下划线＝品牌内占比前三主题</span>';
+   heatDetail.textContent='点击品牌查看前三主题，或点击单元格查看实际数量。';
+-  $('heatmap').querySelectorAll('.heat-cell').forEach(b=>b.onclick=()=>{heatDetail.textContent=b.title;});
+-  $('heatmap').querySelectorAll('.brand-head').forEach(b=>b.onclick=()=>{heatDetail.innerHTML=heatCaption(b.dataset.heatBrand);});
++  $('heatmap').querySelectorAll('.heat-cell').forEach(b=>b.onclick=()=>openFormalTopic(b.dataset.topic,b.dataset.brand));
++  $('heatmap').querySelectorAll('.brand-head').forEach(b=>b.onclick=()=>{const brand=b.dataset.heatBrand;openFormalTopic('',brand);heatDetail.innerHTML=heatCaption(brand);});
+  };
+  heatControls.querySelectorAll('button').forEach(b=>b.onclick=()=>{heatMode=b.dataset.heatMode;renderHeatmap(topicStats(getRows()));});
+  renderOpportunity=function(stats,max){
+@@ -104,76 +103,51 @@
+   $('trendChart').innerHTML=svg+'</svg>';$('trendLegend').innerHTML='';
+  };
+ 
+- // Editorial readings point to exact existing excerpts. They are not new labels or model output.
+- const readings={
+-  '喜茶':{
+-   '口味改进':{id:'D0001-01',reading:'这条反馈比较了同款饮品的冰沙质地与配料体验。',action:'按具体产品收集质地和配料反馈，核对与历史体验的差异。'},
+-   '回归旧品':{id:'D0003-01',reading:'这条原句明确表达了对芝芝莓莓回归的期待。',action:'调查具体旧款的购买意愿，再评估限时返场。'},
+-   '配料升级':{id:'D0008-01',reading:'这条反馈将波波配料与原有饮用体验联系起来。',action:'调查配料保留、增减及搭配偏好。'},
+-   '减少甜度':{id:'D0069-01',reading:'这条原句表达了喜甜但仍觉得过甜的体验。',action:'分产品调查甜感偏好，核对甜度档位。'}},
+-  '蜜雪冰城':{
+-   '口味改进':{id:'D0135-01',reading:'这条反馈具体提到了碎沫和入口口感。',action:'收集同款产品口感反馈，核查颗粒和质地体验。'},
+-   '回归旧品':{id:'D0127-01',reading:'这条原句明确提出了柠檬奶回归的愿望。',action:'调查具体旧款的回归意愿与购买场景。'},
+-   '减少甜度':{id:'D0143-01',reading:'这条反馈表示调整糖度后仍觉得偏甜。',action:'结合配料与糖度选项调查实际甜感。'}},
+-  '霸王茶姬':{
+-   '口味改进':{id:'D0264-01',reading:'这条反馈提到茶味较浓，但未感受到预期花香。',action:'分产品收集茶香、花香与浓淡偏好，区分主观口味差异。'},
+-   '回归旧品':{id:'D0333-01',reading:'这条原句询问晴山栖谷何时回归。',action:'调查具体旧款购买意愿及返场时间偏好。'},
+-   '出餐速度':{id:'D0254-补01',reading:'这条原句报告了较长的订单等待时间。',action:'结合对应订单和活动时段核实等待原因，调查等待提示需求。'}},
+-  '茉莉奶白':{
+-   '口味改进':{id:'D0369-01',reading:'这条反馈提到了茉莉与可可的风味主次，以及冷热饮用体验。',action:'分冷热条件调查风味搭配和配料体验。'},
+-   '回归旧品':{id:'D0421-01',reading:'这条原句表达了对白兰金萱的喜爱和下架遗憾，未直接提出回归请求。',action:'区分怀念与实际购买意愿，再调查旧款需求。'},
+-   '减少甜度':{id:'D0420-01',reading:'这条反馈表示不加糖时仍觉得偏甜。',action:'核对饮品和配料甜感，调查不同糖度偏好。'}},
+-  '一点点':{
+-   '口味改进':{id:'D0495-01',reading:'这条反馈认为当次饮品比此前更稀，尚不能据此认定制作有误。',action:'结合具体产品与订单收集浓淡体验，核查风味差异。'},
+-   '减少甜度':{id:'D0496-01',reading:'这条反馈提到不另外加糖时，米麻薯仍带来较强甜感。',action:'调查配料自身甜感与整杯糖度的匹配。'},
+-   '回归旧品':{id:'D0539-01',reading:'这条原句明确询问黄梅吉茶能否回归。',action:'调查具体旧款回归意愿与实际购买场景。'}}
+- };
+- const brandReading=d.createElement('div');brandReading.className='brand-reading';brandReading.id='brandNeedsReading';brandReading.setAttribute('aria-live','polite');overview.querySelector('.cols').prepend(brandReading);
+- const statsDisclosure=d.createElement('details');statsDisclosure.className='brand-auxiliary';statsDisclosure.id='brandSupportingStats';statsDisclosure.innerHTML='<summary>查看需求分布辅助统计</summary><div class="cols"></div>';overview.querySelector('.cols').appendChild(statsDisclosure);
+- [$('typesChart').closest('.panel'),$('takeaways').closest('.panel'),topicPanel].forEach(panel=>statsDisclosure.querySelector('.cols').appendChild(panel));
+- function foldPanel(panel,id,label){const box=d.createElement('details');box.id=id;box.className='brand-auxiliary';box.innerHTML='<summary>'+esc(label)+'</summary>';panel.before(box);box.appendChild(panel);return box;}
+- foldPanel(scatterPanel,'brandScatterDetails','查看主题分布辅助图');
+- const cluePanel=$('needClues').closest('.panel');foldPanel(cluePanel,'brandSupplementDetails','查看补充反馈线索与原句（按顶部筛选）');
+- cluePanel.querySelector('.panel-title').textContent='补充反馈线索';
+- const clueIntro=cluePanel.querySelector('p:not(#supplementScope)');if(clueIntro)clueIntro.textContent='以下补充反馈来自另一个310段摘录、302篇来源文档范围，不能与400段历史需求原句合并计数；它们用于查找更具体的反馈，不新增正式需求类别。';
+- const typeTitle=$('typesChart').closest('.panel').querySelector('.panel-title');typeTitle.textContent='反馈类型构成 · 辅助统计';
+- $('trend').querySelector('.sec-label').textContent='04 消费者证据与行动';
+- function jumpToEvidence(topic){
++
++ // Final business structure; no source labels, model assignments or chart coordinates are changed.
++ d.querySelector('.hero-tag').textContent='消费者需求洞察';d.querySelectorAll('.hero-stat')[3]?.setAttribute('hidden','');d.querySelector('.hero-sub').textContent='从真实反馈理解主要需求，比较品牌差异，探索值得进一步验证的产品体验。';
++ const summary=d.createElement('div');summary.id='needSummary';summary.className='need-summary';overview.querySelector('.cols').before(summary);
++ const actions=d.createElement('div');actions.className='need-actions';actions.innerHTML='<button id="openFormalEvidence" type="button">查询全部正式需求原句</button>';summary.after(actions);
++ const typePanel=$('typesChart').closest('.panel');$('takeaways').closest('.panel').hidden=true;
++ $('topicChart').closest('.panel').before(typePanel); // establish final order explicitly below
++ overview.querySelector('.cols').prepend(topicPanel);topicPanel.querySelector('.panel-title').textContent='消费者反复提及的需求方向';typePanel.querySelector('.panel-title').textContent='需求类型构成';
++ const expand=d.createElement('button');expand.className='topic-expand';expand.id='expandFormalTopics';expand.type='button';expand.setAttribute('aria-expanded','false');topicPanel.appendChild(expand);
++ let showAllTopics=false;expand.onclick=()=>{showAllTopics=!showAllTopics;render();};
++ const scatterArchive=d.createDocumentFragment();scatterArchive.appendChild(scatterPanel); renderOpportunity=function(){}; // historical renderer source is preserved; no business scatter DOM
++ const history=d.createElement('details');history.className='history-trend';history.id='historyNeedsTrend';history.innerHTML='<summary>历史需求变化（探索性）</summary>';trendPanel.before(history);history.appendChild(trendPanel);change.querySelector('.cols').appendChild(history);
++ const cluePanel=$('needClues').closest('.panel');change.querySelector('.cols').prepend(cluePanel);cluePanel.querySelector('.panel-title').textContent='具体消费体验与需求探索';
++ const navLabels=['01 主要需求','02 品牌差异','03 具体需求','04 验证行动'];d.querySelectorAll('.nav-inner a').forEach((a,i)=>a.textContent=navLabels[i]);
++ const originalNote=cluePanel.querySelector('p:not(#supplementScope)');if(originalNote)originalNote.textContent='以下细分线索来自310段探索摘录、302篇来源文档；与400段正式原句分开统计，不新增正式需求类别。';
++ const layout=d.createElement('div');layout.className='need-explorer-layout';$('needClues').before(layout);layout.append($('needClues'),$('clueDetail'));
++ const reader=$('needsEvidenceDialog');$('openFormalEvidence').onclick=()=>{if(!reader.open)reader.showModal();};
++ function openFormalTopic(topic,brand){
++  if(brand&&selected!==brand){const button=[...$('brandSwitch').querySelectorAll('button')].find(b=>b.dataset.brand===brand);if(button)button.click();}
+   $('evidenceSource').value='historical';$('evidenceSource').dispatchEvent(new Event('change'));
++  $('evidenceSearch').value='';$('evidenceSearch').dispatchEvent(new Event('input'));
+   $('evidenceTopic').value=topic;$('evidenceTopic').dispatchEvent(new Event('change'));
+-  $('evidenceSearch').value='';$('evidenceSearch').dispatchEvent(new Event('input'));
+-  $('evidence').closest('.panel').scrollIntoView({behavior:'smooth',block:'start'});
++  if(!reader.open)reader.showModal();
+  }
+- function reference(brand,topic){const list=ROWS.filter(r=>r.brand===brand&&r.topic===topic),config=readings[brand]?.[topic];return {row:list.find(r=>r.id===config?.id)||list[0],config:config&&list.some(r=>r.id===config.id)?config:null};}
+- function sourceQuote(row){return row?'<blockquote data-insight-evidence="'+esc(row.id)+'">'+esc(row.sentence)+'</blockquote><small>'+esc(row.brand)+' · 来源 '+esc(row.doc)+' · 原句 '+esc(row.id)+'</small>':'';}
+- function renderBrandReading(){
+-  if(selected==='全部品牌'){
+-   const leaders=BRANDS.map(b=>topicStats(ROWS.filter(r=>r.brand===b))[0]?.topic);const common=leaders.length&&leaders.every(t=>t&&t===leaders[0])?leaders[0]+'是五品牌各自样本中涉及文档最多的主题；具体反馈需要分品牌、分产品阅读。':'不同品牌的具体反馈需要分别核对原句与使用场景。';
+-   brandReading.innerHTML='<h3 class="panel-title">先选品牌，再看需求与证据</h3><p class="brand-lead">'+esc(common)+'</p><div class="brand-overview-grid">'+BRANDS.map(b=>{
+-    const rows=ROWS.filter(r=>r.brand===b),top=topicStats(rows).slice(0,3),specific=reference(b,top[0]?.topic),den=uniqueDocs(rows);
+-    return '<article class="brand-overview-card" data-insight-brand-card="'+esc(b)+'"><h4>'+esc(b)+'</h4><small>本批历史需求来源 '+den+' 篇；品牌按来源文档主品牌统计</small><div class="brand-topic-list">'+top.map(t=>'<span>'+esc(t.topic)+' · '+t.docs+'篇</span>').join('')+'</div><p>'+esc(specific.config?.reading||'查看原句，了解具体产品与使用体验。')+'</p>'+sourceQuote(specific.row)+'<button type="button" data-insight-select="'+esc(b)+'">查看'+esc(b)+'需求洞察 →</button></article>';
+-   }).join('')+'</div><p class="business-muted">这些是当前样本中的反馈线索，不代表品牌全部消费者。相同主题下的表达可能不同，不能仅凭文档数量判断品牌优劣。</p>';
+-  }else{
+-   const rows=getRows(),den=uniqueDocs(rows),others=ROWS.filter(r=>r.brand!==selected),otherDen=uniqueDocs(others),top=topicStats(rows).slice(0,3);
+-   brandReading.innerHTML='<h3 class="panel-title">'+esc(selected)+' · 主要反馈与验证方向</h3><p class="brand-lead">从原句理解具体诉求，再与其他品牌的样本结构对照。</p><p class="business-muted">当前品牌 '+den+' 篇历史需求来源；下方选择文档数最多的三个正式主题。解读仅对应展示原句，不代表该主题全部反馈。</p><div class="brand-need-grid">'+top.map(t=>{
+-    const otherN=uniqueDocs(others.filter(r=>r.topic===t.topic)),share=den?t.docs/den:0,otherShare=otherDen?otherN/otherDen:0,ref=reference(selected,t.topic);
+-    return '<article class="brand-need-card" data-insight-topic="'+esc(t.topic)+'" data-insight-docs="'+t.docs+'" data-insight-den="'+den+'" data-other-docs="'+otherN+'" data-other-den="'+otherDen+'"><h4>'+esc(t.topic)+'</h4><p>'+esc(ref.config?.reading||'先核对原句中的具体表达，区分体验反馈、明确诉求与相关讨论。')+'</p>'+sourceQuote(ref.row)+'<p class="comparison">历史需求文档内占比<br><strong>'+esc(selected)+' '+(share*100).toFixed(1)+'%</strong>（'+t.docs+'/'+den+'篇）<br>其他四品牌合计 '+(otherShare*100).toFixed(1)+'%（'+otherN+'/'+otherDen+'篇）</p><div class="brand-validation"><small>建议进一步验证</small><p>'+esc(ref.config?.action||'核对具体产品和使用场景，再调查消费者偏好；当前不直接提出改款结论。')+'</p></div><button type="button" data-insight-read="'+esc(t.topic)+'">查看该主题全部原句</button></article>';
+-   }).join('')+'</div><p class="business-muted">占比按主题来源文档去重；同文档可涉及多个主题。其他四品牌合计是样本对照，不是市场基准、投诉率或质量排名。味道变化也不能单独证明配方或制作错误。</p>';
+-  }
+-  brandReading.querySelectorAll('[data-insight-select]').forEach(b=>b.onclick=()=>{const control=[...$('brandSwitch').querySelectorAll('button')].find(x=>x.dataset.brand===b.dataset.insightSelect);if(control)control.click();});
+-  brandReading.querySelectorAll('[data-insight-read]').forEach(b=>b.onclick=()=>jumpToEvidence(b.dataset.insightRead));
++ function renderBusinessOverview(stats,data){
++  summary.hidden=true;
++  const shown=showAllTopics?stats:stats.slice(0,8),max=stats[0]?.docs||1;
++  $('topicChart').innerHTML=shown.map((t,i)=>bar(t.topic,t.docs,max)).join('');
++  $('topicChart').querySelectorAll('.rowbar').forEach((row,i)=>{const topic=shown[i].topic;row.dataset.formalTopic=topic;row.setAttribute('role','button');row.tabIndex=0;row.setAttribute('aria-label',topic+'，'+shown[i].docs+'篇来源文档，查看原句');row.querySelector('.rail i').style.background=color(topic);row.onclick=()=>openFormalTopic(topic);row.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();row.click();}};});
++  expand.textContent=showAllTopics?'收起，仅显示前8类':'查看当前范围全部'+stats.length+'类';expand.setAttribute('aria-expanded',String(showAllTopics));expand.hidden=stats.length<=8;
++  $('heatmap').querySelectorAll('.heat-cell').forEach(cell=>cell.onclick=()=>openFormalTopic(cell.dataset.topic,cell.dataset.brand));
+  }
+-
+  const previousRender=render;
+  render=function(){previousRender();
+   const data=getRows(),stats=topicStats(data),top=stats[0];
+-  overview.querySelector('.sec-title').textContent=selected==='全部品牌'?'各品牌消费者在反馈什么':selected+'：从消费者原句理解需求';
+-  brands.querySelector('.sec-title').textContent=selected==='全部品牌'?'比较品牌需求结构，而不是只比数量':selected+'与其他品牌的需求结构对照';
+-  change.querySelector('.sec-title').textContent='跟踪反馈变化，寻找值得核查的产品线索';
+-  const cards=$('takeaways').querySelectorAll('.finding');if(cards[2])cards[2].remove();if(cards[0])cards[0].querySelector('.finding-h').textContent='需求来源文档';if(cards[1]){cards[1].querySelector('.finding-h').textContent='痛点/未满足摘录占比';cards[1].querySelector('.finding-b').textContent='原人工类型标签，非消费者不满率';}
+-  $('topicChart').querySelectorAll('.rowbar').forEach((r,i)=>{const rail=r.querySelector('.rail i');if(rail)rail.style.background=color(stats[i].topic);});
++  overview.querySelector('.sec-label').textContent='01 · 主要需求';overview.querySelector('.sec-title').textContent='消费者最关注什么？';
++  brands.querySelector('.sec-label').textContent='02 · 品牌差异';brands.querySelector('.sec-title').textContent='不同品牌的需求有什么区别？';
++  change.querySelector('.sec-label').textContent='03 · 具体需求';change.querySelector('.sec-title').textContent='消费者具体希望改善什么？';
++  $('trend').querySelector('.sec-label').textContent='04 · 验证行动';$('trend').querySelector('.sec-title').textContent='品牌下一步可以验证什么？';
++  overview.querySelector('.sec-desc').textContent='按来源文档数查看需求方向；点击主题查原句。当前报告品牌：'+selected+'。';
++  change.querySelector('.sec-desc').textContent='选择左侧线索，查看具体体验、原句与解读边界。';
++  $('trend').querySelector('.sec-desc').textContent='从真实反馈提出待验证方向，不代表改款效果已经得到证明。';
++  renderBusinessOverview(stats,data);
+   const p=$('brandPain');if(p)p.innerHTML='';
+-  renderBrandReading();
++
+  };
+  render();
+ })();

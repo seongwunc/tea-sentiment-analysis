@@ -1,0 +1,6 @@
+ERROR: Could not install packages due to an OSError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-topics\\Lib\\site-packages\\hdbscan\\validity.py'
+Check the permissions.
+
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3.1
+[notice] To update, run: C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Scripts\python.exe -m pip install --upgrade pip

@@ -1,0 +1,11 @@
+{
+  "frozen_baselines_unchanged": true,
+  "same_204_ids_text_and_gold": true,
+  "train_dev_group_disjoint": true,
+  "reserved_test_group_overlap": 0,
+  "independent_test_inputs_or_gold_opened": false,
+  "candidate501_used": false,
+  "reviewed_bawang465_used": true,
+  "checkpoint_replays_verified_all_seeds": true,
+  "all_gradients_train_only": true
+}

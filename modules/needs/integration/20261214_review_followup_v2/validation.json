@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "30unique topic rows",
+      "passed": true
+    },
+    {
+      "check": "15agree15modify",
+      "passed": true
+    },
+    {
+      "check": "15pending topics not auto signed",
+      "passed": true
+    },
+    {
+      "check": "all8T14same member IDs",
+      "passed": true
+    },
+    {
+      "check": "T14decisions5agree2modify1uncertain",
+      "passed": true
+    },
+    {
+      "check": "all8member confirmations pending",
+      "passed": true
+    },
+    {
+      "check": "D0234uncertain preserved",
+      "passed": true
+    },
+    {
+      "check": "negated diarrhea quote unchanged",
+      "passed": true
+    },
+    {
+      "check": "source workbook bytecopy",
+      "passed": true
+    },
+    {
+      "check": "review workbook row roundtrip",
+      "passed": true
+    },
+    {
+      "check": "no invented human review dates",
+      "passed": true
+    },
+    {
+      "check": "current review source distinct from prior reference",
+      "passed": true
+    },
+    {
+      "check": "export contains no formulas",
+      "passed": true
+    },
+    {
+      "check": "1294frozen file hashes preserved",
+      "passed": true
+    },
+    {
+      "check": "prior interface all files unchanged",
+      "passed": true
+    }
+  ],
+  "protected_frozen_files": 1294,
+  "prior_interface_files": 58,
+  "source_fields_unmodified": true,
+  "test250_content_read": false
+}

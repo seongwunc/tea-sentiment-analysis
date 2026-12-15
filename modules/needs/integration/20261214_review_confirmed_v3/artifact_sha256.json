@@ -1,0 +1,13 @@
+{
+  "COMPLETE.json": "7fc247ad7ba2927e7fed3f26c7423816b02329223fc0e53fa2e6f027495b9818",
+  "confirmation_event.json": "72af6bfd2e41cc4ec6ae6f06982a224439121cc07da947f18f90a8891627ce76",
+  "confirm_review.py": "c3f0edca319fd43ddf97ae18801933394e01c7e4c15f45e70e5a523e5c0b0c3d",
+  "validation.json": "198c522e618aa0ebd4c3f402ab19d41b877c1f10cd528c714cee78134b174ac1",
+  "data\\semantic_revision_proposals_confirmed_v3.csv": "af9459f1cdaf2f589069914ace6a7ffbb2b9b322ded59eeda1e2ba20bbca5352",
+  "data\\T14_member_review_confirmed_v3.csv": "ea8dea6fd003a80c07c38f10daf62c95dbbfa0f75e24927cca69e5500ab28c15",
+  "data\\topic_review_confirmed_v3.csv": "1af424e5796b376f646e51e46c9cae0f3764bb7ad4e046130d2b1d238dfdd759",
+  "reports\\confirmation_field_changes.csv": "1c0bbb3dec8e527422c6d42de2070e435992bc9ce5709228a05364d812270ea0",
+  "reports\\pending_items_updated.csv": "eb6537c3be4e53e7b647bd5ce868b3b8a51385133beeb7b62783019c1570dca2",
+  "reports\\本人确认完成说明.md": "1330e7440696fd65fb6f40681efba88355734dc768a03bdca12cdf705fe4a087",
+  "review\\跨模块衔接_topics_v3_30主题与T14_本人已确认.xlsx": "33f495ca16dc8e2e961230992364a9ff3d74f4201d3baae041e4806b8ddddc9b"
+}

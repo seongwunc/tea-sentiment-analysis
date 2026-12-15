@@ -1,0 +1,145 @@
+﻿sheet,cell,field,old_value,new_value
+30项签核现状,N2,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O2,human_decision,,同意
+30项签核现状,P2,human_reviewer,,本人（待确认）
+30项签核现状,Q2,human_comment,,暂定名称体现混杂性质。N0083为黑糖粉粿主观口味差评，N0057为饮后心慌、失眠的自述经历；D0053-01仅列举下架品项，D0565-01表达对下架柠檬茶的遗憾，D0237-01则是口味与价格的取舍。不能将27段当作统一的旧品回归或饮后健康需求，也不能据睡不着推断饮品或咖啡因造成医学后果。现阶段仅按既有口味、供应可得性、饮后主观体验分别保留细分线索。
+30项签核现状,S2,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U2,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N3,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O3,human_decision,,需修改
+30项签核现状,P3,human_reviewer,,本人（待确认）
+30项签核现状,Q3,human_comment,,建议名称改为“风味浓淡、跨店差异与配料后味混杂”。D0522-01明确反映不同门店做法不一致；D0307-01称奶茶只有水味，D0241-01说同款茶奶比例变化，D0265-01反映相同甜度却口味不同；D0299-01则明确希望去除芝士调味乳以改善油腻后味。不能把全部32段解释为甜度失控或已证实的店员操作失误，分别保留风味、品控感受和配料偏好。
+30项签核现状,S3,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U3,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N4,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O4,human_decision,,需修改
+30项签核现状,P4,human_reviewer,,本人（待确认）
+30项签核现状,Q4,human_comment,,建议名称改为“分装容量、茶杯价格与主观异味混杂”。D0023-01和D0023-补01均指出分装容量及风险提示不足，但属于同一来源相关证据，不能当作两名独立消费者；D0094-01评价茶杯与饮品组合价格；N0076、N0075分别用“腥味”“泔水味”比喻主观味觉。所列代表句无法直接支持将整个簇称作“旧品”诉求，更不能由异味比喻认定卫生问题。分装设计可作为既有包装/购买体验细分。
+30项签核现状,S4,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U4,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N5,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O5,human_decision,,需修改
+30项签核现状,P5,human_reviewer,,本人（待确认）
+30项签核现状,Q5,human_comment,,建议名称改为“风味浓淡、配比期待与跨次差异混杂”。D0276-01说茶味淡且未尝到预期黄油味，D0369-01和D0391-01明确反映可可风味不突出、与茉莉味或宣传预期有落差；D0194-01描述不同时间/门店百香果味道变化，D0041-01仅笼统表达不满。不能将29段都解释为可可浓度需求或确定发生配方变更；按风味平衡、跨次稳定性等已有类别细分即可。
+30项签核现状,S5,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U5,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N6,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O6,human_decision,,同意
+30项签核现状,P6,human_reviewer,,本人（待确认）
+30项签核现状,Q6,human_comment,,名称准确指出不同方向混杂：D0149-01主观感觉新品有怪味，D0378-01说七分糖最近偏甜，N0043报告下午饮用后心慌、失眠；D0200-01关注门店告知义务，D0166-01则是甜度和口干感受。既不能把“怪味”推定为食品卫生问题，也不能把时间先后关系认定为饮品导致失眠；该簇不构成统一需求，需按风味、甜度、服务告知与饮后体验分别记录。
+30项签核现状,S6,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U6,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N7,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O7,human_decision,,需修改
+30项签核现状,P7,human_reviewer,,本人（待确认）
+30项签核现状,Q7,human_comment,,建议名称改为“新品风味、价格及旧品下架评价混杂”。D0195-01同时涉及老款价格优势、新品一般与喜欢的饮品下架；N0070、D0389-01分别用“药味”“洗洁精味”形容主观风味；D0350-01明确称“清爽不寡淡”，不能反过来当作寡淡痛点；N0049自述跨店口味变差并发生服务沟通不快。因此“寡淡”不是所列证据共同方向，也不得将主观异味比喻当成卫生事实。
+30项签核现状,S7,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U7,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N8,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O8,human_decision,,同意
+30项签核现状,P8,human_reviewer,,本人（待确认）
+30项签核现状,Q8,human_comment,,暂定名称承认产品品项、温度与价格混杂，基本符合原句：D0368-01希望喜欢的配料可用于热饮，D0264-01不喜欢过浓茶味，D0201-01提到旧品下架及等待返场，D0476-01说跨店同款口味差异，D0552-01表达券后价格才可接受。不能把产品名或“喜欢”泛词当成统一需求；保留冷热可选、价格可得性、风味与旧品供应等细分，不新增大类。
+30项签核现状,S8,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U8,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N9,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O9,human_decision,,需修改
+30项签核现状,P9,human_reviewer,,本人（待确认）
+30项签核现状,Q9,human_comment,,建议名称改为“风味评价、宣传差异与饮后体验混杂”。D0258-01描述奇怪味道和饮后口气感受；D0356-01主张饮品/包装与宣传存在差异，这是投诉观点，不能据单句确认违法或“诈骗”；D0485-01自述晚间饮用后无法入睡，N0001、D0178-01分别为腻味与薄荷味/甜度评价。所列代表句不足以支持以“质地”为整个主题核心；应分开叙述消费者感受和需额外证明的事实。
+30项签核现状,S9,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U9,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N10,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O10,human_decision,,同意
+30项签核现状,P10,human_reviewer,,本人（待确认）
+30项签核现状,Q10,human_comment,,“旧品变化、优惠和泛差评”确实是混杂性描述：D0032-01认为优惠券减少，D0544-01说回归芭乐奶茶味道与旧版不同，N0071只是笼统难喝，D0480-01觉得去冰后咸味不足，D0230-01谈同店同品制作差异。不能以这一簇推导统一的旧品回归、促销或品控需求；只将有直接原句支持的细分线索归回现有类别。
+30项签核现状,S10,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U10,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N11,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O11,human_decision,,需修改
+30项签核现状,P11,human_reviewer,,本人（待确认）
+30项签核现状,Q11,human_comment,,建议名称改为“复购叙事下的质地、风味与价格诉求混杂”。D0006-01是多产品体验清单，含奶盖碎渣与糯米丸子口感，不能从夸张表达推断医学结果；D0001-01对比往年冰沙质地与糯米量，D0163-01称数次购买口味变淡，D0457-01只是泛失望，D0541-01明确希望加料后总价控制在十五元以内。重复购买次数不是需求类别，也不宜把全部42段解释为同一质地问题。
+30项签核现状,S11,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U11,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N12,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O12,human_decision,,同意
+30项签核现状,P12,human_reviewer,,本人（待确认）
+30项签核现状,Q12,human_comment,,“甜度、冰量与风味体验混合”符合较大簇的混杂性质：D0146-01明确“不额外加糖仍甜”，D0160-01反映少冰执行不符，D0092-01希望有常温/温热选项，D0041-01为笼统口味差评；D0137-01只是询问饮品款式，缺少明确未满足需求。不能将83段统一视为减糖、冰量或口味需求，更不能按大簇数量直接统计某项痛点。
+30项签核现状,S12,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U12,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N13,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O13,human_decision,,需修改
+30项签核现状,P13,human_reviewer,,本人（待确认）
+30项签核现状,Q13,human_comment,,建议名称改为“泛口味评价、复购叙事与旧品可得性混杂”。D0065-01是自由搭配后味觉不满意，D0072-01是首次体验后不想复购，D0081-01虽表示喜爱但只有一次购买经历，D0157-01才明确说喜爱的单品短期内下架，D0176-01反映喝几口就不想喝。不能把喜欢/第一次/几口全判为负面或统一“购买问题”，旧品供应应单独保留。
+30项签核现状,S13,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U13,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N14,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O14,human_decision,,需修改
+30项签核现状,P14,human_reviewer,,本人（待确认）
+30项签核现状,Q14,human_comment,,建议名称改为“分装设计、价格与品质评价混杂”。D0023-01直接指出分装容量不匹配、缺少提醒；D0154-01谈价格与口感提升不匹配；D0031-01仅笼统评价回归前后品质，D0061-01和D0086-01是个人腻味/避雷感受。虽然关键词有“包装、宣传”，所列代表句不足以证明普遍的广告宣传不实；应分开保留包装信息、性价比和风味感受，不将50段视为一项需求。
+30项签核现状,S14,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U14,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N15,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O15,human_decision,,同意
+30项签核现状,P15,human_reviewer,,本人（待确认）
+30项签核现状,Q15,human_comment,,主题名称承认产品品项、旧品与风味的混合，整体符合原句：D0008-01指出少波波影响口感，D0018-01明确想喝以前的喜茶产品，D0053-01只罗列下架商品而不必然要求回归；D0073-01希望茶底更浓，D0151-01询问柠檬奶为何下架。产品名、品项并非需求本身；只保留证据充分的配料、风味浓淡及供应可得性线索。
+30项签核现状,S15,normalized_review_state,incomplete_signoff_details,review_content_completed_pending_personal_signoff
+30项签核现状,U15,review_attribution,not supplied,意见已填；待本人逐条核对、确认签核
+30项签核现状,N30,human_signoff_status,已人工签核（v3新主题）,待人工签核（v3新主题）
+30项签核现状,O30,human_decision,不确定,需修改
+30项签核现状,P30,human_reviewer,本人,本人（待确认）
+30项签核现状,Q30,human_comment,已展示的5条代表句并无共同的“腹泻/肠胃问题”诉求：D0010-01是无味，D0099-01是冰化仍甜，D0130-01是需摇匀避免首口过甜，D0155-01是五分糖偏淡，D0234-01是泛低价甜水评价。关键词含“腹泻/发麻”不足以支持医学/因果命名。需补看此簇完整8段及上下文后确认边界；目前仅保留混杂线索，不新增正式主题。,已复核全部8段及A模块来源上下文。D0010-01为“没有味道”，D0099-01为冰化后仍甜并建议少少甜，D0130-01为首口甜度分布不匀需先摇匀，D0155-01为五分糖过淡，N0038为不额外加糖仍甜；D0234-01仅泛称难喝并提及8元中杯。D0342-01同时说风味奇怪、缺果香及睡不着，不能直接归因咖啡因；D0373-01说缺奶/花香、饮后去了洗手间，但“万幸没腹泻”明确否定腹泻发生。建议名称改为“甜度、风味与饮后主观体验混杂”，按已有甜度/口味/饮后体验线索拆解，不因“腹泻”关键词单设医疗或肠胃主题。
+30项签核现状,S30,normalized_review_state,reviewed_uncertain_needs_more_evidence,review_content_completed_pending_personal_signoff
+30项签核现状,U30,review_attribution,user_returned_workbook; reviewer self-reported as 本人,已补充8段原句意见；待本人确认修改
+T14完整8段与来源上下文,O2,human_member_decision,,同意
+T14完整8段与来源上下文,P2,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q2,human_member_comment,,原句明确表示拉面布丁“一点味都没有”，支持主观风味寡淡/口味改进线索；未表达肠胃不适或健康后果。仅作为现有口味类细分。
+T14完整8段与来源上下文,O3,human_member_decision,,同意
+T14完整8段与来源上下文,P3,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q3,human_member_comment,,原句同时表达喜欢奶盖与“冰化后还是很甜”，明确建议增加“少少甜”选项。属于甜度档位和融冰后甜感的主观诉求，不能推断实际含糖量。
+T14完整8段与来源上下文,O4,human_member_decision,,同意
+T14完整8段与来源上下文,P4,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q4,human_member_comment,,原文总体赞赏五分糖满杯百香果，但提示喝前摇晃，否则第一口过甜。支持甜度分布/饮用提示的细分，不表示整杯都难喝。历史全文本身以省略号截尾，不能自行补全后半句。
+T14完整8段与来源上下文,O5,human_member_decision,,同意
+T14完整8段与来源上下文,P5,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q5,human_member_comment,,“7分怕太甜、5分淡如水”明确是甜度档位之间不满足，属于与过甜相反的偏淡体验。不能与其他“减糖后仍甜”句子合并成单向减糖需求。
+T14完整8段与来源上下文,O6,human_member_decision,,不确定
+T14完整8段与来源上下文,P6,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q6,human_member_comment,,“难喝，8块钱一个中杯的小甜水”支持笼统口味不满，也提及价格和杯型；但缺少说明为何性价比不满意的上下文，不宜单凭它认定独立的容量或价格需求。
+T14完整8段与来源上下文,O7,human_member_decision,,需修改
+T14完整8段与来源上下文,P7,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q7,human_member_comment,,原句分别说“味道很奇怪、喝不出来果香”和“还睡不着”，属于风味与饮后睡眠主观经历的混合。不能将睡眠问题直接归因为咖啡因或饮品，也不能作为肠胃问题证据。
+T14完整8段与来源上下文,O8,human_member_decision,,需修改
+T14完整8段与来源上下文,P8,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q8,human_member_comment,,明确说奶味、花香不足，并自述喝后去了洗手间；“万幸没腹泻”是否定句，不能标为实际发生腹泻或健康损害。可保留风味不足与饮后如厕经历，不能推断因果或医疗结论。
+T14完整8段与来源上下文,O9,human_member_decision,,同意
+T14完整8段与来源上下文,P9,human_member_reviewer,,本人（待确认）
+T14完整8段与来源上下文,Q9,human_member_comment,,“不加糖也甜到发麻”直接支持减糖后仍偏甜的主观感受；“发麻”在此为夸张的甜感描述，不能自行认定医疗症状或实际配方糖量。
+未完成事项,D2,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G2,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D3,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G3,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D4,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G4,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D5,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G5,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D6,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G6,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D7,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G7,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D8,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G8,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D9,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G9,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D10,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G10,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D11,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G11,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D12,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G12,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D13,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G13,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D14,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G14,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D15,reason,"Status says signed, but human_decision/reviewer/comment missing",已按v3原句补齐审阅决定与理由；但原先“已人工签核”缺完整记录，现标记为待本人确认。
+未完成事项,G15,required_action,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,本人核对已填写的主题决定、证据及意见后，签核并更新human_signoff_status；不迁移v2意见。
+未完成事项,D22,reason,已展示的5条代表句并无共同的“腹泻/肠胃问题”诉求：D0010-01是无味，D0099-01是冰化仍甜，D0130-01是需摇匀避免首口过甜，D0155-01是五分糖偏淡，D0234-01是泛低价甜水评价。关键词含“腹泻/发麻”不足以支持医学/因果命名。需补看此簇完整8段及上下文后确认边界；目前仅保留混杂线索，不新增正式主题。,完整8段及A模块上下文已核查，建议从“不确定”改为“需修改”，不构成独立腹泻主题。
+未完成事项,G22,required_action,查看完整8段成员及来源上下文后重新决定；不得新增腹泻主题,本人核对T14逐句意见与建议名称后完成签核；保持原26类，不据关键词推断医学因果。

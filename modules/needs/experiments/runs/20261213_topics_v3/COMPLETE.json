@@ -1,0 +1,12 @@
+{
+  "status": "TOPICS_V3_COMPLETE_VERIFIED",
+  "time": "2026-12-13T02:15:40.880172",
+  "all18_models_completed": true,
+  "selected": {
+    "lda": "lda_k10_s42",
+    "bertopic": "bertopic_m25_s42_zh"
+  },
+  "manual_v3_theme_signoff": "pending; not fabricated",
+  "user_approved_data_changes": 2,
+  "independent_test_used": false
+}

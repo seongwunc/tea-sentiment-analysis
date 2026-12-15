@@ -1,0 +1,331 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-14T20:37:22.619Z",
+  "base": "http://127.0.0.1:3022",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "301 historical direction excerpts only",
+      "status": "PASS"
+    },
+    {
+      "name": "all 301 texts IDs dates brands categories and fulltexts independently match source",
+      "status": "PASS"
+    },
+    {
+      "name": "six brand scopes deduplicate counts dynamically and display 篇",
+      "status": "PASS"
+    },
+    {
+      "name": "each card opens real source-linked evidence search paging no-match and expression filter",
+      "status": "PASS"
+    },
+    {
+      "name": "return-wish versus related discussion kept distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "business content and scope stated",
+      "status": "PASS"
+    },
+    {
+      "name": "category control actually clicked",
+      "status": "PASS"
+    },
+    {
+      "name": "date and category controls actually changed",
+      "status": "PASS"
+    },
+    {
+      "name": "top date/category leave disclosed historical counts unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "exact four business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "seven original business visualizations filled",
+      "status": "PASS"
+    },
+    {
+      "name": "no experiment tables/model identifiers in business view",
+      "status": "PASS"
+    },
+    {
+      "name": "history and 26-theme disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "unmounted experimental/support panels",
+      "status": "PASS"
+    },
+    {
+      "name": "default six quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "next page changes actual rows",
+      "status": "PASS"
+    },
+    {
+      "name": "previous page returns rows",
+      "status": "PASS"
+    },
+    {
+      "name": "unique ID search returns one",
+      "status": "PASS"
+    },
+    {
+      "name": "theme selector filters actual quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "five pain comparison cards",
+      "status": "PASS"
+    },
+    {
+      "name": "supplementary clues populated",
+      "status": "PASS"
+    },
+    {
+      "name": "clue traces one supplemental quote",
+      "status": "PASS"
+    },
+    {
+      "name": "supplemental quote type populated",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "outer brand select exists",
+      "status": "PASS"
+    },
+    {
+      "name": "top filter bridge updates supplemental scope",
+      "status": "PASS"
+    },
+    {
+      "name": "no runtime or browser console errors",
+      "status": "PASS"
+    },
+    {
+      "name": "no failed network requests apart from browser-canceled navigation",
+      "status": "PASS"
+    }
+  ],
+  "structure": [
+    "消费者需求概览",
+    "品牌需求差异",
+    "需求机会与变化",
+    "消费者证据与改进建议"
+  ],
+  "charts": {
+    "typesChart": {
+      "length": 509,
+      "svg": 0
+    },
+    "topicChart": {
+      "length": 1479,
+      "svg": 0
+    },
+    "opportunityChart": {
+      "length": 1894,
+      "svg": 1
+    },
+    "heatmap": {
+      "length": 3508,
+      "svg": 0
+    },
+    "trendChart": {
+      "length": 6176,
+      "svg": 1
+    },
+    "evidence": {
+      "length": 2575,
+      "svg": 0
+    },
+    "ideas": {
+      "length": 8080,
+      "svg": 0
+    }
+  },
+  "scopeCounts": {
+    "喜茶": 51,
+    "霸王茶姬": 58,
+    "蜜雪冰城": 69,
+    "茉莉奶白": 61,
+    "一点点": 71
+  },
+  "clueCount": 15,
+  "productCounts": {
+    "全部品牌": [
+      {
+        "topic": "减少甜度",
+        "count": 40,
+        "label": "40 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 61,
+        "label": "61 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 199,
+        "label": "199 篇"
+      }
+    ],
+    "喜茶": [
+      {
+        "topic": "减少甜度",
+        "count": 4,
+        "label": "4 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 11,
+        "label": "11 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 33,
+        "label": "33 篇"
+      }
+    ],
+    "霸王茶姬": [
+      {
+        "topic": "减少甜度",
+        "count": 1,
+        "label": "1 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 9,
+        "label": "9 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 42,
+        "label": "42 篇"
+      }
+    ],
+    "蜜雪冰城": [
+      {
+        "topic": "减少甜度",
+        "count": 14,
+        "label": "14 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 16,
+        "label": "16 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 38,
+        "label": "38 篇"
+      }
+    ],
+    "茉莉奶白": [
+      {
+        "topic": "减少甜度",
+        "count": 5,
+        "label": "5 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 10,
+        "label": "10 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 45,
+        "label": "45 篇"
+      }
+    ],
+    "一点点": [
+      {
+        "topic": "减少甜度",
+        "count": 16,
+        "label": "16 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 15,
+        "label": "15 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 41,
+        "label": "41 篇"
+      }
+    ]
+  },
+  "errors": [],
+  "network": [
+    {
+      "requestId": "24468.761",
+      "timestamp": 338394.446698,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "24468.762",
+      "timestamp": 338394.44672,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "24468.760",
+      "timestamp": 338394.446726,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

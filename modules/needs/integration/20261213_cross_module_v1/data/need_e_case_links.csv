@@ -1,0 +1,3 @@
+﻿sentence_id,doc_id,event_id,event_case_id,case_doc_id,association_scope,link_reason,source_case_reason,need_sentence_activity_mention_verified,source_dependency_id
+D0094-01,c_6af468a3000000000100b450,heytea-cup-noodles,E_CASE_eca39d6e2bbe_0004,c_6af48fa8000000001300ab37,same_note_id_different_doc,A note_id equals E case source note_id; related discussion thread only,2026-11-11，评论正文命中活动规则。优先展示讨论较集中的日期。,false,S011
+D0094-01,c_6af468a3000000000100b450,heytea-cup-noodles,E_CASE_eca39d6e2bbe_0005,c_6af44136000000000f02d46b,same_note_id_different_doc,A note_id equals E case source note_id; related discussion thread only,2026-11-11，评论正文命中活动规则。优先展示讨论较集中的日期。,false,S011

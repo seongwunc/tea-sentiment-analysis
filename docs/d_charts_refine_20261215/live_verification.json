@@ -1,0 +1,1074 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "fourth section clue interactions internal navigation and header byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "ranking panel removed and no duplicate pain-card layout",
+      "status": "PASS"
+    },
+    {
+      "name": "default brand percentages all cells independently recomputed global colors zero em-dash",
+      "status": "PASS"
+    },
+    {
+      "name": "five brand top3 pain information retained clickable",
+      "status": "PASS"
+    },
+    {
+      "name": "heat mode changes values and color cell detail works",
+      "status": "PASS"
+    },
+    {
+      "name": "scatter historical values true coordinates radii labels and tooltip verified",
+      "status": "PASS"
+    },
+    {
+      "name": "monthly doc counts top3 months units and consistent colors verified",
+      "status": "PASS"
+    },
+    {
+      "name": "sampling incomplete November and historical filter scope visible",
+      "status": "PASS"
+    },
+    {
+      "name": "four need types kept and redundant top-topic takeaway removed",
+      "status": "PASS"
+    },
+    {
+      "name": "all five brand headings and scatter recompute correctly heat common denominator stable",
+      "status": "PASS"
+    },
+    {
+      "name": "three scope dialogs keyboard close works",
+      "status": "PASS"
+    },
+    {
+      "name": "fourth search filter pager product expansion and fine-clue link retained",
+      "status": "PASS"
+    },
+    {
+      "name": "actual date and category change does not falsely filter historical plots",
+      "status": "PASS"
+    },
+    {
+      "name": "no horizontal overflow 1920",
+      "status": "PASS"
+    },
+    {
+      "name": "no horizontal overflow 1440",
+      "status": "PASS"
+    },
+    {
+      "name": "scatter and trend axis endpoint labels remain inside viewbox",
+      "status": "PASS"
+    },
+    {
+      "name": "no console exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "no noncancelled network failures",
+      "status": "PASS"
+    }
+  ],
+  "countsByBrand": {
+    "喜茶": 67,
+    "蜜雪冰城": 90,
+    "霸王茶姬": 68,
+    "茉莉奶白": 75,
+    "一点点": 91
+  },
+  "scatter": [
+    {
+      "topic": "口味改进",
+      "docs": 199,
+      "share": 0.975,
+      "relative": 1,
+      "cx": 912,
+      "cy": 40.55000000000001,
+      "r": 17,
+      "fill": "#2f6b4f",
+      "title": "口味改进：199篇来源文档；相对频次 100.0%；痛点/未满足 195/200段＝97.5%"
+    },
+    {
+      "topic": "回归旧品",
+      "docs": 61,
+      "share": 0.639344262295082,
+      "relative": 0.3065326633165829,
+      "cx": 344.7437185929648,
+      "cy": 115.0655737704918,
+      "r": 11.64384704200721,
+      "fill": "#a07828",
+      "title": "回归旧品：61篇来源文档；相对频次 30.7%；痛点/未满足 39/61段＝63.9%"
+    },
+    {
+      "topic": "减少甜度",
+      "docs": 40,
+      "share": 0.975,
+      "relative": 0.20100502512562815,
+      "cx": 258.4221105527638,
+      "cy": 40.55000000000001,
+      "r": 10.380030075946644,
+      "fill": "#617dad",
+      "title": "减少甜度：40篇来源文档；相对频次 20.1%；痛点/未满足 39/40段＝97.5%"
+    },
+    {
+      "topic": "分量不足",
+      "docs": 12,
+      "share": 1,
+      "relative": 0.06030150753768844,
+      "cx": 143.32663316582915,
+      "cy": 35,
+      "r": 7.946763832652209,
+      "fill": "#985f70",
+      "title": "分量不足：12篇来源文档；相对频次 6.0%；痛点/未满足 12/12段＝100.0%"
+    },
+    {
+      "topic": "降低价格",
+      "docs": 12,
+      "share": 0.75,
+      "relative": 0.06030150753768844,
+      "cx": 143.32663316582915,
+      "cy": 90.5,
+      "r": 7.946763832652209,
+      "fill": "#597e7a",
+      "title": "降低价格：12篇来源文档；相对频次 6.0%；痛点/未满足 9/12段＝75.0%"
+    },
+    {
+      "topic": "服务改进",
+      "docs": 9,
+      "share": 0.8,
+      "relative": 0.04522613065326633,
+      "cx": 130.99497487437185,
+      "cy": 79.39999999999998,
+      "r": 7.5519723380300094,
+      "fill": "#9c743d",
+      "title": "服务改进：9篇来源文档；相对频次 4.5%；痛点/未满足 8/10段＝80.0%"
+    },
+    {
+      "topic": "咖啡因",
+      "docs": 9,
+      "share": 1,
+      "relative": 0.04522613065326633,
+      "cx": 130.99497487437185,
+      "cy": 35,
+      "r": 7.5519723380300094,
+      "fill": "#766490",
+      "title": "咖啡因：9篇来源文档；相对频次 4.5%；痛点/未满足 9/9段＝100.0%"
+    },
+    {
+      "topic": "配料升级",
+      "docs": 7,
+      "share": 1,
+      "relative": 0.035175879396984924,
+      "cx": 122.77386934673368,
+      "cy": 35,
+      "r": 7.250628053047822,
+      "fill": "#4a768c",
+      "title": "配料升级：7篇来源文档；相对频次 3.5%；痛点/未满足 7/7段＝100.0%"
+    },
+    {
+      "topic": "品控稳定",
+      "docs": 7,
+      "share": 1,
+      "relative": 0.035175879396984924,
+      "cx": 122.77386934673368,
+      "cy": 35,
+      "r": 7.250628053047822,
+      "fill": "#2f6b4f",
+      "title": "品控稳定：7篇来源文档；相对频次 3.5%；痛点/未满足 7/7段＝100.0%"
+    },
+    {
+      "topic": "出餐速度",
+      "docs": 6,
+      "share": 1,
+      "relative": 0.03015075376884422,
+      "cx": 118.66331658291458,
+      "cy": 35,
+      "r": 7.083676688623638,
+      "fill": "#a07828",
+      "title": "出餐速度：6篇来源文档；相对频次 3.0%；痛点/未满足 6/6段＝100.0%"
+    },
+    {
+      "topic": "奶香调整",
+      "docs": 5,
+      "share": 1,
+      "relative": 0.02512562814070352,
+      "cx": 114.55276381909547,
+      "cy": 35,
+      "r": 6.902127874844724,
+      "fill": "#617dad",
+      "title": "奶香调整：5篇来源文档；相对频次 2.5%；痛点/未满足 5/5段＝100.0%"
+    },
+    {
+      "topic": "区域覆盖",
+      "docs": 5,
+      "share": 0.2,
+      "relative": 0.02512562814070352,
+      "cx": 114.55276381909547,
+      "cy": 212.6,
+      "r": 6.902127874844724,
+      "fill": "#985f70",
+      "title": "区域覆盖：5篇来源文档；相对频次 2.5%；痛点/未满足 1/5段＝20.0%"
+    },
+    {
+      "topic": "甜度可选",
+      "docs": 5,
+      "share": 0.8,
+      "relative": 0.02512562814070352,
+      "cx": 114.55276381909547,
+      "cy": 79.39999999999998,
+      "r": 6.902127874844724,
+      "fill": "#597e7a",
+      "title": "甜度可选：5篇来源文档；相对频次 2.5%；痛点/未满足 4/5段＝80.0%"
+    },
+    {
+      "topic": "少冰选项",
+      "docs": 4,
+      "share": 0.25,
+      "relative": 0.020100502512562814,
+      "cx": 110.44221105527637,
+      "cy": 201.5,
+      "r": 6.701314892020006,
+      "fill": "#9c743d",
+      "title": "少冰选项：4篇来源文档；相对频次 2.0%；痛点/未满足 1/4段＝25.0%"
+    }
+  ],
+  "points": [
+    {
+      "topic": "口味改进",
+      "month": "2025-12",
+      "count": 6,
+      "fill": "#2f6b4f",
+      "tooltip": "2025-12 · 口味改进：6篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-01",
+      "count": 10,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-01 · 口味改进：10篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-02",
+      "count": 4,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-02 · 口味改进：4篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-03",
+      "count": 7,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-03 · 口味改进：7篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-04",
+      "count": 8,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-04 · 口味改进：8篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-05",
+      "count": 6,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-05 · 口味改进：6篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-06",
+      "count": 11,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-06 · 口味改进：11篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-07",
+      "count": 17,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-07 · 口味改进：17篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-08",
+      "count": 23,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-08 · 口味改进：23篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-09",
+      "count": 23,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-09 · 口味改进：23篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-10",
+      "count": 34,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-10 · 口味改进：34篇来源文档"
+    },
+    {
+      "topic": "口味改进",
+      "month": "2026-11",
+      "count": 41,
+      "fill": "#2f6b4f",
+      "tooltip": "2026-11 · 口味改进：41篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2025-12",
+      "count": 5,
+      "fill": "#a07828",
+      "tooltip": "2025-12 · 回归旧品：5篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-01",
+      "count": 0,
+      "fill": "#a07828",
+      "tooltip": "2026-01 · 回归旧品：0篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-02",
+      "count": 1,
+      "fill": "#a07828",
+      "tooltip": "2026-02 · 回归旧品：1篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-03",
+      "count": 3,
+      "fill": "#a07828",
+      "tooltip": "2026-03 · 回归旧品：3篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-04",
+      "count": 5,
+      "fill": "#a07828",
+      "tooltip": "2026-04 · 回归旧品：5篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-05",
+      "count": 2,
+      "fill": "#a07828",
+      "tooltip": "2026-05 · 回归旧品：2篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-06",
+      "count": 2,
+      "fill": "#a07828",
+      "tooltip": "2026-06 · 回归旧品：2篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-07",
+      "count": 8,
+      "fill": "#a07828",
+      "tooltip": "2026-07 · 回归旧品：8篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-08",
+      "count": 6,
+      "fill": "#a07828",
+      "tooltip": "2026-08 · 回归旧品：6篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-09",
+      "count": 6,
+      "fill": "#a07828",
+      "tooltip": "2026-09 · 回归旧品：6篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-10",
+      "count": 10,
+      "fill": "#a07828",
+      "tooltip": "2026-10 · 回归旧品：10篇来源文档"
+    },
+    {
+      "topic": "回归旧品",
+      "month": "2026-11",
+      "count": 11,
+      "fill": "#a07828",
+      "tooltip": "2026-11 · 回归旧品：11篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2025-12",
+      "count": 1,
+      "fill": "#617dad",
+      "tooltip": "2025-12 · 减少甜度：1篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-01",
+      "count": 0,
+      "fill": "#617dad",
+      "tooltip": "2026-01 · 减少甜度：0篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-02",
+      "count": 0,
+      "fill": "#617dad",
+      "tooltip": "2026-02 · 减少甜度：0篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-03",
+      "count": 2,
+      "fill": "#617dad",
+      "tooltip": "2026-03 · 减少甜度：2篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-04",
+      "count": 2,
+      "fill": "#617dad",
+      "tooltip": "2026-04 · 减少甜度：2篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-05",
+      "count": 0,
+      "fill": "#617dad",
+      "tooltip": "2026-05 · 减少甜度：0篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-06",
+      "count": 1,
+      "fill": "#617dad",
+      "tooltip": "2026-06 · 减少甜度：1篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-07",
+      "count": 5,
+      "fill": "#617dad",
+      "tooltip": "2026-07 · 减少甜度：5篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-08",
+      "count": 7,
+      "fill": "#617dad",
+      "tooltip": "2026-08 · 减少甜度：7篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-09",
+      "count": 10,
+      "fill": "#617dad",
+      "tooltip": "2026-09 · 减少甜度：10篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-10",
+      "count": 5,
+      "fill": "#617dad",
+      "tooltip": "2026-10 · 减少甜度：5篇来源文档"
+    },
+    {
+      "topic": "减少甜度",
+      "month": "2026-11",
+      "count": 5,
+      "fill": "#617dad",
+      "tooltip": "2026-11 · 减少甜度：5篇来源文档"
+    }
+  ],
+  "heatCells": [
+    {
+      "topic": "口味改进",
+      "brand": "喜茶",
+      "count": 33,
+      "den": 67,
+      "share": 0.4925373134328358,
+      "value": 0.4925373134328358,
+      "top": true,
+      "text": "49.3%",
+      "title": "口味改进 · 喜茶：命中 33篇 / 品牌纳入 67篇，品牌内占比 49.3%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.655)"
+    },
+    {
+      "topic": "口味改进",
+      "brand": "蜜雪冰城",
+      "count": 38,
+      "den": 90,
+      "share": 0.4222222222222222,
+      "value": 0.4222222222222222,
+      "top": true,
+      "text": "42.2%",
+      "title": "口味改进 · 蜜雪冰城：命中 38篇 / 品牌纳入 90篇，品牌内占比 42.2%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.573)"
+    },
+    {
+      "topic": "口味改进",
+      "brand": "霸王茶姬",
+      "count": 42,
+      "den": 68,
+      "share": 0.6176470588235294,
+      "value": 0.6176470588235294,
+      "top": true,
+      "text": "61.8%",
+      "title": "口味改进 · 霸王茶姬：命中 42篇 / 品牌纳入 68篇，品牌内占比 61.8%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.8)"
+    },
+    {
+      "topic": "口味改进",
+      "brand": "茉莉奶白",
+      "count": 45,
+      "den": 75,
+      "share": 0.6,
+      "value": 0.6,
+      "top": true,
+      "text": "60.0%",
+      "title": "口味改进 · 茉莉奶白：命中 45篇 / 品牌纳入 75篇，品牌内占比 60.0%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.78)"
+    },
+    {
+      "topic": "口味改进",
+      "brand": "一点点",
+      "count": 41,
+      "den": 91,
+      "share": 0.45054945054945056,
+      "value": 0.45054945054945056,
+      "top": true,
+      "text": "45.1%",
+      "title": "口味改进 · 一点点：命中 41篇 / 品牌纳入 91篇，品牌内占比 45.1%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.604)"
+    },
+    {
+      "topic": "回归旧品",
+      "brand": "喜茶",
+      "count": 11,
+      "den": 67,
+      "share": 0.16417910447761194,
+      "value": 0.16417910447761194,
+      "top": true,
+      "text": "16.4%",
+      "title": "回归旧品 · 喜茶：命中 11篇 / 品牌纳入 67篇，品牌内占比 16.4%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.27)"
+    },
+    {
+      "topic": "回归旧品",
+      "brand": "蜜雪冰城",
+      "count": 16,
+      "den": 90,
+      "share": 0.17777777777777778,
+      "value": 0.17777777777777778,
+      "top": true,
+      "text": "17.8%",
+      "title": "回归旧品 · 蜜雪冰城：命中 16篇 / 品牌纳入 90篇，品牌内占比 17.8%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.286)"
+    },
+    {
+      "topic": "回归旧品",
+      "brand": "霸王茶姬",
+      "count": 9,
+      "den": 68,
+      "share": 0.1323529411764706,
+      "value": 0.1323529411764706,
+      "top": true,
+      "text": "13.2%",
+      "title": "回归旧品 · 霸王茶姬：命中 9篇 / 品牌纳入 68篇，品牌内占比 13.2%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.235)"
+    },
+    {
+      "topic": "回归旧品",
+      "brand": "茉莉奶白",
+      "count": 10,
+      "den": 75,
+      "share": 0.13333333333333333,
+      "value": 0.13333333333333333,
+      "top": true,
+      "text": "13.3%",
+      "title": "回归旧品 · 茉莉奶白：命中 10篇 / 品牌纳入 75篇，品牌内占比 13.3%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.235)"
+    },
+    {
+      "topic": "回归旧品",
+      "brand": "一点点",
+      "count": 15,
+      "den": 91,
+      "share": 0.16483516483516483,
+      "value": 0.16483516483516483,
+      "top": true,
+      "text": "16.5%",
+      "title": "回归旧品 · 一点点：命中 15篇 / 品牌纳入 91篇，品牌内占比 16.5%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.27)"
+    },
+    {
+      "topic": "减少甜度",
+      "brand": "喜茶",
+      "count": 4,
+      "den": 67,
+      "share": 0.05970149253731343,
+      "value": 0.05970149253731343,
+      "top": true,
+      "text": "6.0%",
+      "title": "减少甜度 · 喜茶：命中 4篇 / 品牌纳入 67篇，品牌内占比 6.0%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.15)"
+    },
+    {
+      "topic": "减少甜度",
+      "brand": "蜜雪冰城",
+      "count": 14,
+      "den": 90,
+      "share": 0.15555555555555556,
+      "value": 0.15555555555555556,
+      "top": true,
+      "text": "15.6%",
+      "title": "减少甜度 · 蜜雪冰城：命中 14篇 / 品牌纳入 90篇，品牌内占比 15.6%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.263)"
+    },
+    {
+      "topic": "减少甜度",
+      "brand": "霸王茶姬",
+      "count": 1,
+      "den": 68,
+      "share": 0.014705882352941176,
+      "value": 0.014705882352941176,
+      "top": false,
+      "text": "1.5%",
+      "title": "减少甜度 · 霸王茶姬：命中 1篇 / 品牌纳入 68篇，品牌内占比 1.5%",
+      "background": "rgba(47, 107, 79, 0.098)"
+    },
+    {
+      "topic": "减少甜度",
+      "brand": "茉莉奶白",
+      "count": 5,
+      "den": 75,
+      "share": 0.06666666666666667,
+      "value": 0.06666666666666667,
+      "top": true,
+      "text": "6.7%",
+      "title": "减少甜度 · 茉莉奶白：命中 5篇 / 品牌纳入 75篇，品牌内占比 6.7%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.157)"
+    },
+    {
+      "topic": "减少甜度",
+      "brand": "一点点",
+      "count": 16,
+      "den": 91,
+      "share": 0.17582417582417584,
+      "value": 0.17582417582417584,
+      "top": true,
+      "text": "17.6%",
+      "title": "减少甜度 · 一点点：命中 16篇 / 品牌纳入 91篇，品牌内占比 17.6%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.286)"
+    },
+    {
+      "topic": "分量不足",
+      "brand": "喜茶",
+      "count": 3,
+      "den": 67,
+      "share": 0.04477611940298507,
+      "value": 0.04477611940298507,
+      "top": false,
+      "text": "4.5%",
+      "title": "分量不足 · 喜茶：命中 3篇 / 品牌纳入 67篇，品牌内占比 4.5%",
+      "background": "rgba(47, 107, 79, 0.133)"
+    },
+    {
+      "topic": "分量不足",
+      "brand": "蜜雪冰城",
+      "count": 6,
+      "den": 90,
+      "share": 0.06666666666666667,
+      "value": 0.06666666666666667,
+      "top": false,
+      "text": "6.7%",
+      "title": "分量不足 · 蜜雪冰城：命中 6篇 / 品牌纳入 90篇，品牌内占比 6.7%",
+      "background": "rgba(47, 107, 79, 0.157)"
+    },
+    {
+      "topic": "分量不足",
+      "brand": "霸王茶姬",
+      "count": 0,
+      "den": 68,
+      "share": 0,
+      "value": 0,
+      "top": false,
+      "text": "—",
+      "title": "分量不足 · 霸王茶姬：命中 0篇 / 品牌纳入 68篇，品牌内占比 0.0%",
+      "background": "rgb(243, 244, 239)"
+    },
+    {
+      "topic": "分量不足",
+      "brand": "茉莉奶白",
+      "count": 2,
+      "den": 75,
+      "share": 0.02666666666666667,
+      "value": 0.02666666666666667,
+      "top": false,
+      "text": "2.7%",
+      "title": "分量不足 · 茉莉奶白：命中 2篇 / 品牌纳入 75篇，品牌内占比 2.7%",
+      "background": "rgba(47, 107, 79, 0.11)"
+    },
+    {
+      "topic": "分量不足",
+      "brand": "一点点",
+      "count": 1,
+      "den": 91,
+      "share": 0.01098901098901099,
+      "value": 0.01098901098901099,
+      "top": false,
+      "text": "1.1%",
+      "title": "分量不足 · 一点点：命中 1篇 / 品牌纳入 91篇，品牌内占比 1.1%",
+      "background": "rgba(47, 107, 79, 0.094)"
+    },
+    {
+      "topic": "降低价格",
+      "brand": "喜茶",
+      "count": 4,
+      "den": 67,
+      "share": 0.05970149253731343,
+      "value": 0.05970149253731343,
+      "top": false,
+      "text": "6.0%",
+      "title": "降低价格 · 喜茶：命中 4篇 / 品牌纳入 67篇，品牌内占比 6.0%",
+      "background": "rgba(47, 107, 79, 0.15)"
+    },
+    {
+      "topic": "降低价格",
+      "brand": "蜜雪冰城",
+      "count": 2,
+      "den": 90,
+      "share": 0.022222222222222223,
+      "value": 0.022222222222222223,
+      "top": false,
+      "text": "2.2%",
+      "title": "降低价格 · 蜜雪冰城：命中 2篇 / 品牌纳入 90篇，品牌内占比 2.2%",
+      "background": "rgba(47, 107, 79, 0.106)"
+    },
+    {
+      "topic": "降低价格",
+      "brand": "霸王茶姬",
+      "count": 1,
+      "den": 68,
+      "share": 0.014705882352941176,
+      "value": 0.014705882352941176,
+      "top": false,
+      "text": "1.5%",
+      "title": "降低价格 · 霸王茶姬：命中 1篇 / 品牌纳入 68篇，品牌内占比 1.5%",
+      "background": "rgba(47, 107, 79, 0.098)"
+    },
+    {
+      "topic": "降低价格",
+      "brand": "茉莉奶白",
+      "count": 1,
+      "den": 75,
+      "share": 0.013333333333333334,
+      "value": 0.013333333333333334,
+      "top": false,
+      "text": "1.3%",
+      "title": "降低价格 · 茉莉奶白：命中 1篇 / 品牌纳入 75篇，品牌内占比 1.3%",
+      "background": "rgba(47, 107, 79, 0.094)"
+    },
+    {
+      "topic": "降低价格",
+      "brand": "一点点",
+      "count": 4,
+      "den": 91,
+      "share": 0.04395604395604396,
+      "value": 0.04395604395604396,
+      "top": false,
+      "text": "4.4%",
+      "title": "降低价格 · 一点点：命中 4篇 / 品牌纳入 91篇，品牌内占比 4.4%",
+      "background": "rgba(47, 107, 79, 0.13)"
+    },
+    {
+      "topic": "服务改进",
+      "brand": "喜茶",
+      "count": 1,
+      "den": 67,
+      "share": 0.014925373134328358,
+      "value": 0.014925373134328358,
+      "top": false,
+      "text": "1.5%",
+      "title": "服务改进 · 喜茶：命中 1篇 / 品牌纳入 67篇，品牌内占比 1.5%",
+      "background": "rgba(47, 107, 79, 0.098)"
+    },
+    {
+      "topic": "服务改进",
+      "brand": "蜜雪冰城",
+      "count": 3,
+      "den": 90,
+      "share": 0.03333333333333333,
+      "value": 0.03333333333333333,
+      "top": false,
+      "text": "3.3%",
+      "title": "服务改进 · 蜜雪冰城：命中 3篇 / 品牌纳入 90篇，品牌内占比 3.3%",
+      "background": "rgba(47, 107, 79, 0.118)"
+    },
+    {
+      "topic": "服务改进",
+      "brand": "霸王茶姬",
+      "count": 1,
+      "den": 68,
+      "share": 0.014705882352941176,
+      "value": 0.014705882352941176,
+      "top": false,
+      "text": "1.5%",
+      "title": "服务改进 · 霸王茶姬：命中 1篇 / 品牌纳入 68篇，品牌内占比 1.5%",
+      "background": "rgba(47, 107, 79, 0.098)"
+    },
+    {
+      "topic": "服务改进",
+      "brand": "茉莉奶白",
+      "count": 1,
+      "den": 75,
+      "share": 0.013333333333333334,
+      "value": 0.013333333333333334,
+      "top": false,
+      "text": "1.3%",
+      "title": "服务改进 · 茉莉奶白：命中 1篇 / 品牌纳入 75篇，品牌内占比 1.3%",
+      "background": "rgba(47, 107, 79, 0.094)"
+    },
+    {
+      "topic": "服务改进",
+      "brand": "一点点",
+      "count": 3,
+      "den": 91,
+      "share": 0.03296703296703297,
+      "value": 0.03296703296703297,
+      "top": false,
+      "text": "3.3%",
+      "title": "服务改进 · 一点点：命中 3篇 / 品牌纳入 91篇，品牌内占比 3.3%",
+      "background": "rgba(47, 107, 79, 0.118)"
+    },
+    {
+      "topic": "咖啡因",
+      "brand": "喜茶",
+      "count": 2,
+      "den": 67,
+      "share": 0.029850746268656716,
+      "value": 0.029850746268656716,
+      "top": false,
+      "text": "3.0%",
+      "title": "咖啡因 · 喜茶：命中 2篇 / 品牌纳入 67篇，品牌内占比 3.0%",
+      "background": "rgba(47, 107, 79, 0.114)"
+    },
+    {
+      "topic": "咖啡因",
+      "brand": "蜜雪冰城",
+      "count": 0,
+      "den": 90,
+      "share": 0,
+      "value": 0,
+      "top": false,
+      "text": "—",
+      "title": "咖啡因 · 蜜雪冰城：命中 0篇 / 品牌纳入 90篇，品牌内占比 0.0%",
+      "background": "rgb(243, 244, 239)"
+    },
+    {
+      "topic": "咖啡因",
+      "brand": "霸王茶姬",
+      "count": 3,
+      "den": 68,
+      "share": 0.04411764705882353,
+      "value": 0.04411764705882353,
+      "top": false,
+      "text": "4.4%",
+      "title": "咖啡因 · 霸王茶姬：命中 3篇 / 品牌纳入 68篇，品牌内占比 4.4%",
+      "background": "rgba(47, 107, 79, 0.13)"
+    },
+    {
+      "topic": "咖啡因",
+      "brand": "茉莉奶白",
+      "count": 2,
+      "den": 75,
+      "share": 0.02666666666666667,
+      "value": 0.02666666666666667,
+      "top": false,
+      "text": "2.7%",
+      "title": "咖啡因 · 茉莉奶白：命中 2篇 / 品牌纳入 75篇，品牌内占比 2.7%",
+      "background": "rgba(47, 107, 79, 0.11)"
+    },
+    {
+      "topic": "咖啡因",
+      "brand": "一点点",
+      "count": 2,
+      "den": 91,
+      "share": 0.02197802197802198,
+      "value": 0.02197802197802198,
+      "top": false,
+      "text": "2.2%",
+      "title": "咖啡因 · 一点点：命中 2篇 / 品牌纳入 91篇，品牌内占比 2.2%",
+      "background": "rgba(47, 107, 79, 0.106)"
+    },
+    {
+      "topic": "配料升级",
+      "brand": "喜茶",
+      "count": 4,
+      "den": 67,
+      "share": 0.05970149253731343,
+      "value": 0.05970149253731343,
+      "top": false,
+      "text": "6.0%",
+      "title": "配料升级 · 喜茶：命中 4篇 / 品牌纳入 67篇，品牌内占比 6.0%",
+      "background": "rgba(47, 107, 79, 0.15)"
+    },
+    {
+      "topic": "配料升级",
+      "brand": "蜜雪冰城",
+      "count": 0,
+      "den": 90,
+      "share": 0,
+      "value": 0,
+      "top": false,
+      "text": "—",
+      "title": "配料升级 · 蜜雪冰城：命中 0篇 / 品牌纳入 90篇，品牌内占比 0.0%",
+      "background": "rgb(243, 244, 239)"
+    },
+    {
+      "topic": "配料升级",
+      "brand": "霸王茶姬",
+      "count": 0,
+      "den": 68,
+      "share": 0,
+      "value": 0,
+      "top": false,
+      "text": "—",
+      "title": "配料升级 · 霸王茶姬：命中 0篇 / 品牌纳入 68篇，品牌内占比 0.0%",
+      "background": "rgb(243, 244, 239)"
+    },
+    {
+      "topic": "配料升级",
+      "brand": "茉莉奶白",
+      "count": 1,
+      "den": 75,
+      "share": 0.013333333333333334,
+      "value": 0.013333333333333334,
+      "top": false,
+      "text": "1.3%",
+      "title": "配料升级 · 茉莉奶白：命中 1篇 / 品牌纳入 75篇，品牌内占比 1.3%",
+      "background": "rgba(47, 107, 79, 0.094)"
+    },
+    {
+      "topic": "配料升级",
+      "brand": "一点点",
+      "count": 2,
+      "den": 91,
+      "share": 0.02197802197802198,
+      "value": 0.02197802197802198,
+      "top": false,
+      "text": "2.2%",
+      "title": "配料升级 · 一点点：命中 2篇 / 品牌纳入 91篇，品牌内占比 2.2%",
+      "background": "rgba(47, 107, 79, 0.106)"
+    },
+    {
+      "topic": "出餐速度",
+      "brand": "喜茶",
+      "count": 1,
+      "den": 67,
+      "share": 0.014925373134328358,
+      "value": 0.014925373134328358,
+      "top": false,
+      "text": "1.5%",
+      "title": "出餐速度 · 喜茶：命中 1篇 / 品牌纳入 67篇，品牌内占比 1.5%",
+      "background": "rgba(47, 107, 79, 0.098)"
+    },
+    {
+      "topic": "出餐速度",
+      "brand": "蜜雪冰城",
+      "count": 1,
+      "den": 90,
+      "share": 0.011111111111111112,
+      "value": 0.011111111111111112,
+      "top": false,
+      "text": "1.1%",
+      "title": "出餐速度 · 蜜雪冰城：命中 1篇 / 品牌纳入 90篇，品牌内占比 1.1%",
+      "background": "rgba(47, 107, 79, 0.094)"
+    },
+    {
+      "topic": "出餐速度",
+      "brand": "霸王茶姬",
+      "count": 3,
+      "den": 68,
+      "share": 0.04411764705882353,
+      "value": 0.04411764705882353,
+      "top": true,
+      "text": "4.4%",
+      "title": "出餐速度 · 霸王茶姬：命中 3篇 / 品牌纳入 68篇，品牌内占比 4.4%；痛点/未满足前三主题",
+      "background": "rgba(47, 107, 79, 0.13)"
+    },
+    {
+      "topic": "出餐速度",
+      "brand": "茉莉奶白",
+      "count": 0,
+      "den": 75,
+      "share": 0,
+      "value": 0,
+      "top": false,
+      "text": "—",
+      "title": "出餐速度 · 茉莉奶白：命中 0篇 / 品牌纳入 75篇，品牌内占比 0.0%",
+      "background": "rgb(243, 244, 239)"
+    },
+    {
+      "topic": "出餐速度",
+      "brand": "一点点",
+      "count": 1,
+      "den": 91,
+      "share": 0.01098901098901099,
+      "value": 0.01098901098901099,
+      "top": false,
+      "text": "1.1%",
+      "title": "出餐速度 · 一点点：命中 1篇 / 品牌纳入 91篇，品牌内占比 1.1%",
+      "background": "rgba(47, 107, 79, 0.094)"
+    }
+  ],
+  "labelBounds": [
+    {
+      "id": "opportunityChart",
+      "clipped": []
+    },
+    {
+      "id": "trendChart",
+      "clipped": []
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "12196.761",
+      "timestamp": 393920.160108,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "12196.762",
+      "timestamp": 393920.160129,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "12196.760",
+      "timestamp": 393920.160136,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

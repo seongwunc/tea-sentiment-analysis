@@ -1,0 +1,3 @@
+﻿sentence_id,status,old_need_type_gold,old_topic_label_gold,action_taken,decision_required,assistant_recommendation,new_corpus_needed_if_approved,topic_retraining_if_approved
+D0216-01,任务范围待人工确认,痛点,服务改进,保留原标签和原311语料；只新增本状态记录,消费者产品/购买/服务体验范围是否覆盖该职场权益讨论,当前证据不足以作为明确消费者需求；建议未来新语料排除或另列品牌社会议题，待人工最终决定,排除则需要新版本,新语料同协议重跑两方法全部18组
+N0091,表情边界修复方案待确认,痛点,配料升级,仅离线对照补齐]后的预处理及冻结模型推理；不写回旧数据,是否在新版摘录补齐]并沿用原clean去除完整表情,补齐可追溯原文字符边界；不改正文需求含义或旧需求标签,修改实际model_text/句向量输入则需要新版本,BERTopic输入改变需重跑；公平新版本比较两方法全部重跑，LDA单独词袋不变无需修复性重训

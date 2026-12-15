@@ -1,0 +1,12 @@
+{
+  "environments": [
+    {
+      "name": ".venv-bert",
+      "base_python": "C:\\Users\\wongc\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "package_lines": 27,
+      "environment_recreated_at_destination": true
+    }
+  ],
+  "seconds": 41.214916467666626,
+  "base_python_required_on_other_computers": true
+}

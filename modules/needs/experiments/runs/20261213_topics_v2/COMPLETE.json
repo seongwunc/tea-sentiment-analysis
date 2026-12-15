@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "completed": "2026-12-13T01:34:25.990294",
+  "successful_trials": 18,
+  "primary_lda": "lda_k14_s42",
+  "primary_bertopic": "bertopic_m25_s42_zh",
+  "auxiliary_bertopic": "bertopic_m8_s42_zh",
+  "report": "D模块_LDA与BERTopic主题挖掘对比报告.md",
+  "human_topic_signoff_pending": true,
+  "independent_test_opened": false
+}

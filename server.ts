@@ -1,4 +1,6 @@
+import { getNeedsProductClues } from './server/needsProductClues.js';
 import express from 'express';
+import { getNeedsEvidence, buildDDeliverySummary } from './server/needsEvidence.js';
 import path from 'node:path';
 import fs from 'node:fs';
 import { createServer as createViteServer } from 'vite';
@@ -30,7 +32,8 @@ import {
   getNeedsReportHtml,
 } from './server/htmlEnhancer.js';
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT || 3000);
+const HOST = process.env.HOST || '127.0.0.1';
 
 function normalizeParams(body: any, store: ReturnType<typeof getDataStore>): FilterParams {
   const mainBrand = (BRANDS as readonly string[]).includes(body?.mainBrand)
@@ -254,6 +257,17 @@ async function startServer() {
     res.send(getNeedsReportHtml());
   });
 
+  app.get('/api/needs/product-clues', (_req, res) => {
+    try { res.json(getNeedsProductClues(getDataStore())); }
+    catch { res.status(500).json({ error: '历史改进线索证据加载失败，请重试。' }); }
+  });
+
+  app.post('/api/needs/evidence', (req, res) => {
+    const store = getDataStore();
+    const params = normalizeParams(req.body, store);
+    res.json(getNeedsEvidence(store, params));
+  });
+
   app.post('/api/needs/data', (req, res) => {
     const store = getDataStore();
     const params = normalizeParams(req.body, store);
@@ -346,7 +360,7 @@ async function startServer() {
     const params = normalizeParams(req.body, store);
     const docsSel = filterDocs(store, params);
     const issueBundle = analyzeIssues(docsSel, store.sentMap, params.mainBrand, params.competitors);
-    const reportMd = buildReport(store, docsSel, params, issueBundle, req.body?.insightMd);
+    const reportMd = buildReport(store, docsSel, params, issueBundle, req.body?.insightMd) + buildDDeliverySummary(store, params);
     const briefMd = buildBrief(store, docsSel, params, issueBundle, req.body?.insightData);
     res.json({
       reportMd,
@@ -373,7 +387,7 @@ async function startServer() {
       return res.json(result);
     }
     const issueBundle = analyzeIssues(docsSel, store.sentMap, params.mainBrand, params.competitors);
-    const reportFinalMd = buildReport(store, docsSel, params, issueBundle, result.markdown);
+    const reportFinalMd = buildReport(store, docsSel, params, issueBundle, result.markdown) + buildDDeliverySummary(store, params);
     const briefMd = buildBrief(store, docsSel, params, issueBundle, result.data);
     return res.json({
       ...result,
@@ -391,13 +405,13 @@ async function startServer() {
   } else {
     const distDir = path.join(ROOT, 'dist');
     app.use(express.static(distDir));
-    app.get('*', (_req, res) => {
+    app.get('/{*path}', (_req, res) => {
       res.sendFile(path.join(distDir, 'index.html'));
     });
   }
 
-  app.listen(PORT, '0.0.0.0', () => {
-    console.log(`[tea-sentiment-analysis] running on http://0.0.0.0:${PORT}`);
+  app.listen(PORT, HOST, () => {
+    console.log(`[tea-sentiment-analysis] running on http://${HOST}:${PORT}`);
     setImmediate(() => {
       try {
         getDataStore();

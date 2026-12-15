@@ -1,0 +1,219 @@
+{
+  "scope": "authored demonstration inputs only; not gold evaluation; no fit/update/reduce_outliers",
+  "texts": [
+    "这杯奶茶太甜了，希望以后可以增加三分糖选项。",
+    "能不能把以前的桂花乌龙重新上架，我一直在等。",
+    "我选了去冰但收到的杯子仍有很多冰，希望按选项制作。",
+    "这款饮料入口有一股我不习惯的味道，能提供配料说明吗？",
+    "希望杯盖更容易让视障顾客辨认饮口方向。",
+    "今天路过买了一杯，包装颜色很好看。"
+  ],
+  "tokens": [
+    "希望 以后 增加 三分 选项",
+    "桂花 乌龙 重新 上架",
+    "收到 杯子 很多 希望 选项 制作",
+    "饮料 入口 一股 习惯 味道 提供 配料 说明",
+    "希望 杯盖 容易 顾客 辨认 方向",
+    "路过 包装 颜色 好看"
+  ],
+  "lda": {
+    "status": "PASS",
+    "batch_vs_single_equal": true,
+    "reload_equal": true,
+    "outputs": [
+      {
+        "model_topic_id": 2,
+        "probabilities": [
+          0.025000000422403093,
+          0.025002240946651173,
+          0.5250003110805569,
+          0.02500970371919977,
+          0.025011412563930583,
+          0.025006353832219035,
+          0.27496797653564065,
+          0.025000000272904433,
+          0.025002000339816425,
+          0.025000000286677915
+        ],
+        "in_vocabulary_terms": 3,
+        "status": "assigned_exploratory"
+      },
+      {
+        "model_topic_id": 4,
+        "probabilities": [
+          0.03334832120872506,
+          0.03333333458872058,
+          0.03333333478862099,
+          0.03334558423283747,
+          0.3666547160062951,
+          0.03333333478839443,
+          0.3666409155470712,
+          0.033333334212690795,
+          0.03333333445402257,
+          0.033343790172621804
+        ],
+        "in_vocabulary_terms": 2,
+        "status": "assigned_exploratory"
+      },
+      {
+        "model_topic_id": 3,
+        "probabilities": [
+          0.025000000863562744,
+          0.025000000796506976,
+          0.025000000923337977,
+          0.48931965082250933,
+          0.025007987708746304,
+          0.025004813732834717,
+          0.025006234141211912,
+          0.31065960085925914,
+          0.025001709565961257,
+          0.025000000586069684
+        ],
+        "in_vocabulary_terms": 3,
+        "status": "assigned_exploratory"
+      },
+      {
+        "model_topic_id": 7,
+        "probabilities": [
+          0.23319265142078904,
+          0.016668483088232718,
+          0.016666876053172207,
+          0.016669754168466444,
+          0.016675947550127013,
+          0.016669984095932174,
+          0.0166706253218224,
+          0.6334512748611729,
+          0.016667555158283127,
+          0.016666848282002
+        ],
+        "in_vocabulary_terms": 5,
+        "status": "assigned_exploratory"
+      },
+      {
+        "model_topic_id": 6,
+        "probabilities": [
+          0.050000000401886326,
+          0.05000000037067979,
+          0.05000000042970464,
+          0.050018412310091215,
+          0.05002514118832112,
+          0.050009482819018534,
+          0.549946961616996,
+          0.050000000259648965,
+          0.050000000330907325,
+          0.050000000272746065
+        ],
+        "in_vocabulary_terms": 1,
+        "status": "assigned_exploratory"
+      },
+      {
+        "model_topic_id": 7,
+        "probabilities": [
+          0.05000000064473497,
+          0.05000000059453871,
+          0.050000000689500036,
+          0.05000000053789481,
+          0.0500000006352161,
+          0.050000000689392365,
+          0.05000000066757358,
+          0.5499999945733973,
+          0.05000000053059639,
+          0.0500000004371556
+        ],
+        "in_vocabulary_terms": 1,
+        "status": "assigned_exploratory"
+      }
+    ],
+    "not_formal26": true
+  },
+  "bertopic": {
+    "bertopic_m25_s42_zh": {
+      "status": "PASS",
+      "labels": [
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "single_labels": [
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "reloaded_labels": [
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "batch_single_equal": true,
+      "reload_equal": true,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "embedding_model_in_pickle": "<class 'NoneType'>",
+      "externally_encoded_embeddings_required": true,
+      "hdbscan_prediction_data": true,
+      "umap_transform_available": true,
+      "outlier_id": -1,
+      "not_formal26": true,
+      "stability_scope": "same saved model, same embeddings, batch/single/reload only; not semantic quality, paraphrase stability or future novelty detection accuracy"
+    },
+    "bertopic_m8_s42_zh": {
+      "status": "PASS",
+      "labels": [
+        -1,
+        2,
+        8,
+        -1,
+        -1,
+        -1
+      ],
+      "single_labels": [
+        -1,
+        2,
+        8,
+        -1,
+        -1,
+        -1
+      ],
+      "reloaded_labels": [
+        -1,
+        2,
+        8,
+        -1,
+        -1,
+        -1
+      ],
+      "batch_single_equal": true,
+      "reload_equal": true,
+      "scores": [
+        0.0,
+        0.5438301024222244,
+        0.5370661757205376,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "embedding_model_in_pickle": "<class 'NoneType'>",
+      "externally_encoded_embeddings_required": true,
+      "hdbscan_prediction_data": true,
+      "umap_transform_available": true,
+      "outlier_id": -1,
+      "not_formal26": true,
+      "stability_scope": "same saved model, same embeddings, batch/single/reload only; not semantic quality, paraphrase stability or future novelty detection accuracy"
+    }
+  }
+}

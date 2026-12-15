@@ -1,0 +1,100 @@
+{
+  "status": "NOT_APPLIED",
+  "do_not_modify_original_labels": true,
+  "source_parent_corpus_sha256": "6d482915b81e93c8889bcbc8601138b5958dbea2e47a45eccaffe6dfb48473f2",
+  "source_parent_annotation_sha256": "d063444f1a0ccd19650f4c9ac1d596667e4bd54806551806e98ae498cee33d60",
+  "patches": [
+    {
+      "sentence_id": "D0216-01",
+      "if": "human decision excludes consumer scope",
+      "action": "mark exclusion_reason=out_of_consumer_need_scope_human_confirmed in new all400 audit; omit from new eligible model corpus; preserve original row/labels and decision provenance in exclusions",
+      "requires_human_reviewer_and_decision_record": true
+    },
+    {
+      "sentence_id": "N0091",
+      "if": "human approves source-boundary repair",
+      "action": "append exactly one ] after terminal [哭惹R in new excerpt; rebuild model_text using unchanged clean and new normalized source-match flag; keep original excerpt alongside corrected excerpt and source offset",
+      "original_excerpt": "点了那个a2牛乳什么重醅乌龙，特别特别难喝，小料还很难吃[哭惹R",
+      "corrected_excerpt": "点了那个a2牛乳什么重醅乌龙，特别特别难喝，小料还很难吃[哭惹R]",
+      "expected_tokens": [
+        "牛乳",
+        "乌龙",
+        "难吃"
+      ],
+      "requires_human_reviewer_and_decision_record": true
+    }
+  ],
+  "anticipated_scenarios": [
+    {
+      "exclude_D0216": false,
+      "repair_N0091": false,
+      "raw_excerpt_pool_if_approved": 400,
+      "model_rows": 311,
+      "source_docs": 303,
+      "prior89_short_exclusions_unchanged": 89,
+      "task_scope_exclusions": 0,
+      "vocab_size": 788,
+      "removed_vocab": [],
+      "added_vocab": [],
+      "coherence_reference_windows": 324,
+      "topic_model_fit_called": false
+    },
+    {
+      "exclude_D0216": false,
+      "repair_N0091": true,
+      "raw_excerpt_pool_if_approved": 400,
+      "model_rows": 311,
+      "source_docs": 303,
+      "prior89_short_exclusions_unchanged": 89,
+      "task_scope_exclusions": 0,
+      "vocab_size": 788,
+      "removed_vocab": [],
+      "added_vocab": [],
+      "coherence_reference_windows": 324,
+      "topic_model_fit_called": false
+    },
+    {
+      "exclude_D0216": true,
+      "repair_N0091": false,
+      "raw_excerpt_pool_if_approved": 399,
+      "model_rows": 310,
+      "source_docs": 302,
+      "prior89_short_exclusions_unchanged": 89,
+      "task_scope_exclusions": 1,
+      "vocab_size": 783,
+      "removed_vocab": [
+        "性骚扰",
+        "职场",
+        "违法",
+        "骚扰",
+        "黄腔"
+      ],
+      "added_vocab": [],
+      "coherence_reference_windows": 323,
+      "topic_model_fit_called": false
+    },
+    {
+      "exclude_D0216": true,
+      "repair_N0091": true,
+      "raw_excerpt_pool_if_approved": 399,
+      "model_rows": 310,
+      "source_docs": 302,
+      "prior89_short_exclusions_unchanged": 89,
+      "task_scope_exclusions": 1,
+      "vocab_size": 783,
+      "removed_vocab": [
+        "性骚扰",
+        "职场",
+        "违法",
+        "骚扰",
+        "黄腔"
+      ],
+      "added_vocab": [],
+      "coherence_reference_windows": 323,
+      "topic_model_fit_called": false
+    }
+  ],
+  "original400_total_always_preserved_in_audit": true,
+  "when_both_approved_accounting": "400 original=310 modeled+89 short exclusions+1 scope exclusion;399 active eligible-for-quality-review=310+89; not same concept as399 old display rows",
+  "new_raw_source_document_deletions": false
+}

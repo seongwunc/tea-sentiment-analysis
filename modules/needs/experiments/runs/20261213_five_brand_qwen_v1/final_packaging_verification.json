@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verified_prepackaging_files": 293,
+  "all_8_main_execution_returncodes_zero": true,
+  "four_method_paired_predictions_verified_204": true,
+  "seven_new_script_sources_compiled_and_archived_exact": true,
+  "source_model_sha256_unchanged": true,
+  "baseline_files_unchanged": {
+    "rules_and_data": 29,
+    "tfidf": 128,
+    "bert": 229,
+    "legacy_qwen": 169
+  },
+  "UI_protected_files_unchanged": true,
+  "handoff_section": 41,
+  "independent_test_opened": false,
+  "original_strict_method_complete": true,
+  "relaxed_qwen_v2_run": false
+}

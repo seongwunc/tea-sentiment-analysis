@@ -1,0 +1,66 @@
+{
+  "main_before": "28528a951376c7fbc91b23900e0528d55e58ca36",
+  "d_branch_commit": "f604f6c8146ada253f0aa53ff144a50eb740a7f5",
+  "merge_method": "normal merge, no force push",
+  "conflicts_resolved": [
+    "README.md: retain upstream documentation and D delivery sections",
+    "src/App.tsx: retain CommentUploadPanel and NeedsBusinessPage; remove obsolete NeedsSupportPanel import"
+  ],
+  "checks": {
+    "npm_run_lint": "PASS",
+    "npm_run_build": "PASS, existing large chunk warning remains",
+    "npm_run_verify_d": "PASS",
+    "conflicts_remaining": false,
+    "upstream_module_git_contents_unchanged": [
+      {
+        "path": "src/components/CommentUploadPanel.tsx",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "src/components/CompetitorTab.tsx",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "src/components/PlotlyChart.tsx",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "src/components/AutoIframe.tsx",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "server/commentUpload.ts",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "modules/voice/comment_analysis.py",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "modules/voice/comment_upload.py",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "modules/voice/text_cleaning.py",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "modules/competitor/output/assets/competitor_report.html",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "modules/competitor/output/model_evaluation.json",
+        "git_content_matches_upstream": true
+      },
+      {
+        "path": "requirements-comments.txt",
+        "git_content_matches_upstream": true
+      }
+    ],
+    "new_classification_experiment_unchanged_from_d_branch": true
+  },
+  "comparison_note": "Compare Git blob contents; Windows working files may use CRLF.",
+  "weights_private_data_and_runtime_cache": "excluded by gitignore",
+  "models_retrained": false,
+  "new_model_web_integration": false
+}

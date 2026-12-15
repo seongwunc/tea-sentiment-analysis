@@ -1,0 +1,63 @@
+{
+  "type_models": [
+    "tfidf_lr",
+    "tfidf_svm",
+    "embedding_lr"
+  ],
+  "type_n": 644,
+  "type_counts": {
+    "期望": 47,
+    "痛点": 522,
+    "未满足": 65,
+    "建议": 10
+  },
+  "topic_reference_n": 397,
+  "bert_trained": false,
+  "bert_skip_reason": {
+    "min_per_class": 20,
+    "min_independent_groups_per_class": 5,
+    "status": "SKIPPED_DATA_INSUFFICIENT",
+    "reason": "建议10条仅3独立组；强行微调和模型选择不具备稳定评测条件。GPU RTX4050 6GB available, not resource blocker. Gate is conservative experiment eligibility, not a universal minimum."
+  },
+  "best_type": "tfidf_lr",
+  "type_metrics_summary": {
+    "tfidf_lr": {
+      "accuracy": 0.8633540372670807,
+      "macro_f1": 0.4744650391802291,
+      "weighted_f1": 0.8370373438313135
+    },
+    "tfidf_svm": {
+      "accuracy": 0.8618012422360248,
+      "macro_f1": 0.44449343591567797,
+      "weighted_f1": 0.8264550403183
+    },
+    "embedding_lr": {
+      "accuracy": 0.7608695652173914,
+      "macro_f1": 0.44114552570560794,
+      "weighted_f1": 0.7891619205174293
+    },
+    "nested_selected_pipeline": {
+      "accuracy": 0.812111801242236,
+      "macro_f1": 0.4231049598601718,
+      "weighted_f1": 0.7973924038979284
+    }
+  },
+  "topic_summary": {
+    "tfidf": {
+      "coverage": 0.12846347607052896,
+      "accepted_accuracy": 0.7058823529411765,
+      "top1_before_rejection": 0.5088161209068011,
+      "top3_recall": 0.7732997481108312,
+      "gold_not_in_reference": 7,
+      "macro_f1": 0.03513128540934406
+    },
+    "semantic": {
+      "coverage": 0.44584382871536526,
+      "accepted_accuracy": 0.6779661016949152,
+      "top1_before_rejection": 0.5188916876574308,
+      "top3_recall": 0.7959697732997482,
+      "gold_not_in_reference": 7,
+      "macro_f1": 0.16007540601668097
+    }
+  }
+}

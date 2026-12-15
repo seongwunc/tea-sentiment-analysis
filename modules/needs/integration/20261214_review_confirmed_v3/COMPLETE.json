@@ -1,0 +1,9 @@
+{
+  "status": "PERSONAL_SIGNOFF_CONFIRMED",
+  "topics": 30,
+  "newly_confirmed_topics": 15,
+  "confirmed_T14_members": 8,
+  "download_file": "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\integration\\20261214_review_confirmed_v3\\review\\跨模块衔接_topics_v3_30主题与T14_本人已确认.xlsx",
+  "validation": "PASS",
+  "handoff_sha256": "46a70b54cff534a142c8a6bae5015ecd5e1cb25510b40f3d3562c72df6ad62fd"
+}

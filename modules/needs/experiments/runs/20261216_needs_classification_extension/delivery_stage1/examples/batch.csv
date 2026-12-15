@@ -1,0 +1,10 @@
+﻿record_id,doc_id,text,brand,source,source_url
+explicit,DEMO_explicit,这杯奶茶太甜了，希望以后可以增加三分糖选项。,演示品牌,synthetic_functional_demo,demo://explicit
+neutral,DEMO_neutral,今天和朋友一起路过这家店。,演示品牌,synthetic_functional_demo,demo://neutral
+implicit,DEMO_implicit,每次喝到最后都剩下一大杯冰块。,演示品牌,synthetic_functional_demo,demo://implicit
+disagreement,DEMO_disagreement,这杯奶茶太甜了，希望以后可以增加三分糖选项。,演示品牌,synthetic_functional_demo,demo://disagreement
+minority_advice,DEMO_minority_advice,建议把吸管和杯盖做成更方便回收的材质。,演示品牌,synthetic_functional_demo,demo://minority_advice
+possible_unknown,DEMO_possible_unknown,希望奶茶杯可以自动显示饮品的实时温度。,演示品牌,synthetic_functional_demo,demo://possible_unknown
+return,DEMO_return,希望重新上架以前的桂花乌龙。,演示品牌,synthetic_functional_demo,demo://return
+taste,DEMO_taste,这次奶茶味道不对，喝起来有股怪味。,演示品牌,synthetic_functional_demo,demo://taste
+empty,DEMO_empty,,演示品牌,synthetic_functional_demo,

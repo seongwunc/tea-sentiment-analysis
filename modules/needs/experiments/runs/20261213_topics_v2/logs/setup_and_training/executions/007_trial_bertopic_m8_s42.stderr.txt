@@ -1,0 +1,67 @@
+C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\bertopic\vectorizers\_ctfidf.py:82: RuntimeWarning: invalid value encountered in divide
+  idf = np.log((avg_nr_samples / df) + 1)
+Traceback (most recent call last):
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topic_experiments.py", line 210, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topic_experiments.py", line 209, in main
+    else:trial(a.id)
+         ~~~~~^^^^^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\modules\needs\experiments\run_topic_experiments.py", line 183, in trial
+    labels,_=model.fit_transform(texts,embeddings=emb);labels=np.asarray(labels);confidence=cluster.probabilities_
+             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\bertopic\_bertopic.py", line 527, in fit_transform
+    self._save_representative_docs(documents)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\bertopic\_bertopic.py", line 4226, in _save_representative_docs
+    repr_docs, _, _, _ = self._extract_representative_docs(
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.c_tf_idf_,
+        ^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        nr_repr_docs=3,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\bertopic\_bertopic.py", line 4290, in _extract_representative_docs
+    sim_matrix = cosine_similarity(ctfidf, c_tf_idf[index])
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\utils\_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\metrics\pairwise.py", line 1716, in cosine_similarity
+    X, Y = check_pairwise_arrays(X, Y)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\metrics\pairwise.py", line 181, in check_pairwise_arrays
+    X = check_array(
+        X,
+    ...<5 lines>...
+        ensure_2d=ensure_2d,
+    )
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\utils\validation.py", line 990, in check_array
+    array = _ensure_sparse_format(
+        array,
+    ...<6 lines>...
+        input_name=input_name,
+    )
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\utils\validation.py", line 631, in _ensure_sparse_format
+    _assert_all_finite(
+    ~~~~~~~~~~~~~~~~~~^
+        sparse_container.data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        input_name=input_name,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\utils\validation.py", line 133, in _assert_all_finite
+    _assert_all_finite_element_wise(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X,
+        ^^
+    ...<4 lines>...
+        input_name=input_name,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\wongc\Downloads\tea-sentiment-analysis-main\.venv-topics\Lib\site-packages\sklearn\utils\validation.py", line 182, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input contains NaN.

@@ -1,0 +1,6 @@
+{
+  "parameters": 1543714304,
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "training": false
+}

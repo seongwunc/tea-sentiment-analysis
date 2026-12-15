@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-bert\\Scripts\\python.exe",
+    "-u",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\train_five_brand_bert_chunked.py",
+    "--resume"
+  ],
+  "returncode": 0,
+  "seconds": 16.25908590000472
+}

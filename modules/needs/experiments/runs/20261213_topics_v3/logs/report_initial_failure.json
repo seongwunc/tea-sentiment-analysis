@@ -1,0 +1,6 @@
+{
+  "stage": "report figure generation only, after saved review workbook",
+  "error": "NameError np not defined",
+  "fix": "add numpy import to report script",
+  "model_files_or_protocol_changed": false
+}

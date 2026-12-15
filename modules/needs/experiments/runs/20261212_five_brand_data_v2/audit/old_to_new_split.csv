@@ -1,0 +1,15 @@
+﻿source,previous_split,new_split,n
+bawang501_revision,dev,dev,1
+bawang501_revision,dev,excluded,22
+bawang501_revision,dev,train,257
+bawang501_revision,excluded,excluded,1
+bawang501_revision,excluded,train,2
+bawang501_revision,no_current_365_group_overlap,dev,112
+bawang501_revision,no_current_365_group_overlap,excluded,13
+bawang501_revision,no_current_365_group_overlap,train,87
+bawang501_revision,train,dev,6
+four_brand365,dev,dev,31
+four_brand365,dev,train,54
+four_brand365,excluded,excluded,25
+four_brand365,train,dev,54
+four_brand365,train,train,201

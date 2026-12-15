@@ -1,0 +1,71 @@
+{
+  "scope": "functional tests only; synthetic examples are not consumer data or accuracy evaluation",
+  "checks": [
+    {
+      "name": "cli_json",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "rows": 12,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "cli_json_repeat_score",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cli_csv",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "rows": 9,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "cli_csv_repeat_score",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cli_jsonl",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "rows": 13,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "cli_jsonl_repeat_score",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cli_single",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "file_error_malformed.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "file_error_unsupported.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "file_error_not_found.json",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 10,
+  "failed": 0,
+  "phase": "cli",
+  "lda_bertopic": "Not used by default pipeline; prior transform checks referenced in parent verification.json, not rerun in stage1."
+}

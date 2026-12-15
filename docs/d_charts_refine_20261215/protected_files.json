@@ -1,0 +1,51 @@
+[
+  {
+    "path": "server/needsBusinessView.ts",
+    "sha256": "530788344c9a24a3a01b2ee9a27d8686a232eafa1b6640a38de6ed324d6c094c",
+    "current_sha256": "530788344c9a24a3a01b2ee9a27d8686a232eafa1b6640a38de6ed324d6c094c",
+    "unchanged": true,
+    "allowed_target": false
+  },
+  {
+    "path": "server/htmlEnhancer.ts",
+    "sha256": "af59b6ff93230ea8913b7cfca97856bb0186fb2fa81c4aa4913f90f6e73ca4ed",
+    "current_sha256": "5d26c948c6f166687d89188616da5d5a0628ec96b2dec1940782a0e6699eb453",
+    "unchanged": false,
+    "allowed_target": true
+  },
+  {
+    "path": "src/App.tsx",
+    "sha256": "a2906196fe323c6a6cb3bf67c7b1e1a1ab0e8b70e8a196b3cfe612614f13c65f",
+    "current_sha256": "a2906196fe323c6a6cb3bf67c7b1e1a1ab0e8b70e8a196b3cfe612614f13c65f",
+    "unchanged": true,
+    "allowed_target": false
+  },
+  {
+    "path": "server.ts",
+    "sha256": "db6ba01739473ba13865b2267da2aad782cb41fb496962a46048357241bf477e",
+    "current_sha256": "db6ba01739473ba13865b2267da2aad782cb41fb496962a46048357241bf477e",
+    "unchanged": true,
+    "allowed_target": false
+  },
+  {
+    "path": "server/needsProductClues.ts",
+    "sha256": "5c89b52f990e5c860889863205f2a7c94b12efff28d4f8b8c1b705d3383faee6",
+    "current_sha256": "5c89b52f990e5c860889863205f2a7c94b12efff28d4f8b8c1b705d3383faee6",
+    "unchanged": true,
+    "allowed_target": false
+  },
+  {
+    "path": "modules/needs/output/assets/需求洞察报告.html",
+    "sha256": "b0131d0a70d45e49fd47be20b5757e2307d7d4ea31a9867ded485a8f7925a069",
+    "current_sha256": "b0131d0a70d45e49fd47be20b5757e2307d7d4ea31a9867ded485a8f7925a069",
+    "unchanged": true,
+    "allowed_target": false
+  },
+  {
+    "path": "dataset/processed/documents.csv",
+    "sha256": "e47605866d92bee88b5c95c8e0aa560858fb1abaa8d1caa309a88e9ceda734a5",
+    "current_sha256": "e47605866d92bee88b5c95c8e0aa560858fb1abaa8d1caa309a88e9ceda734a5",
+    "unchanged": true,
+    "allowed_target": false
+  }
+]

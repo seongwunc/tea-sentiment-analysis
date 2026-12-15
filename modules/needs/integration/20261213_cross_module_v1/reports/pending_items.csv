@@ -1,0 +1,28 @@
+﻿item_id,owner,priority,reason,trial,topic_id,required_action,blocking_scope
+REVIEW_lda_k10_s42_0,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,0,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_1,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,1,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_2,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,2,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_3,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,3,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_4,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,4,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_5,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,5,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_6,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,6,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_7,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,7,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_8,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,8,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_lda_k10_s42_9,D,P1,"Status says signed, but human_decision/reviewer/comment missing",lda_k10_s42,9,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_bertopic_m25_s42_zh_0,D,P1,"Status says signed, but human_decision/reviewer/comment missing",bertopic_m25_s42_zh,0,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_bertopic_m25_s42_zh_1,D,P1,"Status says signed, but human_decision/reviewer/comment missing",bertopic_m25_s42_zh,1,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_bertopic_m25_s42_zh_2,D,P1,"Status says signed, but human_decision/reviewer/comment missing",bertopic_m25_s42_zh,2,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+REVIEW_bertopic_m25_s42_zh_3,D,P1,"Status says signed, but human_decision/reviewer/comment missing",bertopic_m25_s42_zh,3,补充主题决定、审核人及意见；保留原状态但不自动当作实质签核完成,30项完整人工签核
+RENAME_bertopic_m8_s42_zh_0,D,P2,D0032-01明确提到优惠券减少，D0034-01反映价格高；但D0023-01谈分装容量和提醒缺失，D0031-01谈品质变化，D0061-01谈腻味。价格并非50段的共同需求。建议改为“价格优惠、分装设计与口味品质混杂”，拆回既有价格、包装/服务和口味细分；不能把全簇计作价格诉求。,bertopic_m8_s42_zh,0,将人工命名/范围修订另存展示层overlay，审核后再使用，不修改聚类成员或26正式主题,语义说明修订；不是重训需求
+RENAME_bertopic_m8_s42_zh_1,D,P2,D0215-01“像很少量的速溶冲的”、D0165-01“不如喝白开水”只能支持主观寡淡类比；D0271-01、D0487-01、D0500-01主要是泛泛难喝/不喜欢，未明确浓淡。建议改为“泛口味差评（少量寡淡线索）”，不要将24段统一解释成浓度不足或独立需求。,bertopic_m8_s42_zh,1,将人工命名/范围修订另存展示层overlay，审核后再使用，不修改聚类成员或26正式主题,语义说明修订；不是重训需求
+RENAME_bertopic_m8_s42_zh_4,D,P2,当前名称遗漏了明显的风味/跨次一致性方向。D0008-01是少波波的口感，D0018-01期待旧喜茶产品，D0053-01是下架清单；D0241-01、D0265-01反映同款饮品茶奶风味变化。建议改为“旧品/配料期待与风味一致性混杂”，不要仅凭产品名认定统一需求，也不据单次差异认定操作失误。,bertopic_m8_s42_zh,4,将人工命名/范围修订另存展示层overlay，审核后再使用，不修改聚类成员或26正式主题,语义说明修订；不是重训需求
+RENAME_bertopic_m8_s42_zh_8,D,P2,D0160-01、D0363-01支持“少冰仍多冰”；D0092-01要求常温/温热，D0382-补01是冰淇淋未配勺的单例；D0397-01描述冰化分层而非冰量执行。原称“冰温”不够准确，建议改为“冰量执行、冷热选项与饮用工具混杂”。少冰、温度选择、配勺分别留线索，单例不独立建类。,bertopic_m8_s42_zh,8,将人工命名/范围修订另存展示层overlay，审核后再使用，不修改聚类成员或26正式主题,语义说明修订；不是重训需求
+RENAME_bertopic_m8_s42_zh_10,D,P2,D0001-01涉及冰沙变稀和糯米量少；D0029-01直接说芒果果肉酸且少；D0110-01说加两份糯米仍少；D0012-01偏卖相和普通口味，而D0111-01明确希望旧品重新上架。建议改为“果肉/糯米分量、质地及旧品期待混杂”，分别保留各线索；不得归因为单一配方失误。,bertopic_m8_s42_zh,10,将人工命名/范围修订另存展示层overlay，审核后再使用，不修改聚类成员或26正式主题,语义说明修订；不是重训需求
+RENAME_bertopic_m8_s42_zh_11,D,P2,D0144-01说棒打鲜橙太甜，D0184-01说若干饮品配方改动；D0345-01只陈述心爱产品下架，不能直接判定明确回归诉求。D0389-01“洗洁精味”和D0417-01“橘子烂掉”均是主观异味比喻，不代表卫生事实。建议改为“柑橘风味、配方变化及旧品下架混杂”，不作为统一需求。,bertopic_m8_s42_zh,11,将人工命名/范围修订另存展示层overlay，审核后再使用，不修改聚类成员或26正式主题,语义说明修订；不是重训需求
+REVIEW_bertopic_m8_s42_zh_14,D,P1,已展示的5条代表句并无共同的“腹泻/肠胃问题”诉求：D0010-01是无味，D0099-01是冰化仍甜，D0130-01是需摇匀避免首口过甜，D0155-01是五分糖偏淡，D0234-01是泛低价甜水评价。关键词含“腹泻/发麻”不足以支持医学/因果命名。需补看此簇完整8段及上下文后确认边界；目前仅保留混杂线索，不新增正式主题。,bertopic_m8_s42_zh,14,查看完整8段成员及来源上下文后重新决定；不得新增腹泻主题,T14边界确认
+D_NEED_BRAND,D,P2,310需求涉及品牌尚未独立标注；不能继承A主品牌或C观点品牌,,,先制定需求指向品牌标注口径，按原句及上下文确认；未确认保持空数组,按需求指向品牌汇总
+D_EVIDENCE18,D,P2,原18证据表仍明确pending，主题级意见不等于逐句签核,,,如要使用逐句证据结论，补相应签核；不得搬用旧v2签核,正式细分证据说明
+B_OFFICIAL_VERSION,B,P1,两份文档预测19725条分类不同，当前310段有96段受影响,,,确认1500标注来源和复核范围，统一模型/预测CSV/GZIP/评测/日志及hash；说明238条标注正文差异,正式情感背景与机会分析
+A_METADATA_CONTRACT,A,P1,桌面前端未直接使用77060底座，存在固定品牌/日期回退,,,确认后端以documents.csv为唯一文档底座；缺失保持空，不改真实值；区分三种品牌角色,后续正式看板整合
+C_OPINION_PROVENANCE,C,P1,观点行可回连，但算法/人工审核/竞品边聚合分母与评测未确认,,,提供抽取代码/规则、人工审核范围、观点品牌口径、比较句/替代边计算和评测版本,正式竞品结论
+E_EVENT_LINK_SCOPE,E,P2,同线程/同品牌日期候选不能证明摘录涉及活动,,,确认事件匹配规则、活动帖映射和版本，区分4样本内事件/2公开历史案例；提供需要时的完整文档事件映射,活动关联解释

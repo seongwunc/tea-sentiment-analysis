@@ -1,0 +1,289 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-15T13:50:22.689Z",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "four ordered business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "only three visible key metrics; repeated takeaway cards hidden",
+      "status": "PASS"
+    },
+    {
+      "name": "scatter removed from business DOM; historical trend collapsed",
+      "status": "PASS"
+    },
+    {
+      "name": "formal top8 expands to original26 topics",
+      "status": "PASS"
+    },
+    {
+      "name": "theme opens exact formal evidence and modal Escape closes",
+      "status": "PASS"
+    },
+    {
+      "name": "all heat cells independently recomputed in both modes; clicks reach exact brand/theme quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "heat brand headers open full matching-brand formal evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "all400 formal queries search pagination brand select and source tracing work",
+      "status": "PASS"
+    },
+    {
+      "name": "curated directions exact member IDs match frozen assignments confirmed reviews and verbatim source text",
+      "status": "PASS"
+    },
+    {
+      "name": "current-scope reviewed groups remain accessible; mixed directions keep interpretation boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "three product directions40/61/199 and brand-specific counts verified; evidence and fulltext expand",
+      "status": "PASS"
+    },
+    {
+      "name": "historical monthly SVG matches baseline; each brand monthly value recomputed by unique doc",
+      "status": "PASS"
+    },
+    {
+      "name": "real top mainbrand competitor date category controls update only supplemental evidence with independent source membership",
+      "status": "PASS"
+    },
+    {
+      "name": "complete310 excerpts302 docs separate from formal400; all9 explicit directions and all16 full groups queryable",
+      "status": "PASS"
+    },
+    {
+      "name": "reader visible in parent browser viewport; close button Escape and actual backdrop click work",
+      "status": "PASS"
+    },
+    {
+      "name": "1920 and1440 responsive no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "no console exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "no noncancelled network failure",
+      "status": "PASS"
+    }
+  ],
+  "titles": [
+    "消费者最关注什么？",
+    "不同品牌的需求有什么区别？",
+    "消费者具体希望改善什么？",
+    "品牌下一步可以验证什么？"
+  ],
+  "observedClues": [
+    {
+      "key": "sweet-after-adjustment",
+      "quotes": [
+        {
+          "id": "D0014-01",
+          "text": "[种草R]葡萄巴斯克：跟着其他两款一起吃，就显得有点太甜了"
+        },
+        {
+          "id": "D0266-01",
+          "text": "但是仍然甜的齁嗓子"
+        }
+      ],
+      "count": "命中 2 段原句、2 个来源文档；每页 2 段。清理后补充证据保留原26类归属，受系统顶部筛选约束。"
+    },
+    {
+      "key": "old-products",
+      "quotes": [
+        {
+          "id": "D0308-01",
+          "text": "宝贝你看看标签上日期 7月初的 已经下架了哈哈 一起静待回归吧[扯脸H]"
+        },
+        {
+          "id": "D0333-01",
+          "text": "晴山栖谷到底什么时候回归[哭惹R]"
+        }
+      ],
+      "count": "命中 3 段原句、3 个来源文档；每页 2 段。清理后补充证据保留原26类归属，受系统顶部筛选约束。"
+    },
+    {
+      "key": "texture",
+      "quotes": [
+        {
+          "id": "D0262-01",
+          "text": "喝一口，塑料红提味，涩，油脂感，糊嘴"
+        }
+      ],
+      "count": "命中 1 段原句、1 个来源文档；每页 2 段。清理后补充证据保留原26类归属，受系统顶部筛选约束。"
+    },
+    {
+      "key": "odor",
+      "quotes": [
+        {
+          "id": "D0258-01",
+          "text": "听说评价很极端，觉得好喝的人说特别好喝，不好喝的人说特别难喝，于是特地尝尝，想知道自己是哪派，结果是，说不上难喝也还行，但是味道有点奇怪，重点来了，喝完嘴里哈气特别恶心，口气是衣服呕搜了一般的酸臭味，我避雷了，第一次即是最后一次喝#霸王茶姬青青糯山[话题]#"
+        }
+      ],
+      "count": "命中 1 段原句、1 个来源文档；每页 2 段。清理后补充证据保留原26类归属，受系统顶部筛选约束。"
+    },
+    {
+      "key": "value",
+      "quotes": [
+        {
+          "id": "D0032-01",
+          "text": "喜茶最近感觉券都很少了，之前好多团购直播啥的，现在有也就是打九折，便宜一两块，感觉销售策略重心转移到别处了，是主要搞联名了吗"
+        }
+      ],
+      "count": "命中 1 段原句、1 个来源文档；每页 2 段。清理后补充证据保留原26类归属，受系统顶部筛选约束。"
+    },
+    {
+      "key": "evening",
+      "quotes": [
+        {
+          "id": "D0485-01",
+          "text": "只因昨晚九点多，极其难得一次想喝奶茶，破天荒点了杯一点点的波霸奶绿加茶冻，现在凌晨四点半还没睡着，压根没睡意，又熬穿了，眼光光等天光[捂脸R]催眠都不好使了"
+        },
+        {
+          "id": "N0043",
+          "text": "下午四点喝 心慌手抖失眠到凌晨两点后 我就再也不敢喝了[捂脸R]"
+        }
+      ],
+      "count": "命中 2 段原句、2 个来源文档；每页 2 段。清理后补充证据保留原26类归属，受系统顶部筛选约束。"
+    }
+  ],
+  "filterResults": [
+    {
+      "label": "initial",
+      "params": {
+        "mainBrand": "喜茶",
+        "competitors": [
+          "一点点",
+          "霸王茶姬"
+        ],
+        "dateRange": [
+          "2026-05-26",
+          "2026-11-22"
+        ],
+        "categories": [],
+        "validOnly": true,
+        "docType": "全部"
+      },
+      "excerpts": 139,
+      "docs": 135
+    },
+    {
+      "label": "global main brand",
+      "params": {
+        "mainBrand": "蜜雪冰城",
+        "competitors": [
+          "喜茶",
+          "霸王茶姬"
+        ],
+        "dateRange": [
+          "2026-05-26",
+          "2026-11-22"
+        ],
+        "categories": [],
+        "validOnly": true,
+        "docType": "全部"
+      },
+      "excerpts": 148,
+      "docs": 143
+    },
+    {
+      "label": "global competitor",
+      "params": {
+        "mainBrand": "蜜雪冰城",
+        "competitors": [
+          "霸王茶姬"
+        ],
+        "dateRange": [
+          "2026-05-26",
+          "2026-11-22"
+        ],
+        "categories": [],
+        "validOnly": true,
+        "docType": "全部"
+      },
+      "excerpts": 112,
+      "docs": 108
+    },
+    {
+      "label": "global date",
+      "params": {
+        "mainBrand": "蜜雪冰城",
+        "competitors": [
+          "霸王茶姬"
+        ],
+        "dateRange": [
+          "2026-10-01",
+          "2026-11-22"
+        ],
+        "categories": [],
+        "validOnly": true,
+        "docType": "全部"
+      },
+      "excerpts": 57,
+      "docs": 54
+    },
+    {
+      "label": "global category",
+      "params": {
+        "mainBrand": "蜜雪冰城",
+        "competitors": [
+          "霸王茶姬"
+        ],
+        "dateRange": [
+          "2026-10-01",
+          "2026-11-22"
+        ],
+        "categories": [
+          "奶茶"
+        ],
+        "validOnly": true,
+        "docType": "全部"
+      },
+      "excerpts": 40,
+      "docs": 37
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "20616.761",
+      "timestamp": 400372.474619,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "20616.762",
+      "timestamp": 400372.474694,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "20616.760",
+      "timestamp": 400372.474714,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "7196AF71C21836CF34097FBFEC6A8A07",
+      "timestamp": 400377.003881,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scope": "synthetic tiny BERT CPU FP32; validates resume control flow, tail normalization, sample order and dropout RNG; actual FP16 checkpoints verified separately",
+  "samples": 25,
+  "tail_group_size": 9,
+  "all_losses_and_weights_bitwise_equal": true,
+  "samples_exactly_once": true
+}

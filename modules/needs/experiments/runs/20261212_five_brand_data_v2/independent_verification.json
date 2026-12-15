@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_fields_and_labels_verified": 866,
+  "usable_pairs_independently_checked": 323610,
+  "train": 601,
+  "dev": 204,
+  "excluded": 61,
+  "test_group_overlap": 0,
+  "test_target_text_or_labels_opened": false,
+  "original_artifact_manifest_valid": true
+}

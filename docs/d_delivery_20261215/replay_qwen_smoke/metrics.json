@@ -1,0 +1,46 @@
+{
+  "n": 1,
+  "positive_class": "1=has_need",
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "macro_f1": 0.0,
+  "accuracy": 0.0,
+  "per_class": {
+    "0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "row": "gold",
+    "column": "prediction",
+    "matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "TN": 0,
+    "FP": 1,
+    "FN": 0,
+    "TP": 0
+  },
+  "zero_division_policy": 0
+}

@@ -1,0 +1,10 @@
+{
+  "completed_at": "2026-12-13T00:35:33.203701",
+  "rows": 204,
+  "prompt_versions": 1,
+  "generation_attempts_per_row": 1,
+  "paid_api_calls": 0,
+  "candidate501_used": false,
+  "reviewed_bawang465_in_frozen_splits": true,
+  "independent_test_used": false
+}

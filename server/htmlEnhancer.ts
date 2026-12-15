@@ -1,3 +1,5 @@
+import { NEEDS_CHARTS_CSS, NEEDS_CHARTS_JS } from './needsChartsView.js';
+import { NEEDS_BUSINESS_CSS, NEEDS_BUSINESS_JS } from './needsBusinessView.js';
 import { DataStore, readTextFile } from './dataStore.js';
 
 function escHtml(s: string): string {
@@ -90,7 +92,9 @@ export function getEnhancedVoiceHtml(): string {
 export function getNeedsReportHtml(): string {
   const raw = readTextFile('modules/needs/output/assets/需求洞察报告.html') || '<p>需求洞察报告文件未找到。</p>';
   if (raw.includes('data-needs-enhance="1"')) return raw;
-  const payload = `<style data-needs-enhance="1">${HARMONIZE_IFRAME_CSS}</style><script>document.documentElement.setAttribute('data-theme','light');</script>`;
+  const payload = `<style data-needs-enhance="1">${HARMONIZE_IFRAME_CSS}
+${NEEDS_BUSINESS_CSS}
+${NEEDS_CHARTS_CSS}</style><script>document.documentElement.setAttribute('data-theme','light');</script><script>${NEEDS_BUSINESS_JS}</script><script>${NEEDS_CHARTS_JS}</script>`;
   return raw.includes('</body>') ? raw.replace('</body>', payload + '</body>') : raw + payload;
 }
 

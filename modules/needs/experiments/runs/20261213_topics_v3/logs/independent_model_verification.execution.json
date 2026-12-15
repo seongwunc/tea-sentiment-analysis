@@ -1,0 +1,11 @@
+{
+  "command": [
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\.venv-topics\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\Users\\wongc\\Downloads\\tea-sentiment-analysis-main\\modules\\needs\\experiments\\verify_topics_v3_models.py"
+  ],
+  "returncode": 0,
+  "start": "2026-12-13T02:15:10.857862",
+  "end": "2026-12-13T02:15:32.988592"
+}

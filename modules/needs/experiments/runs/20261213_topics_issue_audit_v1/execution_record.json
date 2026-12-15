@@ -1,0 +1,29 @@
+{
+  "commands_completed": [
+    {
+      "command": ".venv-topics/Scripts/python.exe -X utf8 modules/needs/experiments/audit_topic_source_issues.py init",
+      "exit_code": 0,
+      "evidence": [
+        "init_verification.json",
+        "classification_membership_check.json",
+        "counterfactual_corpus_statistics.json"
+      ]
+    },
+    {
+      "command": ".venv-topics/Scripts/python.exe -X utf8 modules/needs/experiments/audit_topic_source_issues.py embedding",
+      "exit_code": 0,
+      "evidence": [
+        "N0091_embedding_diagnostic.json",
+        "N0091_old_and_repaired_diagnostic_embeddings.npy"
+      ]
+    }
+  ],
+  "record_time": "2026-12-13T01:55:51.744536",
+  "topic_fit_calls": 0,
+  "classifier_fit_calls": 0,
+  "diagnostic_count_vectorizer_fit_only": true,
+  "sentence_encoder_forward_texts": 2,
+  "LDA_transform_only_rows": 2,
+  "paid_api_calls": 0,
+  "test_content_read": false
+}
