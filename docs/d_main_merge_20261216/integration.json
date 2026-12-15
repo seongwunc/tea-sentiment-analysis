@@ -1,0 +1,53 @@
+{
+  "heightSamples": [
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    },
+    {
+      "height": 4590,
+      "contentHeight": 4590
+    }
+  ],
+  "moduleResponses": [
+    {
+      "endpoint": "/api/modules/voice/html",
+      "status": 200,
+      "bytes": 66943
+    },
+    {
+      "endpoint": "/api/modules/marketing/html",
+      "status": 200,
+      "bytes": 183199
+    }
+  ],
+  "competitorReport": {
+    "status": 200,
+    "bytes": 21627568,
+    "sha256": "9e27c494922651af73f4cfc7aa8eb8a26e2285cd52c8f99f99d0c43c8e23ff89"
+  }
+}

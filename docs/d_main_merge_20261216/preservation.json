@@ -1,0 +1,80 @@
+[
+  {
+    "path": "src/App.tsx",
+    "git_blob_before": "9a96cd26a6b26fbfdfacefc0b13d7f67b0e4420e",
+    "git_blob_after": "9a96cd26a6b26fbfdfacefc0b13d7f67b0e4420e",
+    "unchanged": true
+  },
+  {
+    "path": "src/components/NeedsBusinessPage.tsx",
+    "git_blob_before": "0dc0bbed8e22415c812bae5db13258d8d5daa8b8",
+    "git_blob_after": "0dc0bbed8e22415c812bae5db13258d8d5daa8b8",
+    "unchanged": true
+  },
+  {
+    "path": "server/needsBusinessView.ts",
+    "git_blob_before": "f6081c3d8dbb4ea2100116beafb0c1c48822054d",
+    "git_blob_after": "f6081c3d8dbb4ea2100116beafb0c1c48822054d",
+    "unchanged": true
+  },
+  {
+    "path": "server/needsChartsView.ts",
+    "git_blob_before": "f663cadde7684b4a542bece9e3333626ca21706a",
+    "git_blob_after": "f663cadde7684b4a542bece9e3333626ca21706a",
+    "unchanged": true
+  },
+  {
+    "path": "server/needsEvidence.ts",
+    "git_blob_before": "d95476d75db431a7f0ebde9e3c1abaf1c4c23802",
+    "git_blob_after": "d95476d75db431a7f0ebde9e3c1abaf1c4c23802",
+    "unchanged": true
+  },
+  {
+    "path": "server/needsProductClues.ts",
+    "git_blob_before": "7cb4204d6dee6adcf4c256354ae232e901d69178",
+    "git_blob_after": "7cb4204d6dee6adcf4c256354ae232e901d69178",
+    "unchanged": true
+  },
+  {
+    "path": "server/htmlEnhancer.ts",
+    "git_blob_before": "103acaeaa32cad7f89873fd8a43142fdc58abe6f",
+    "git_blob_after": "103acaeaa32cad7f89873fd8a43142fdc58abe6f",
+    "unchanged": true
+  },
+  {
+    "path": "dataset/processed/documents.csv",
+    "git_blob_before": "a5c28eebf28c76647e1ba757d5f9b80b3fec0bc3",
+    "git_blob_after": "a5c28eebf28c76647e1ba757d5f9b80b3fec0bc3",
+    "unchanged": true
+  },
+  {
+    "path": "modules/needs/output/assets/需求洞察报告.html",
+    "git_blob_before": "4892393ab949c7d6f15b6b68fd1526678b18eaec",
+    "git_blob_after": "4892393ab949c7d6f15b6b68fd1526678b18eaec",
+    "unchanged": true
+  },
+  {
+    "path": "src/components/AutoIframe.tsx",
+    "git_blob_main": "54f566f73dce4cf42af6fe971163254e3b5af5e4",
+    "git_blob_after": "54f566f73dce4cf42af6fe971163254e3b5af5e4",
+    "matches_upstream": true
+  },
+  {
+    "path": "src/components/CompetitorTab.tsx",
+    "git_blob_main": "f9c25f1810acf681df47d75a2c837e26600d3d6d",
+    "git_blob_after": "f9c25f1810acf681df47d75a2c837e26600d3d6d",
+    "matches_upstream": true
+  },
+  {
+    "path": "modules/competitor/output/assets/competitor_report.html",
+    "git_blob_main": "d4fcc66d380181a802d1449e53efe587e3f7d843",
+    "git_blob_after": "d4fcc66d380181a802d1449e53efe587e3f7d843",
+    "matches_upstream": true
+  },
+  {
+    "path": "modules/competitor/output/model_evaluation.json",
+    "git_blob_main": "19167a4a9256bf4b21654fb396b6ab2696586fde",
+    "git_blob_after": "19167a4a9256bf4b21654fb396b6ab2696586fde",
+    "matches_upstream": true
+  }
+]

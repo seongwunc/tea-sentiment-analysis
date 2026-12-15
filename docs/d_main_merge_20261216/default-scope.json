@@ -1,0 +1,18 @@
+{
+  "filters": {
+    "mainBrand": "喜茶",
+    "competitors": [
+      "一点点",
+      "霸王茶姬"
+    ],
+    "dateRange": [
+      "2026-05-26",
+      "2026-11-22"
+    ],
+    "categories": [],
+    "validOnly": true,
+    "docType": "全部"
+  },
+  "excerpts": 139,
+  "docs": 135
+}

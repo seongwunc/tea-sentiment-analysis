@@ -179,3 +179,11 @@
 - git fetch确认origin/main已更新到12e09b0（其他组员AutoIframe/竞品模块更新）；未将这些更新自动合入当前已验收页面。后续PR需复核与最新main的整合。
 - 提交前npm run lint与build通过，Chrome23项D业务验收再次通过。修正验收脚本异步加载等待条件；浏览器请求favicon.ico的404单独记录为非业务警告，不宣称整站零404，不修改全局页面。
 - 本次交付包括D专用展示/只读接口、D页面桥接、局部入口接线、各轮核查报告/截图/验证脚本。排除.local、.local-test、虚拟环境、模型权重和构建缓存。
+
+
+## 70. 2026-12-16 同步最新main到D交付分支
+
+- 用户授权实际执行pull/合入main更新；目标是先将main同步到integration/d-needs-20261215后push，不直接推main。合并前e0139d9、上游main12e09b0，备份分支backup/d-needs-before-main-20261216。
+- git merge --no-commit --no-ff origin/main成功，无文本冲突。完整保留上游竞品报告/模型复评/入口和AutoIframe反馈循环修复；server.ts自动合并同时保留D只读接口。
+- lint/build通过。独立3031生产实例，scripts/verify-d-main-integration.mjs真实Chrome26项通过，复用D23项并增加iframe8秒高度稳定、C入口及原样HTML返回、B/E报告接口。D非目标DOM保持；D关键文件匹配合并前、上游C及AutoIframe匹配main的Git blob。
+- 新报告/截图/保护结果：docs/d_main_merge_20261216/。未重训、未改冻结数据或人工签核，未读取独立测试明细；后续通过PR合入main。
