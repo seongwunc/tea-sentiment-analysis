@@ -1,0 +1,20 @@
+--- before/needsBusinessView.ts
++++ after/needsBusinessView.ts
+@@ -87,7 +87,7 @@
+     byId('evidenceCount').textContent='命中 '+list.length+' 段原句、'+uniqueDocs(list)+' 个来源文档；每页 '+pageSize+' 段。'+(byId('evidenceSource').value==='historical'?'历史摘录保留原标签。':'清理后补充证据保留原26类归属，受系统顶部筛选约束。');
+     byId('evidence').innerHTML=list.slice((page-1)*pageSize,page*pageSize).map(r=>{
+       const full=productRows?.find(x=>x.doc===r.doc)||supplementalDocs.get(r.doc);
+-      return '<article class="quote" data-evidence-id="'+esc(r.id)+'"><p>“'+esc(r.sentence)+'”</p><small>'+esc(r.brand)+' · '+esc(r.topic)+' / '+esc(r.type)+' · '+esc(r.month||'日期缺失')+'<br>原句 '+esc(r.id)+' · 来源 '+esc(r.doc)+'</small><details><summary>来源追溯</summary><p>'+esc(full?.source_text||full?.doc_text||'当前清理后补充范围未收录此来源全文；请依据上述文档ID在A模块权威底座追溯，未用其他文本补填。')+'</p><p class="business-muted">品牌为来源文档主品牌，不自动代表观点品牌或需求涉及品牌。</p></details></article>';
++      return '<article class="quote" data-evidence-id="'+esc(r.id)+'"><p>“'+esc(r.sentence)+'”</p><small>'+esc(r.brand)+' · '+esc(r.topic)+' / '+esc(r.type)+' · '+esc(r.month||'日期缺失')+'<br>原句 '+esc(r.id)+' · 来源 '+esc(r.doc)+'</small><details><summary>来源追溯</summary><p>'+esc(full?.source_text||full?.doc_text||'当前清理后补充范围未收录此来源全文；请依据上述文档ID在统一来源数据中追溯，未用其他文本补填。')+'</p><p class="business-muted">品牌为来源文档主品牌，不自动代表观点品牌或需求涉及品牌。</p></details></article>';
+     }).join('')||'<p>没有匹配的消费者原句，请调整主题或搜索条件。</p>';
+     byId('evidencePage').textContent='第 '+page+' / '+totalPages+' 页';byId('prevEvidence').disabled=page===1;byId('nextEvidence').disabled=page===totalPages;
+   }
+@@ -123,7 +123,7 @@
+   }
+   renderIdeas=function(){
+     if(productBrand!==selected){productBrand=selected;productStates.clear();}
+-    productScope.textContent='历史样本范围：400段需求摘录、391篇来源文档；正式主题仍为原26类。当前报告内品牌：'+selected+'（按A模块文档主品牌）。本板块不受顶部品牌、日期、品类等条件筛选；相关来源文档数按同方向doc_id去重，不是消费者、投诉或明确诉求人数。不同方向可重叠；未混入清理后补充语料。';
++    productScope.textContent='历史样本范围：400段需求摘录、391篇来源文档；正式主题仍为原26类。当前报告内品牌：'+selected+'（按来源文档主品牌）。本板块不受顶部品牌、日期、品类等条件筛选；相关来源文档数按同方向doc_id去重，不是消费者、投诉或明确诉求人数。不同方向可重叠；未混入清理后补充语料。';
+     if(productError){byId('ideas').innerHTML='<p class="business-error">'+esc(productError)+'</p><button type="button" class="business-link" id="retryProductClues">重试加载</button>';byId('retryProductClues').onclick=loadProductClues;return;}
+     byId('ideas').innerHTML=productPlans.map((p,index)=>{
+       const members=productMatches(p.topic),count=productRows?uniqueDocs(members):null;

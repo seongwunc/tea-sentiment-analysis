@@ -1,0 +1,3313 @@
+[
+  {
+    "id": "D0001-01",
+    "doc": "n_6a2f9def0000000021020dee",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0003-01",
+    "doc": "n_6afe19da000000002b01c54b",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "request",
+      "label": "明确诉求措辞线索",
+      "matched": "等你回归"
+    }
+  },
+  {
+    "id": "D0005-01",
+    "doc": "n_693130f3000000000d0367e9",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "request",
+      "label": "明确诉求措辞线索",
+      "matched": "回归一下"
+    }
+  },
+  {
+    "id": "D0010-01",
+    "doc": "n_6afbe766000000002b02abea",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0012-01",
+    "doc": "n_6af6b510000000002b02a479",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0013-01",
+    "doc": "n_6af40b2a000000002b01f489",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0014-01",
+    "doc": "n_6a591614000000001b01ca0c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0016-01",
+    "doc": "n_6ad32c7e000000001b02c239",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0018-01",
+    "doc": "n_69342d4a000000001e00f65d",
+    "topic": "回归旧品",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "request",
+      "label": "明确诉求措辞线索",
+      "matched": "想喝以前"
+    }
+  },
+  {
+    "id": "D0031-01",
+    "doc": "c_6aeee438000000000200fc99",
+    "topic": "回归旧品",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0041-01",
+    "doc": "c_6a96dbd8000000001500bf74",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0051-01",
+    "doc": "c_6a99e14b0000000014000c05",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0053-01",
+    "doc": "c_6a73068b000000002b00112b",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0055-01",
+    "doc": "c_6aed2796000000000a023002",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0056-01",
+    "doc": "c_6af83758000000002d010d27",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0061-01",
+    "doc": "c_6acb5ac6000000001200838e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0066-01",
+    "doc": "c_6a970ff7000000000f02fcbd",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0068-01",
+    "doc": "c_6a437e170000000015013c74",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0069-01",
+    "doc": "c_6b002ccc000000003100533b",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0072-01",
+    "doc": "c_69d26d180000000015009b4f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0073-01",
+    "doc": "c_6ae01b86000000000f032fcc",
+    "topic": "口味改进",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0076-01",
+    "doc": "c_69a2ab450000000009035924",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0077-01",
+    "doc": "c_69d65b59000000000c03145b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0078-01",
+    "doc": "c_68f625090000000038009491",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0079-01",
+    "doc": "c_6940ce9c0000000038032dae",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "request",
+      "label": "明确诉求措辞线索",
+      "matched": "回归我可以"
+    }
+  },
+  {
+    "id": "D0081-01",
+    "doc": "c_6a257b8e000000002702e0ff",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0086-01",
+    "doc": "c_6af92b4c000000002d016ea4",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0096-01",
+    "doc": "c_69cd0f0c000000000f029756",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0102-01",
+    "doc": "c_6a83ac29000000002b02ba61",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0103-01",
+    "doc": "c_6955721300000000160228b7",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0111-01",
+    "doc": "c_6933045b00000000160238e4",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "request",
+      "label": "明确诉求措辞线索",
+      "matched": "快点上架"
+    }
+  },
+  {
+    "id": "D0116-01",
+    "doc": "c_6ae11acd0000000035029c34",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0117-01",
+    "doc": "c_6ae5801f000000000b01597e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0119-01",
+    "doc": "c_69acf48b00000000030105b4",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0122-01",
+    "doc": "n_69c7c528000000001a032370",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "request",
+      "label": "明确诉求措辞线索",
+      "matched": "会再出抹茶味甜筒嘛"
+    }
+  },
+  {
+    "id": "D0123-01",
+    "doc": "n_67e97b33000000001c0348fc",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0125-01",
+    "doc": "n_6a95280800000000250188c3",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0127-01",
+    "doc": "n_6a5e3a48000000001d00e29b",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0128-01",
+    "doc": "n_6ae81cbe000000001200ddc4",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0130-01",
+    "doc": "n_6a7f31760000000028031056",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0134-01",
+    "doc": "n_6a59e69f000000001302439c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0135-01",
+    "doc": "n_6a9d3336000000000b03581e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0139-01",
+    "doc": "n_6af94e1d000000002c00c2d1",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0141-01",
+    "doc": "n_69e47b9a0000000020038c05",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0142-01",
+    "doc": "n_6aa89b8b000000002900c9f7",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0143-01",
+    "doc": "n_6ab39757000000001303d48d",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0144-01",
+    "doc": "n_6afe9543000000002b01b739",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0146-01",
+    "doc": "n_6a507a8b000000002200bf05",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0148-01",
+    "doc": "n_694e905e000000001e00c80b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0149-01",
+    "doc": "n_6afefc0e000000002203b226",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0150-01",
+    "doc": "n_6a53b0e7000000001102e5c2",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0151-01",
+    "doc": "c_6afc1a570000000031026762",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0152-01",
+    "doc": "c_6abab50c000000001103881c",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0153-01",
+    "doc": "c_6acec2290000000008032392",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0156-01",
+    "doc": "c_6a86e419000000000200ec56",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0157-01",
+    "doc": "c_67eab3dd000000001f029513",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0159-01",
+    "doc": "c_6ac45f97000000000801fffc",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0161-01",
+    "doc": "c_6ac8e6ab000000000d024fdf",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0163-01",
+    "doc": "c_6a9d7ea8000000000f02f138",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0164-01",
+    "doc": "c_694e0a36000000001803b630",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0165-01",
+    "doc": "c_6a522d2f000000000b03a758",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0166-01",
+    "doc": "c_6ab3f831000000000b00c023",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0170-01",
+    "doc": "c_693105eb000000001602205d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0173-01",
+    "doc": "c_6ab4f111000000001200a3ff",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0175-01",
+    "doc": "c_6af8710c000000002d01b2b0",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0176-01",
+    "doc": "c_69737ce6000000000f024973",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0178-01",
+    "doc": "c_6a201e600000000027022903",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0180-01",
+    "doc": "c_6aadac92000000000f032a1b",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0184-01",
+    "doc": "c_69c684300000000011019b9e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0185-01",
+    "doc": "c_6a8c63880000000015023e45",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0191-01",
+    "doc": "c_6a180b14000000002902ed99",
+    "topic": "口味改进",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0194-01",
+    "doc": "c_6a7da54d000000002b02a035",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0195-01",
+    "doc": "c_6ab135ab000000000b01b66d",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0201-01",
+    "doc": "c_6a8a9eed000000000f02c65d",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0205-01",
+    "doc": "c_6a59cdac0000000005015be6",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0208-01",
+    "doc": "c_6a1bc892000000002100c994",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0209-01",
+    "doc": "c_6a5f6c53000000002b000579",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0210-01",
+    "doc": "c_6a572872000000002902d266",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0213-01",
+    "doc": "c_6aeaf7170000000013009e6f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0215-01",
+    "doc": "c_6ace32de0000000008011511",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0218-01",
+    "doc": "c_6ad21d44000000001103bacf",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0224-01",
+    "doc": "c_69d712800000000018023179",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0229-01",
+    "doc": "c_6ae5b7ca000000001300f6e5",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0232-01",
+    "doc": "c_6aedb8cd000000000b01cbaa",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0234-01",
+    "doc": "c_6ad4ba28000000001103c4e1",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0235-01",
+    "doc": "c_69a65ebb000000000600c054",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0237-01",
+    "doc": "c_69686c22000000000b034484",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0239-01",
+    "doc": "c_6ae24d9f000000001303cc31",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0245-01",
+    "doc": "n_6a2a6b300000000022014554",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0258-01",
+    "doc": "n_6a51c309000000002103ecdf",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0259-01",
+    "doc": "n_6aeb4a7c000000000e027f47",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0260-01",
+    "doc": "n_6a7ed1bb0000000032030e08",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0262-01",
+    "doc": "n_6aed9e5e000000000b03331d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0263-01",
+    "doc": "n_6aed5afd000000002b039cd7",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0264-01",
+    "doc": "n_6aa66ac2000000002802eae3",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0265-01",
+    "doc": "n_6a4b39f00000000017029b7d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0266-01",
+    "doc": "n_6afc36a7000000002b033730",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0267-01",
+    "doc": "n_6a5695af00000000070226e5",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0271-01",
+    "doc": "c_6af2b91200000000130164ca",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0274-01",
+    "doc": "c_6aed274f000000000100a972",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0276-01",
+    "doc": "c_6ad46bb4000000000502a55f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0281-01",
+    "doc": "c_6adc9e12000000000f02f357",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0283-01",
+    "doc": "c_6af58e48000000000b01f359",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0290-01",
+    "doc": "c_6af85675000000002d014999",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0292-01",
+    "doc": "c_6abdf467000000001103b35f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0303-01",
+    "doc": "c_6aeea8b6000000001400291f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0308-01",
+    "doc": "c_6a8ec55b00000000010094a3",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0314-01",
+    "doc": "c_6a23c50f000000002803a0de",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0315-01",
+    "doc": "c_6a7c24950000000029018d11",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0319-01",
+    "doc": "c_6afd6e8f0000000031018f19",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0320-01",
+    "doc": "c_6aa3e4ce000000000a01f400",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0322-01",
+    "doc": "c_6afba18a0000000031023890",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0323-01",
+    "doc": "c_6aad004a000000001503f32d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0331-01",
+    "doc": "c_6a251055000000002803e436",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0332-01",
+    "doc": "c_6aeca2e1000000000f03159c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0333-01",
+    "doc": "c_6af4a036000000000a023f75",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0335-01",
+    "doc": "c_6af1a9f1000000000a020bec",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0342-01",
+    "doc": "c_6af18033000000000a01e20f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0343-01",
+    "doc": "c_6af2b56f000000000b016ea6",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0345-01",
+    "doc": "c_6acc83c5000000000d024734",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0351-01",
+    "doc": "c_6aab9c27000000000b0079ab",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0352-01",
+    "doc": "c_6af2ba99000000000b01bee7",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0354-01",
+    "doc": "c_6ace79fe0000000007011fe2",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0355-01",
+    "doc": "c_6af29dde000000001301723d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0360-01",
+    "doc": "c_6ad1de8800000000070348a9",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0364-01",
+    "doc": "n_6a92c2d0000000001f004210",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0366-01",
+    "doc": "n_6a858b3e0000000032022b91",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0369-01",
+    "doc": "n_6ae2a6d1000000003303cb98",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0374-01",
+    "doc": "n_6888dac000000000250154ca",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0378-01",
+    "doc": "n_6a4dcd77000000001503f37d",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0382-01",
+    "doc": "n_6a5870bc000000000f011ae9",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0383-01",
+    "doc": "n_678cb8ab00000000190318ef",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0385-01",
+    "doc": "n_6a6c37a40000000033011f8f",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0388-01",
+    "doc": "n_6973014e000000001a02d498",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0389-01",
+    "doc": "n_6a71c20f000000002500032d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0391-01",
+    "doc": "c_6ae2bf9a0000000012027764",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0396-01",
+    "doc": "c_68956dc7000000002b02f216",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0397-01",
+    "doc": "c_6af5651b000000000b01771c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0398-01",
+    "doc": "c_6a42929d000000001403aaa9",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0402-01",
+    "doc": "c_69526d70000000001600cdab",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0403-01",
+    "doc": "c_6af56ece000000001d0096e9",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0406-01",
+    "doc": "c_6af81ddc000000003101fd75",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0409-01",
+    "doc": "c_6aca31cb00000000030324e8",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0413-01",
+    "doc": "c_6ae759e70000000012038d4a",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0416-01",
+    "doc": "c_6acdf2340000000003031acb",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0417-01",
+    "doc": "c_6a93ddd4000000000b010b72",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0420-01",
+    "doc": "c_6a8edd36000000000202bb2f",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0421-01",
+    "doc": "c_6acf6b4e000000000801eebe",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0425-01",
+    "doc": "c_6a53ce31000000002b02b258",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0427-01",
+    "doc": "c_6ac495e3000000000b000ead",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0429-01",
+    "doc": "c_6ab49fa1000000001103c211",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0430-01",
+    "doc": "c_69d48a74000000000c031911",
+    "topic": "口味改进",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0431-01",
+    "doc": "c_69f511bd00000000290262ff",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0432-01",
+    "doc": "c_6a489292000000002903581a",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0436-01",
+    "doc": "c_6a083bae0000000029034140",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0437-01",
+    "doc": "c_6a674b1d000000002a02f9e2",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0441-01",
+    "doc": "c_6ad463b300000000060104dc",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0450-01",
+    "doc": "c_69dda6110000000035012576",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0451-01",
+    "doc": "c_6ae403c1000000001300c4c5",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0452-01",
+    "doc": "c_6aaac83d000000000202bf47",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0455-01",
+    "doc": "c_6a6e0b8f0000000015000975",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0457-01",
+    "doc": "c_695dfe140000000006018aa8",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0462-01",
+    "doc": "c_6a4785ae000000002b027c67",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0463-01",
+    "doc": "c_69dca4d00000000035010064",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0466-01",
+    "doc": "c_6ad4c4480000000011036ac0",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0468-01",
+    "doc": "c_6af85bef000000002f031a8c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0476-01",
+    "doc": "c_6accc10f000000000b034e38",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0480-01",
+    "doc": "c_6a49d8ba000000001403ae43",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0481-01",
+    "doc": "n_69cb7767000000001a02e53a",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0484-01",
+    "doc": "n_69c64eeb0000000023015f39",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0487-01",
+    "doc": "n_6a3fe15b000000000f01d079",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0491-01",
+    "doc": "n_6af41140000000002a01efe0",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0495-01",
+    "doc": "n_6a8050ef0000000022016956",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0496-01",
+    "doc": "n_6adf2af4000000001802a02d",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0500-01",
+    "doc": "n_688f2ad6000000002303bfd3",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0501-01",
+    "doc": "n_6a8aab2a000000002802797b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0502-01",
+    "doc": "n_6a9c1e72000000000b0004f3",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0504-01",
+    "doc": "n_6953657100000000210316a4",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0505-01",
+    "doc": "n_6a6011a2000000000301ddd2",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0511-01",
+    "doc": "c_69f9b8a5000000002701e48f",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0512-01",
+    "doc": "c_6a841ae5000000002a033d7b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0515-01",
+    "doc": "c_6ab8c7e3000000000303173c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0516-01",
+    "doc": "c_693416c9000000001d02408b",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0519-01",
+    "doc": "c_6a48db4100000000090140ed",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0520-01",
+    "doc": "c_6ae6e2fc000000001300482a",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0521-01",
+    "doc": "c_6981b935000000000f025c23",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0528-01",
+    "doc": "c_68edc6a2000000003902a79f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0531-01",
+    "doc": "c_6a5e5c9f00000000140381f5",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0532-01",
+    "doc": "c_690892f0000000003902823a",
+    "topic": "减少甜度",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "request",
+      "label": "明确甜度偏好或诉求措辞线索",
+      "matched": "有没有不甜的"
+    }
+  },
+  {
+    "id": "D0534-01",
+    "doc": "c_6a982eb20000000015001f11",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0535-01",
+    "doc": "c_6ae353f70000000013004759",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0538-01",
+    "doc": "c_6af2928d000000000b01ffdd",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0539-01",
+    "doc": "c_69ec4d38000000002900dc71",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0542-01",
+    "doc": "c_6a103ff3000000002901b1e4",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0543-01",
+    "doc": "c_6982e6cf000000000f01d89f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0544-01",
+    "doc": "c_69ac1b80000000001400b404",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0549-01",
+    "doc": "c_6ae0559300000000120363d9",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0551-01",
+    "doc": "c_69c72733000000000103d043",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0553-01",
+    "doc": "c_6afd5694000000002d031b08",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0555-01",
+    "doc": "c_6aefe97d000000000f033ae5",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0556-01",
+    "doc": "c_6abf7579000000000b000926",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0557-01",
+    "doc": "c_6a7024320000000009017a49",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0558-01",
+    "doc": "c_695a3f11000000001502de65",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0562-01",
+    "doc": "c_6aa25307000000000a02707e",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0563-01",
+    "doc": "c_6a9ba6ed0000000015009ee7",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0565-01",
+    "doc": "c_69ee0c8e0000000028009156",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0566-01",
+    "doc": "c_6a9fba8e000000000a01f711",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0567-01",
+    "doc": "c_69770bf2000000000800c38b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0569-01",
+    "doc": "c_6a7201ff0000000007014dee",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0571-01",
+    "doc": "c_69830d1a0000000004001ea1",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0572-01",
+    "doc": "c_69cbf6c6000000000301276c",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0577-01",
+    "doc": "c_6afafee5000000003102c753",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0582-01",
+    "doc": "c_686f2a8a000000001102cca0",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0583-01",
+    "doc": "c_6aaa5531000000001403b64d",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0585-01",
+    "doc": "c_6ad0cc38000000001103d76a",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0586-01",
+    "doc": "c_6a965131000000001303efb6",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0587-01",
+    "doc": "c_6aa51c3a000000000201317a",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0589-01",
+    "doc": "c_6a3cc246000000002b029e10",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0590-01",
+    "doc": "c_6a31febf0000000028036810",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0591-01",
+    "doc": "c_6ae53cca0000000013017754",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0596-01",
+    "doc": "c_695b1ba50000000031033d11",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0597-01",
+    "doc": "c_6ae312b10000000002012e37",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0598-01",
+    "doc": "c_6aa8e7770000000015015d1e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0600-01",
+    "doc": "c_6a4751e300000000090177da",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "D0366-补01",
+    "doc": "n_6a858b3e0000000032022b91",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0001",
+    "doc": "c_6aadf8af000000000a026df8",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0003",
+    "doc": "n_6af68b0b000000002500bc2e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0004",
+    "doc": "c_6aa166bb000000000a01c472",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0005",
+    "doc": "c_6a97bc76000000000f02c9c7",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0006",
+    "doc": "c_6abe1fe8000000000702bddd",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0007",
+    "doc": "c_69f1d5e80000000027023a2f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0009",
+    "doc": "n_6afc55a8000000002a012678",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0010",
+    "doc": "n_69e895ea000000001a026274",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0012",
+    "doc": "c_6a9183bb000000000a026f5b",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0013",
+    "doc": "c_6a2855e60000000027021c88",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0014",
+    "doc": "c_6a7ab06b000000002902cd73",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0015",
+    "doc": "c_6a20e45c000000002900f555",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0018",
+    "doc": "n_6ad07940000000001203ccfd",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0019",
+    "doc": "c_6a8eeb2a000000000b0187ba",
+    "topic": "回归旧品",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0020",
+    "doc": "n_6a5f1e200000000004029e60",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0021",
+    "doc": "c_6a7d6370000000000703aa04",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0022",
+    "doc": "c_6a79f6a4000000001c011dd5",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0023",
+    "doc": "c_6af5d1d90000000002012742",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0024",
+    "doc": "n_6acb6e28000000001802b08b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0026",
+    "doc": "c_6ac0fe9800000000060121b3",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0028",
+    "doc": "c_69c7de75000000000f0285c1",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0029",
+    "doc": "n_6a4f78f9000000001102d226",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0030",
+    "doc": "c_6ad702af000000000b01ca03",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0032",
+    "doc": "n_69a800f00000000028023fc9",
+    "topic": "口味改进",
+    "legacy_type": "期望",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0034",
+    "doc": "c_69f9708d000000002a0248f7",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0035",
+    "doc": "c_6a9fa5e8000000000202a482",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0037",
+    "doc": "c_6abed4fa0000000008033d84",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0038",
+    "doc": "c_6ab869980000000008033636",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0039",
+    "doc": "n_6ae4491d000000001202f662",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0040",
+    "doc": "n_6a24d3e0000000003503184f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0041",
+    "doc": "n_6afd54ba00000000250099e5",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0042",
+    "doc": "c_6af56037000000000b0138d6",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0044",
+    "doc": "c_6a93c57b00000000150073b0",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0045",
+    "doc": "c_6ade3176000000000f02d72c",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "怀念或偏好表达，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0047",
+    "doc": "c_6a6196f9000000002b027d8b",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0048",
+    "doc": "c_6a6494bd000000002b02623a",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0049",
+    "doc": "c_6a4df94f000000002b027836",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0050",
+    "doc": "c_6a92fd320000000015012957",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0051",
+    "doc": "n_6aeeb52300000000160059b8",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0052",
+    "doc": "n_6abca97c000000001b01d235",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0053",
+    "doc": "n_6ac8a7f60000000018010d9c",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0054",
+    "doc": "c_6aed792e000000000f0311d6",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0055",
+    "doc": "c_6a86483f000000001402de40",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "下架或供应情况讨论，未据此认定希望回归",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0058",
+    "doc": "c_6af5b67d0000000012037d48",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0059",
+    "doc": "c_6a8706a2000000000b016d21",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0060",
+    "doc": "n_6afec32d000000002b0105d6",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "风味偏淡反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0061",
+    "doc": "c_6a8fc94e0000000015007e99",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0063",
+    "doc": "c_69f548e4000000002a02cffd",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0064",
+    "doc": "c_6a7217d90000000003017c58",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0065",
+    "doc": "c_6af6c35a000000002d010269",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0067",
+    "doc": "c_6ac0e8d600000000110328fe",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0068",
+    "doc": "c_6a7d2c1b000000002901a552",
+    "topic": "回归旧品",
+    "legacy_type": "未满足",
+    "hint": {
+      "group": "discussion",
+      "label": "相关讨论，表达性质需逐句核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0069",
+    "doc": "c_6ac46b1b000000000502a052",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0070",
+    "doc": "c_6af85cc2000000002d0148f5",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0071",
+    "doc": "c_69b4a2a10000000019000c8f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0072",
+    "doc": "c_6a9ee41c000000000a01c598",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0073",
+    "doc": "c_68303045000000000702b08e",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0074",
+    "doc": "n_6961f50c000000000a02dd39",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0075",
+    "doc": "n_699bfb13000000001d02609f",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0076",
+    "doc": "c_6a448ad3000000002901aa27",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0077",
+    "doc": "n_69a6835a00000000280227ce",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0079",
+    "doc": "c_692e9082000000001d01c580",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0080",
+    "doc": "c_6873dd2d000000000f03e3eb",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0081",
+    "doc": "c_6a8d028c000000000b011c91",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0082",
+    "doc": "c_6ad71755000000001203ea6f",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0083",
+    "doc": "n_69db7e8b000000001a0212fb",
+    "topic": "口味改进",
+    "legacy_type": "建议",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0084",
+    "doc": "c_68915a54000000002903aeed",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0085",
+    "doc": "c_6aa67e23000000000b01a545",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0086",
+    "doc": "c_694bd55c000000000f01b7bf",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0087",
+    "doc": "c_6a87b209000000000b01f6a2",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0088",
+    "doc": "c_6aafa60a000000001403b226",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0089",
+    "doc": "c_6964ed7a000000000c014963",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0090",
+    "doc": "c_6ad468310000000005028567",
+    "topic": "口味改进",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "口味体验反馈，未证实制作或配方错误",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0092",
+    "doc": "c_69e4fc40000000001401e425",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "主观甜感或相关讨论，不自动视为明确减糖诉求",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0095",
+    "doc": "n_6a9bcab8000000002b0104b0",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  },
+  {
+    "id": "N0096",
+    "doc": "n_6ab7770d000000000100b17a",
+    "topic": "减少甜度",
+    "legacy_type": "痛点",
+    "hint": {
+      "group": "discussion",
+      "label": "涉及糖度选择与实际甜感，需结合全文核对",
+      "matched": ""
+    }
+  }
+]

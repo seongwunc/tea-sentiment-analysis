@@ -1,0 +1,448 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-15T10:22:46.843Z",
+  "base": "http://127.0.0.1:3022",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "301 historical direction excerpts only",
+      "status": "PASS"
+    },
+    {
+      "name": "all 301 texts IDs dates brands categories and fulltexts independently match source",
+      "status": "PASS"
+    },
+    {
+      "name": "six brand scopes deduplicate counts dynamically and display 篇",
+      "status": "PASS"
+    },
+    {
+      "name": "each card opens real source-linked evidence search paging no-match and expression filter",
+      "status": "PASS"
+    },
+    {
+      "name": "return-wish versus related discussion kept distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "business content and scope stated",
+      "status": "PASS"
+    },
+    {
+      "name": "category control actually clicked",
+      "status": "PASS"
+    },
+    {
+      "name": "date and category controls actually changed",
+      "status": "PASS"
+    },
+    {
+      "name": "top date/category leave disclosed historical counts unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "all 16 clues available sorted by deduplicated doc count with real tooltip",
+      "status": "PASS"
+    },
+    {
+      "name": "explicit reviewed mixed-ID toggle works",
+      "status": "PASS"
+    },
+    {
+      "name": "400 formal quotes and 26 themes retained",
+      "status": "PASS"
+    },
+    {
+      "name": "exact four business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "seven original business visualizations filled",
+      "status": "PASS"
+    },
+    {
+      "name": "no experiment tables/model identifiers in business view",
+      "status": "PASS"
+    },
+    {
+      "name": "history and 26-theme disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "unmounted experimental/support panels",
+      "status": "PASS"
+    },
+    {
+      "name": "default three reader quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "next page changes actual rows",
+      "status": "PASS"
+    },
+    {
+      "name": "previous page returns rows",
+      "status": "PASS"
+    },
+    {
+      "name": "unique ID search returns one",
+      "status": "PASS"
+    },
+    {
+      "name": "theme selector filters actual quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "five pain comparison cards",
+      "status": "PASS"
+    },
+    {
+      "name": "supplementary clues populated",
+      "status": "PASS"
+    },
+    {
+      "name": "clue traces one supplemental quote",
+      "status": "PASS"
+    },
+    {
+      "name": "supplemental quote type populated",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "outer brand select exists",
+      "status": "PASS"
+    },
+    {
+      "name": "top filter bridge updates supplemental scope",
+      "status": "PASS"
+    },
+    {
+      "name": "three panels remain separate and in original sections",
+      "status": "PASS"
+    },
+    {
+      "name": "no iframe horizontal overflow 1920",
+      "status": "PASS"
+    },
+    {
+      "name": "no iframe horizontal overflow 1440",
+      "status": "PASS"
+    },
+    {
+      "name": "five original chart DOM outputs byte-identical at same brand scope",
+      "status": "PASS"
+    },
+    {
+      "name": "no runtime or browser console errors",
+      "status": "PASS"
+    },
+    {
+      "name": "no failed network requests apart from browser-canceled navigation",
+      "status": "PASS"
+    }
+  ],
+  "structure": [
+    "消费者需求概览",
+    "品牌需求差异",
+    "需求机会与变化",
+    "消费者证据与改进建议"
+  ],
+  "charts": {
+    "typesChart": {
+      "length": 509,
+      "svg": 0
+    },
+    "topicChart": {
+      "length": 1479,
+      "svg": 0
+    },
+    "opportunityChart": {
+      "length": 1894,
+      "svg": 1
+    },
+    "heatmap": {
+      "length": 3508,
+      "svg": 0
+    },
+    "trendChart": {
+      "length": 6176,
+      "svg": 1
+    },
+    "evidence": {
+      "length": 1261,
+      "svg": 0
+    },
+    "ideas": {
+      "length": 7904,
+      "svg": 0
+    }
+  },
+  "scopeCounts": {
+    "喜茶": 51,
+    "霸王茶姬": 58,
+    "蜜雪冰城": 69,
+    "茉莉奶白": 61,
+    "一点点": 71
+  },
+  "clueCount": 7,
+  "chartEquivalence": {
+    "typesChart": true,
+    "topicChart": true,
+    "opportunityChart": true,
+    "heatmap": true,
+    "trendChart": true
+  },
+  "clueRows": [
+    {
+      "name": "价格优惠、分装设计与口味品质混杂",
+      "count": 48,
+      "tooltip": "创意很有意思，但这个分装设计有明显缺陷，容量不匹配，完全没有风险提醒"
+    },
+    {
+      "name": "泛口味差评（少量寡淡线索）",
+      "count": 24,
+      "tooltip": "看了网上的评价说夯中夯，结果难喝得要死，咸得不得了，真的避雷了"
+    },
+    {
+      "name": "旧品下架与回归诉求",
+      "count": 22,
+      "tooltip": "芝芝莓莓唯粉永远在等你回归"
+    },
+    {
+      "name": "甜度档位与相反甜度诉求",
+      "count": 21,
+      "tooltip": "根本不是我们的问题，我甜度从来都是按照它推荐标准来的，这个单品研发就是很难喝，难喝到离谱的那种"
+    },
+    {
+      "name": "旧品/配料期待与风味一致性混杂",
+      "count": 18,
+      "tooltip": "[失望R]对比经典芋泥波波牛乳茶差一截。\n少了波波总觉得少了灵魂，"
+    },
+    {
+      "name": "泛差评、风味与系列品项",
+      "count": 17,
+      "tooltip": "官方出的还可以自己搭配的就很难喝 椰椰芒芒我点了奶盖加在一起难喝死了[笑哭R]"
+    },
+    {
+      "name": "碎渣、糊嘴等饮品质地",
+      "count": 14,
+      "tooltip": "全是碎沫，喝到嘴里就像，手打豆浆最后那一杯混着豆渣的那种口感，喇嗓子，不好喝"
+    },
+    {
+      "name": "晚间饮用与睡眠/心慌体验",
+      "count": 14,
+      "tooltip": "等于我想要240的茶杯  单杯饮品算20  茶杯26  这样想象也凑合  不然46挺贵的"
+    },
+    {
+      "name": "冰量执行、冷热选项与饮用工具混杂",
+      "count": 12,
+      "tooltip": "uu们，有没有可以温热或者常温的，不敢喝冰[哭惹R]"
+    },
+    {
+      "name": "首次/多次购买叙事",
+      "count": 12,
+      "tooltip": "第一次喝 难喝 以后觉会不会点"
+    },
+    {
+      "name": "果肉/糯米分量、质地及旧品期待混杂",
+      "count": 11,
+      "tooltip": "今年的芒椰糯米饭怎么这么难喝，完全没有冰沙口感，是很稀的芒果味液体，粽叶也差点看不见了，甚至只有一点点糯米[黑薯问号R]从我45分下单到骑手送到我手上只过去了半小时我不信融得这么快，还用的保温袋[石化R]p3是我去年在学校点的，对比惨烈哈"
+    },
+    {
+      "name": "柑橘风味、配方变化及旧品下架混杂",
+      "count": 10,
+      "tooltip": "咖啡弥补了棒打鲜橙太甜的缺点（os：好久不喝果茶了，因为偏甜）"
+    },
+    {
+      "name": "异味与怪味主观体验",
+      "count": 9,
+      "tooltip": "看见新品想着买来尝尝结果一股怪味，感觉臭臭的[哭惹R]"
+    },
+    {
+      "name": "偏甜及糖度调整体验",
+      "count": 9,
+      "tooltip": "[种草R]葡萄巴斯克：跟着其他两款一起吃，就显得有点太甜了"
+    },
+    {
+      "name": "甜度、风味与饮后主观体验混杂",
+      "count": 8,
+      "tooltip": "好难喝，这个拉面布丁一点味都没有#奶茶测评[话题]#"
+    },
+    {
+      "name": "产品品项与口味/下架混合",
+      "count": 8,
+      "tooltip": "雪王柠檬奶为什么下架[捂脸R]"
+    }
+  ],
+  "productCounts": {
+    "全部品牌": [
+      {
+        "topic": "减少甜度",
+        "count": 40,
+        "label": "40 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 61,
+        "label": "61 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 199,
+        "label": "199 篇"
+      }
+    ],
+    "喜茶": [
+      {
+        "topic": "减少甜度",
+        "count": 4,
+        "label": "4 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 11,
+        "label": "11 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 33,
+        "label": "33 篇"
+      }
+    ],
+    "霸王茶姬": [
+      {
+        "topic": "减少甜度",
+        "count": 1,
+        "label": "1 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 9,
+        "label": "9 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 42,
+        "label": "42 篇"
+      }
+    ],
+    "蜜雪冰城": [
+      {
+        "topic": "减少甜度",
+        "count": 14,
+        "label": "14 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 16,
+        "label": "16 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 38,
+        "label": "38 篇"
+      }
+    ],
+    "茉莉奶白": [
+      {
+        "topic": "减少甜度",
+        "count": 5,
+        "label": "5 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 10,
+        "label": "10 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 45,
+        "label": "45 篇"
+      }
+    ],
+    "一点点": [
+      {
+        "topic": "减少甜度",
+        "count": 16,
+        "label": "16 篇"
+      },
+      {
+        "topic": "回归旧品",
+        "count": 15,
+        "label": "15 篇"
+      },
+      {
+        "topic": "口味改进",
+        "count": 41,
+        "label": "41 篇"
+      }
+    ]
+  },
+  "errors": [],
+  "network": [
+    {
+      "requestId": "16688.760",
+      "timestamp": 387917.283436,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "16688.761",
+      "timestamp": 387917.283453,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "16688.762",
+      "timestamp": 387917.283459,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

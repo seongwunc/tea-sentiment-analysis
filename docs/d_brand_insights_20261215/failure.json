@@ -1,0 +1,41 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(await frame(`d.querySelector('#evidenceCount').textContent.includes('命中 ${rs.length} 段')`))\n\n    at file:///C:/Users/wongc/tea-sentiment-analysis-integration/.local/d_brand_insights_20261215/verify.mjs:48:3",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "all existing chart SVG/HTML, formal reader text and IDs, header and navigation remain intact",
+      "status": "PASS"
+    },
+    {
+      "name": "five business brand entries; research-style auxiliary charts collapsed by default",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "35156.761",
+      "timestamp": 398666.248091,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "35156.762",
+      "timestamp": 398666.248119,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "35156.760",
+      "timestamp": 398666.248126,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

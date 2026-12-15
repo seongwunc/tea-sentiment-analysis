@@ -1,0 +1,169 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: no failed network requests\n    at check (file:///C:/Users/wongc/tea-sentiment-analysis-integration/scripts/verify-d-product-clues.mjs:10:28)\n    at file:///C:/Users/wongc/tea-sentiment-analysis-integration/scripts/verify-d-product-clues.mjs:88:66\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "301 historical direction excerpts only",
+      "status": "PASS"
+    },
+    {
+      "name": "all 301 texts IDs dates brands categories and fulltexts independently match source",
+      "status": "PASS"
+    },
+    {
+      "name": "six brand scopes deduplicate counts dynamically and display 篇",
+      "status": "PASS"
+    },
+    {
+      "name": "each card opens real source-linked evidence search paging no-match and expression filter",
+      "status": "PASS"
+    },
+    {
+      "name": "return-wish versus related discussion kept distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "business content and scope stated",
+      "status": "PASS"
+    },
+    {
+      "name": "top date/category leave disclosed historical counts unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "exact four business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "seven original business visualizations filled",
+      "status": "PASS"
+    },
+    {
+      "name": "no experiment tables/model identifiers in business view",
+      "status": "PASS"
+    },
+    {
+      "name": "history and 26-theme disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "unmounted experimental/support panels",
+      "status": "PASS"
+    },
+    {
+      "name": "default six quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "next page changes actual rows",
+      "status": "PASS"
+    },
+    {
+      "name": "previous page returns rows",
+      "status": "PASS"
+    },
+    {
+      "name": "unique ID search returns one",
+      "status": "PASS"
+    },
+    {
+      "name": "theme selector filters actual quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "five pain comparison cards",
+      "status": "PASS"
+    },
+    {
+      "name": "supplementary clues populated",
+      "status": "PASS"
+    },
+    {
+      "name": "clue traces one supplemental quote",
+      "status": "PASS"
+    },
+    {
+      "name": "supplemental quote type populated",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "source mapping 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "outer brand select exists",
+      "status": "PASS"
+    },
+    {
+      "name": "top filter bridge updates supplemental scope",
+      "status": "PASS"
+    },
+    {
+      "name": "no runtime or browser console errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "18904.761",
+      "timestamp": 338198.43548,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "18904.762",
+      "timestamp": 338198.435501,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "18904.760",
+      "timestamp": 338198.435507,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

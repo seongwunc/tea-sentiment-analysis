@@ -1,0 +1,69 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(boundary.includes('混杂')||boundary.includes('探索性'))\n\n    at file:///C:/Users/wongc/tea-sentiment-analysis-integration/scripts/verify-d-semantic-final.mjs:66:190",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "four ordered business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "only three visible key metrics; repeated takeaway cards hidden",
+      "status": "PASS"
+    },
+    {
+      "name": "scatter removed from business DOM; historical trend collapsed",
+      "status": "PASS"
+    },
+    {
+      "name": "formal top8 expands to original26 topics",
+      "status": "PASS"
+    },
+    {
+      "name": "theme opens exact formal evidence and modal Escape closes",
+      "status": "PASS"
+    },
+    {
+      "name": "all heat cells independently recomputed in both modes; clicks reach exact brand/theme quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "heat brand headers open full matching-brand formal evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "all400 formal queries search pagination brand select and source tracing work",
+      "status": "PASS"
+    },
+    {
+      "name": "curated directions exact member IDs match frozen assignments confirmed reviews and verbatim source text",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "31824.761",
+      "timestamp": 401980.795644,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "31824.762",
+      "timestamp": 401980.795677,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "31824.760",
+      "timestamp": 401980.795685,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

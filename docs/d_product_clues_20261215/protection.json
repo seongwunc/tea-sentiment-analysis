@@ -1,0 +1,16 @@
+[
+  {
+    "path": "modules/needs/output/assets/需求洞察报告.html",
+    "sha256": "b0131d0a70d45e49fd47be20b5757e2307d7d4ea31a9867ded485a8f7925a069",
+    "unchanged": true
+  },
+  {
+    "path": "dataset/processed/documents.csv",
+    "sha256": "e47605866d92bee88b5c95c8e0aa560858fb1abaa8d1caa309a88e9ceda734a5",
+    "unchanged": true
+  },
+  {
+    "tracked_frozen_paths_changed": [],
+    "independent_test_read": false
+  }
+]

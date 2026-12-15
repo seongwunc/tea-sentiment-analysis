@@ -1,3 +1,4 @@
+import { getNeedsProductClues } from './server/needsProductClues.js';
 import express from 'express';
 import { getNeedsEvidence, buildDDeliverySummary } from './server/needsEvidence.js';
 import path from 'node:path';
@@ -242,6 +243,11 @@ async function startServer() {
   app.get('/api/modules/needs/html', (_req, res) => {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     res.send(getNeedsReportHtml());
+  });
+
+  app.get('/api/needs/product-clues', (_req, res) => {
+    try { res.json(getNeedsProductClues(getDataStore())); }
+    catch { res.status(500).json({ error: '历史改进线索证据加载失败，请重试。' }); }
   });
 
   app.post('/api/needs/evidence', (req, res) => {

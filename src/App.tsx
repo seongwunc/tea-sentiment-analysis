@@ -10,9 +10,8 @@ import {
 } from 'lucide-react';
 import { AiInsightData, BootstrapData, FilterState } from './types';
 import { AutoIframe } from './components/AutoIframe';
+import { NeedsBusinessPage } from './components/NeedsBusinessPage';
 import { CompetitorTab } from './components/CompetitorTab';
-import { NeedsExperimentPanel } from './components/NeedsExperimentPanel';
-import { NeedsSupportPanel } from './components/NeedsSupportPanel';
 import { VoiceArtifactsPanel } from './components/VoiceArtifactsPanel';
 import { ReportModal } from './components/ReportModal';
 
@@ -628,18 +627,7 @@ export const App: React.FC = () => {
 
         {activeTab === 'needs' && (
           <div className="module-stage" key="needs">
-            <div className="notice-info needs-legacy-notice">
-              以下为原D模块完整需求可视化：正式主题口径为原26个人工主题，图表保留原400条需求摘录与391个来源文档的历史统计及旧机会图。topics_v3细粒度主题、当前筛选联动和跨模块原句证据见下方补充面板；旧机会图不代表新版机会分数。
-            </div>
-            <div className="module-frame-shell">
-              <AutoIframe
-                src="/api/modules/needs/html"
-                title="消费者需求洞察报告（原始完整可视化）"
-                minHeight={2600}
-              />
-            </div>
-            <NeedsSupportPanel filters={filters} />
-            <NeedsExperimentPanel filters={filters} />
+            <NeedsBusinessPage filters={filters} />
           </div>
         )}
 

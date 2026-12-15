@@ -1,0 +1,291 @@
+{
+  "count": 400,
+  "docs": 391,
+  "months": [
+    "2025-01",
+    "2025-03",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "types": {
+    "痛点": 312,
+    "期望": 42,
+    "未满足": 41,
+    "建议": 5
+  },
+  "legacy_top5": [
+    {
+      "topic": "口味改进",
+      "docs": 199,
+      "excerpts": 200,
+      "pain_excerpts": 195,
+      "label_share": 0.975,
+      "legacy_score": 1.975
+    },
+    {
+      "topic": "回归旧品",
+      "docs": 61,
+      "excerpts": 61,
+      "pain_excerpts": 39,
+      "label_share": 0.639344262295082,
+      "legacy_score": 0.5025125628140703
+    },
+    {
+      "topic": "减少甜度",
+      "docs": 40,
+      "excerpts": 40,
+      "pain_excerpts": 39,
+      "label_share": 0.975,
+      "legacy_score": 0.39698492462311563
+    },
+    {
+      "topic": "分量不足",
+      "docs": 12,
+      "excerpts": 12,
+      "pain_excerpts": 12,
+      "label_share": 1.0,
+      "legacy_score": 0.12060301507537688
+    },
+    {
+      "topic": "降低价格",
+      "docs": 12,
+      "excerpts": 12,
+      "pain_excerpts": 9,
+      "label_share": 0.75,
+      "legacy_score": 0.10552763819095477
+    }
+  ],
+  "heatmap_denominators": {
+    "茉莉奶白": 75,
+    "喜茶": 67,
+    "一点点": 91,
+    "霸王茶姬": 68,
+    "蜜雪冰城": 90
+  },
+  "stats": [
+    {
+      "topic": "服务改进",
+      "docs": 9,
+      "excerpts": 10,
+      "pain_excerpts": 8,
+      "label_share": 0.8,
+      "legacy_score": 0.0814070351758794
+    },
+    {
+      "topic": "分量不足",
+      "docs": 12,
+      "excerpts": 12,
+      "pain_excerpts": 12,
+      "label_share": 1.0,
+      "legacy_score": 0.12060301507537688
+    },
+    {
+      "topic": "增加甜度",
+      "docs": 2,
+      "excerpts": 2,
+      "pain_excerpts": 2,
+      "label_share": 1.0,
+      "legacy_score": 0.020100502512562814
+    },
+    {
+      "topic": "回归旧品",
+      "docs": 61,
+      "excerpts": 61,
+      "pain_excerpts": 39,
+      "label_share": 0.639344262295082,
+      "legacy_score": 0.5025125628140703
+    },
+    {
+      "topic": "奶香调整",
+      "docs": 5,
+      "excerpts": 5,
+      "pain_excerpts": 5,
+      "label_share": 1.0,
+      "legacy_score": 0.05025125628140704
+    },
+    {
+      "topic": "减少甜度",
+      "docs": 40,
+      "excerpts": 40,
+      "pain_excerpts": 39,
+      "label_share": 0.975,
+      "legacy_score": 0.39698492462311563
+    },
+    {
+      "topic": "原料新鲜",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 1,
+      "label_share": 1.0,
+      "legacy_score": 0.010050251256281407
+    },
+    {
+      "topic": "降低热量",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 1,
+      "label_share": 1.0,
+      "legacy_score": 0.010050251256281407
+    },
+    {
+      "topic": "增加杯型",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 0,
+      "label_share": 0.0,
+      "legacy_score": 0.005025125628140704
+    },
+    {
+      "topic": "产品缺货",
+      "docs": 2,
+      "excerpts": 2,
+      "pain_excerpts": 2,
+      "label_share": 1.0,
+      "legacy_score": 0.020100502512562814
+    },
+    {
+      "topic": "咖啡因",
+      "docs": 9,
+      "excerpts": 9,
+      "pain_excerpts": 9,
+      "label_share": 1.0,
+      "legacy_score": 0.09045226130653267
+    },
+    {
+      "topic": "活动规则",
+      "docs": 2,
+      "excerpts": 2,
+      "pain_excerpts": 1,
+      "label_share": 0.5,
+      "legacy_score": 0.01507537688442211
+    },
+    {
+      "topic": "卫生问题",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 1,
+      "label_share": 1.0,
+      "legacy_score": 0.010050251256281407
+    },
+    {
+      "topic": "包装改进",
+      "docs": 2,
+      "excerpts": 2,
+      "pain_excerpts": 2,
+      "label_share": 1.0,
+      "legacy_score": 0.020100502512562814
+    },
+    {
+      "topic": "出餐速度",
+      "docs": 6,
+      "excerpts": 6,
+      "pain_excerpts": 6,
+      "label_share": 1.0,
+      "legacy_score": 0.06030150753768844
+    },
+    {
+      "topic": "原料升级",
+      "docs": 2,
+      "excerpts": 2,
+      "pain_excerpts": 0,
+      "label_share": 0.0,
+      "legacy_score": 0.010050251256281407
+    },
+    {
+      "topic": "少冰选项",
+      "docs": 4,
+      "excerpts": 4,
+      "pain_excerpts": 1,
+      "label_share": 0.25,
+      "legacy_score": 0.02512562814070352
+    },
+    {
+      "topic": "口味改进",
+      "docs": 199,
+      "excerpts": 200,
+      "pain_excerpts": 195,
+      "label_share": 0.975,
+      "legacy_score": 1.975
+    },
+    {
+      "topic": "品控稳定",
+      "docs": 7,
+      "excerpts": 7,
+      "pain_excerpts": 7,
+      "label_share": 1.0,
+      "legacy_score": 0.07035175879396985
+    },
+    {
+      "topic": "配料升级",
+      "docs": 7,
+      "excerpts": 7,
+      "pain_excerpts": 7,
+      "label_share": 1.0,
+      "legacy_score": 0.07035175879396985
+    },
+    {
+      "topic": "区域覆盖",
+      "docs": 5,
+      "excerpts": 5,
+      "pain_excerpts": 1,
+      "label_share": 0.2,
+      "legacy_score": 0.03015075376884422
+    },
+    {
+      "topic": "降低价格",
+      "docs": 12,
+      "excerpts": 12,
+      "pain_excerpts": 9,
+      "label_share": 0.75,
+      "legacy_score": 0.10552763819095477
+    },
+    {
+      "topic": "活动分流",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 0,
+      "label_share": 0.0,
+      "legacy_score": 0.005025125628140704
+    },
+    {
+      "topic": "退款服务",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 1,
+      "label_share": 1.0,
+      "legacy_score": 0.010050251256281407
+    },
+    {
+      "topic": "增加小料",
+      "docs": 1,
+      "excerpts": 1,
+      "pain_excerpts": 0,
+      "label_share": 0.0,
+      "legacy_score": 0.005025125628140704
+    },
+    {
+      "topic": "甜度可选",
+      "docs": 5,
+      "excerpts": 5,
+      "pain_excerpts": 4,
+      "label_share": 0.8,
+      "legacy_score": 0.04522613065326633
+    }
+  ]
+}

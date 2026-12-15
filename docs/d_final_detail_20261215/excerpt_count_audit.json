@@ -1,0 +1,163 @@
+{
+  "raw_excerpts": 400,
+  "unique_excerpt_ids": 400,
+  "exact_repeated_rows": [],
+  "by_topic": [
+    {
+      "topic": "产品缺货",
+      "excerpts": 2,
+      "pain": 2,
+      "docs": 2
+    },
+    {
+      "topic": "减少甜度",
+      "excerpts": 40,
+      "pain": 39,
+      "docs": 40
+    },
+    {
+      "topic": "出餐速度",
+      "excerpts": 6,
+      "pain": 6,
+      "docs": 6
+    },
+    {
+      "topic": "分量不足",
+      "excerpts": 12,
+      "pain": 12,
+      "docs": 12
+    },
+    {
+      "topic": "包装改进",
+      "excerpts": 2,
+      "pain": 2,
+      "docs": 2
+    },
+    {
+      "topic": "区域覆盖",
+      "excerpts": 5,
+      "pain": 1,
+      "docs": 5
+    },
+    {
+      "topic": "卫生问题",
+      "excerpts": 1,
+      "pain": 1,
+      "docs": 1
+    },
+    {
+      "topic": "原料升级",
+      "excerpts": 2,
+      "pain": 0,
+      "docs": 2
+    },
+    {
+      "topic": "原料新鲜",
+      "excerpts": 1,
+      "pain": 1,
+      "docs": 1
+    },
+    {
+      "topic": "口味改进",
+      "excerpts": 200,
+      "pain": 195,
+      "docs": 199
+    },
+    {
+      "topic": "咖啡因",
+      "excerpts": 9,
+      "pain": 9,
+      "docs": 9
+    },
+    {
+      "topic": "品控稳定",
+      "excerpts": 7,
+      "pain": 7,
+      "docs": 7
+    },
+    {
+      "topic": "回归旧品",
+      "excerpts": 61,
+      "pain": 39,
+      "docs": 61
+    },
+    {
+      "topic": "增加小料",
+      "excerpts": 1,
+      "pain": 0,
+      "docs": 1
+    },
+    {
+      "topic": "增加杯型",
+      "excerpts": 1,
+      "pain": 0,
+      "docs": 1
+    },
+    {
+      "topic": "增加甜度",
+      "excerpts": 2,
+      "pain": 2,
+      "docs": 2
+    },
+    {
+      "topic": "奶香调整",
+      "excerpts": 5,
+      "pain": 5,
+      "docs": 5
+    },
+    {
+      "topic": "少冰选项",
+      "excerpts": 4,
+      "pain": 1,
+      "docs": 4
+    },
+    {
+      "topic": "服务改进",
+      "excerpts": 10,
+      "pain": 8,
+      "docs": 9
+    },
+    {
+      "topic": "活动分流",
+      "excerpts": 1,
+      "pain": 0,
+      "docs": 1
+    },
+    {
+      "topic": "活动规则",
+      "excerpts": 2,
+      "pain": 1,
+      "docs": 2
+    },
+    {
+      "topic": "甜度可选",
+      "excerpts": 5,
+      "pain": 4,
+      "docs": 5
+    },
+    {
+      "topic": "退款服务",
+      "excerpts": 1,
+      "pain": 1,
+      "docs": 1
+    },
+    {
+      "topic": "配料升级",
+      "excerpts": 7,
+      "pain": 7,
+      "docs": 7
+    },
+    {
+      "topic": "降低价格",
+      "excerpts": 12,
+      "pain": 9,
+      "docs": 12
+    },
+    {
+      "topic": "降低热量",
+      "excerpts": 1,
+      "pain": 1,
+      "docs": 1
+    }
+  ]
+}

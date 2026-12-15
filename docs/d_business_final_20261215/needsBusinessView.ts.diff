@@ -1,0 +1,121 @@
+--- before/needsBusinessView.ts
++++ after/needsBusinessView.ts
+@@ -73,7 +73,7 @@
+   const pager=doc.createElement('div');pager.className='business-pagination';pager.setAttribute('aria-label','原句分页');pager.innerHTML='<button type="button" id="prevEvidence">上一页</button><span id="evidencePage"></span><button type="button" id="nextEvidence">下一页</button>';byId('evidence').after(pager);
+   let activeReaderClue=null;
+   let page=1, supplemental=[], supplementalDocs=new Map(),supplementalTopics=[];
+-  const pageSize=3;
++  const pageSize=2;
+   function scopeRows(){return byId('evidenceSource').value==='historical'?getRows():(activeReaderClue?supplemental.filter(r=>activeReaderClue.has(r.id)):supplemental);}
+   function repopulateTopics(){
+     const select=byId('evidenceTopic'), previous=select.value;
+@@ -81,6 +81,7 @@
+     select.value=[...select.options].some(o=>o.value===previous)?previous:'';
+   }
+   function renderQuotes(){
++    if(byId('readerBrand'))byId('readerBrand').disabled=byId('evidenceSource').value!=='historical';
+     const query=byId('evidenceSearch').value.trim().toLocaleLowerCase(),topic=byId('evidenceTopic').value;
+     const list=scopeRows().filter(r=>(!topic||r.topic===topic)&&(!query||[r.sentence,r.doc,r.id,r.brand].join(' ').toLocaleLowerCase().includes(query)));
+     const totalPages=Math.max(1,Math.ceil(list.length/pageSize));page=Math.min(page,totalPages);
+@@ -101,9 +102,9 @@
+   let productRows=null,productError='',productBrand='';
+   const productStates=new Map();
+   const productPlans=[
+-    {topic:'减少甜度',title:'甜度调节',feedback:'糖度选择与实际甜感存在差异；偏甜、偏淡需分开核对。',actions:['调查甜度偏好，核对糖度档位与实际甜感。']},
++    {topic:'减少甜度',title:'甜度调节与低糖选择',feedback:'糖度选择与实际甜感存在差异；偏甜、偏淡需分开核对。',actions:['调查甜度偏好，核对糖度档位与实际甜感。']},
+     {topic:'回归旧品',title:'旧品回归',feedback:'明确回归诉求、怀念及下架讨论并存，不能等同。',actions:['调查具体旧款购买意愿，再评估限时返场。']},
+-    {topic:'口味改进',title:'口味体验',feedback:'风味、浓淡和口感反馈，不代表已证实制作或配方错误。',actions:['收集配料偏好，结合产品与批次核查风味差异。']}
++    {topic:'口味改进',title:'口味与制作体验优化',feedback:'风味、浓淡和口感反馈，不代表已证实制作或配方错误。',actions:['收集配料偏好，结合产品与批次核查风味差异。']}
+   ];
+   function productMatches(topic){
+     return (productRows||[]).filter(r=>r.topic===topic&&(selected==='全部品牌'||r.brand===selected));
+@@ -123,7 +124,7 @@
+   }
+   renderIdeas=function(){
+     if(productBrand!==selected){productBrand=selected;productStates.clear();}
+-    productScope.textContent='历史样本范围：400段需求摘录、391篇来源文档；正式主题仍为原26类。当前报告内品牌：'+selected+'（按来源文档主品牌）。本板块不受顶部品牌、日期、品类等条件筛选；相关来源文档数按同方向doc_id去重，不是消费者、投诉或明确诉求人数。不同方向可重叠；未混入清理后补充语料。';
++    productScope.textContent='当前报告品牌：'+selected+'。按正式需求来源文档去重，非消费者人数；仅随报告内品牌按钮变化，不与补充摘录混算。';
+     if(productError){byId('ideas').innerHTML='<p class="business-error">'+esc(productError)+'</p><button type="button" class="business-link" id="retryProductClues">重试加载</button>';byId('retryProductClues').onclick=loadProductClues;return;}
+     byId('ideas').innerHTML=productPlans.map((p,index)=>{
+       const members=productMatches(p.topic),count=productRows?uniqueDocs(members):null;
+@@ -148,11 +149,28 @@
+   }
+   const methodPanel=evidence.querySelector('.method');
+   if(methodPanel){const details=doc.createElement('details');details.className='business-method';details.innerHTML='<summary>历史统计口径</summary>';methodPanel.before(details);details.appendChild(methodPanel);}
++
++  // Preserve the original query controls inside an on-demand modal, with explicit brand filtering.
++  const readerDialog=doc.createElement('dialog');readerDialog.id='needsEvidenceDialog';readerDialog.className='need-reader';readerDialog.setAttribute('aria-label','消费者原句与来源查询');
++  readerDialog.innerHTML='<button type="button" class="reader-close">关闭原句查询 ×</button>';
++  doc.body.appendChild(readerDialog);readerDialog.appendChild(quotePanel);
++
++  // Auto-height iframe viewport is taller than the actual browser viewport. Keep the modal in the visible parent window.
++  function positionReader(){const frame=window.frameElement,rect=frame?.getBoundingClientRect();const height=rect?parent.innerHeight:innerHeight;readerDialog.style.top=Math.max(16,(rect?-rect.top:0)+24)+'px';readerDialog.style.maxHeight=Math.max(180,height-64)+'px';}
++  const nativeShowReader=readerDialog.showModal.bind(readerDialog);readerDialog.showModal=function(){positionReader();nativeShowReader();positionReader();readerDialog.scrollTop=0;};
++  parent.addEventListener('scroll',()=>{if(readerDialog.open)positionReader();},{passive:true});parent.addEventListener('resize',()=>{if(readerDialog.open)positionReader();});
++
++  readerDialog.querySelector('.reader-close').onclick=()=>readerDialog.close();
++  readerDialog.addEventListener('click',event=>{if(event.target===readerDialog){const r=readerDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)readerDialog.close();}});
++  const readerBrandLabel=doc.createElement('label');readerBrandLabel.innerHTML='报告品牌（仅正式原句）<select id="readerBrand" aria-label="原句报告品牌">'+['全部品牌',...BRANDS].map(b=>'<option>'+esc(b)+'</option>').join('')+'</select>';controls.appendChild(readerBrandLabel);
++  byId('readerBrand').onchange=()=>{const b=[...byId('brandSwitch').querySelectorAll('button')].find(x=>x.dataset.brand===byId('readerBrand').value);if(b)b.click();};
++  const actionButton=doc.createElement('button');actionButton.className='business-link';actionButton.textContent='查询正式需求原句与来源';actionButton.onclick=()=>{if(!readerDialog.open)readerDialog.showModal();};evidence.querySelector('.cols').prepend(actionButton);
++
+   loadProductClues();
+   // Reuse every original chart renderer, replacing only the list presentation.
+   renderEvidence=function(){page=1;repopulateTopics();renderQuotes();};
+   const originalRender=render;
+-  render=function(){originalRender();renderPain();};
++  render=function(){originalRender();renderPain();if(byId('readerBrand'))byId('readerBrand').value=selected;};
+   function renderPain(){
+     byId('brandPain').innerHTML=BRANDS.map(brand=>{
+       const rs=ROWS.filter(r=>r.brand===brand&&(r.type==='痛点'||r.type==='未满足'));const top=topicStats(rs).slice(0,3);
+@@ -169,23 +187,37 @@
+   const mixedControl=doc.createElement('label');mixedControl.className='clue-toggle';mixedControl.innerHTML='<input type="checkbox" id="showMixedClues"> 显示混杂待核查线索';
+   byId('needClues').before(mixedControl);
+   const clueDetail=doc.createElement('div');clueDetail.id='clueDetail';byId('needClues').after(clueDetail);
++
++  // Curated DISPLAY subsets, each with explicit reviewed member IDs. No clustering or frozen assignments are modified.
++  const directionConfig=[
++    {key:'sweet-after-adjustment',topic:'13',label:'调糖后仍偏甜',ids:['D0143-01','D0161-01','D0232-01','D0266-01','D0014-01'],finding:'部分原句在调整糖度后仍感到偏甜，也包含搭配食用时的甜感。',boundary:'是主观甜感，不能推出实测糖含量；不等于所有人都希望继续减糖。',action:'分产品调查糖度档位、配料自身甜感与实际体验。'},
++    {key:'sweet-opposites',topic:'3',label:'甜度档位与相反偏好',ids:['D0170-01','D0187-01','D0378-01','D0434-01','D0235-01'],finding:'相同糖度档位既有偏甜，也有偏淡反馈。',boundary:'两种方向必须分开阅读，不能统一解释成减糖需求，也不能推断糖含量变化。',action:'分别调查偏甜与偏淡情境，完善档位说明。'},
++    {key:'old-products',topic:'2',label:'旧品回归与供应可得性',ids:['D0096-01','D0308-01','D0333-01','D0416-01','D0535-01'],finding:'部分原句直接询问回归时间，也有仅陈述产品历史的讨论。',boundary:'怀念、下架陈述与明确回归请求不同，不把全部相关讨论计为购买意愿。',action:'按具体旧款调查回归意愿与实际购买场景。'},
++    {key:'texture',topic:'6',label:'碎渣与糊嘴等质地体验',ids:['D0135-01','D0213-01','D0262-01','D0366-补01'],finding:'原句具体描述碎沫、渣感、絮状或糊嘴体验。',boundary:'只描述消费者口感，不能据此认定异物、变质或卫生不合格。',action:'结合具体产品收集颗粒、顺滑度和配料质地反馈。'},
++    {key:'ice-execution',topic:'8',label:'少冰选择与实际冰量',ids:['D0160-01','D0363-01'],finding:'这两条审阅原句提到选择少冰后仍觉得冰多。',boundary:'只是该混杂组中明确提及冰量的子集，不代表整组都是冰量执行问题。',action:'核对对应订单与冰量选项说明，调查实际体验。'},
++    {key:'odor',topic:'12',label:'主观异味体验',ids:['D0149-01','D0156-01','D0175-01','D0258-01','D0383-01'],finding:'原句描述怪味、臭味或饮后口气等主观感受。',boundary:'不能从比喻推断食品变质、卫生问题或同一原因。',action:'收集具体产品、饮用情境与风味描述，再核查个别反馈。'},
++    {key:'value',topic:'0',label:'优惠可得性与价格感受',ids:['D0032-01','D0034-01'],finding:'审阅原句分别提到优惠券减少与产品价格偏高。',boundary:'仅展示价格相关两条；原组还包含包装和口味，不把全组计作价格需求；现有证据不单独支持加料价格结论。',action:'调查优惠获取路径与具体产品的价格接受度。'},
++    {key:'evening',topic:'7',label:'晚间饮用后的主观体验',ids:['D0458-01','D0485-01','D0492-补01','N0017','N0043'],finding:'部分消费者自述饮用后难入睡或心慌，也有明确表示不确定是否相关。',boundary:'时间上的先后不等于因果，不能直接归因咖啡因或推断医学后果。',action:'调查饮用时间、个人偏好及饮用信息需求。'},
++    {key:'spoon-single',topic:'8',label:'饮用配套：配勺待补充',ids:['D0382-补01'],finding:'目前只有一条冰淇淋未配勺的相关证据。',boundary:'单条线索待补充，不能独立升级为普遍需求或新正式类别。',action:''}
++  ];
+   let activeClueKey='';
++  byId('showMixedClues').parentElement.lastChild.textContent=' 显示其余已审阅线索（含混杂待核查）';
+   byId('showMixedClues').onchange=renderClues;
+   function renderClues(){
+-    const all=supplementalTopics.filter(t=>t.members.length);
+-    const list=all.filter(t=>byId('showMixedClues').checked||!mixedClueIds.has(t.id)).sort((a,b)=>uniqueDocs(b.members)-uniqueDocs(a.members)||Number(a.id)-Number(b.id));
+-    if(!list.some(t=>t.key===activeClueKey))activeClueKey='';
++    const curated=directionConfig.map(config=>{const source=supplementalTopics.find(t=>t.id===config.topic);if(!source)return null;const members=source.members.filter(r=>config.ids.includes(r.id));return {...source,key:config.key,label:config.label,members,config};}).filter(t=>t&&t.members.length);
++    const raw=byId('showMixedClues').checked?supplementalTopics.filter(t=>t.members.length).map(t=>({...t,key:'reviewed:'+t.key,config:null})):[];
++    const list=[...curated,...raw];if(!list.some(t=>t.key===activeClueKey))activeClueKey=list[0]?.key||'';
+     const max=Math.max(1,...list.map(t=>uniqueDocs(t.members)));
+-    byId('needClues').innerHTML=list.map((t,index)=>'<button type="button" class="clue-row" data-clue="'+index+'" aria-pressed="'+String(activeClueKey===t.key)+'" title="'+esc(t.members[0].sentence)+'"><span class="clue-name">'+esc(t.label)+'</span><span class="clue-bar"><i style="width:'+uniqueDocs(t.members)/max*100+'%"></i></span><span>'+uniqueDocs(t.members)+' 篇</span></button>').join('')||'<p>当前范围无可显示线索，请调整筛选或开启混杂线索。</p>';
+-    clueDetail.innerHTML='';
+-    byId('needClues').querySelectorAll('[data-clue]').forEach(button=>button.onclick=()=>{
+-      const item=list[Number(button.dataset.clue)];activeClueKey=item.key;
+-      byId('needClues').querySelectorAll('[data-clue]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+-      clueDetail.innerHTML='<details open><summary>'+esc(item.label)+' · '+item.members.length+'段 / '+uniqueDocs(item.members)+'篇</summary><p>'+esc(item.comment||'探索性细分线索，尚不能认定为统一需求或产品机会。')+'</p><blockquote>“'+esc(item.members[0].sentence)+'”<small>'+esc(item.members[0].brand)+' · 来源 '+esc(item.members[0].doc)+'</small></blockquote><button type="button" class="business-link" id="readClueEvidence">在原句阅读器查看本线索证据</button></details>';
+-      byId('readClueEvidence').onclick=()=>{
+-        byId('evidenceSource').value='supplement';byId('evidenceSearch').value='';page=1;repopulateTopics();byId('evidenceTopic').value='';activeReaderClue=new Set(item.members.map(r=>r.id));renderQuotes();quotePanel.scrollIntoView({behavior:'smooth'});
+-      };
+-    });
++    byId('needClues').innerHTML=list.map((t,index)=>'<button type="button" class="clue-row" data-clue="'+index+'" data-clue-key="'+esc(t.key)+'" aria-pressed="'+String(activeClueKey===t.key)+'" title="'+esc(t.members[0].sentence)+'"><span class="clue-name">'+esc(t.label)+'</span><span class="clue-bar"><i style="width:'+uniqueDocs(t.members)/max*100+'%"></i></span><span>'+uniqueDocs(t.members)+' 篇</span></button>').join('')||'<p>当前筛选暂无这些原句；可调整顶部条件或查看其余线索。</p>';
++    function show(item){
++      if(!item){clueDetail.innerHTML='<p>请选择有证据的需求线索。</p>';return;}
++      activeClueKey=item.key;byId('needClues').querySelectorAll('[data-clue]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.clueKey===item.key)));
++      const mixed=!item.config&&(mixedClueIds.has(item.id)||item.id==='1'),boundary=item.config?.boundary||(mixed?'混杂待核查：成员包含不同语义方向，不能将整组解释成单一需求或统一改进方向。':'已审阅的探索性线索，不能视为新增正式主题或已验证的未满足需求。');
++      clueDetail.dataset.activeClue=item.key;
++      clueDetail.innerHTML='<h4>'+esc(item.label)+'</h4><small>当前筛选证据：'+item.members.length+'段 / '+uniqueDocs(item.members)+'篇来源文档'+(item.config?' · 明确原句子集':' · 已审阅线索完整成员')+'</small><p>'+esc(item.config?.finding||'该线索需结合原句逐条理解，不据组名推断共同原因。')+'</p>'+item.members.slice(0,2).map(r=>'<blockquote data-clue-evidence="'+esc(r.id)+'">'+esc(r.sentence)+'<small>'+esc(r.brand)+' · 来源 '+esc(r.doc)+'</small></blockquote>').join('')+'<p class="clue-boundary">'+esc(boundary)+'</p>'+(item.config?.action?'<p><strong>建议验证</strong> · '+esc(item.config.action)+'</p>':'<p class="business-muted">暂无统一改进方向，仅保留线索。</p>')+(item.comment?'<details><summary>查看已有审阅意见</summary><p>'+esc(item.comment)+'</p></details>':'')+'<button type="button" class="business-link" id="readClueEvidence">查看全部相关原句</button>';
++      byId('readClueEvidence').onclick=()=>{byId('evidenceSource').value='supplement';byId('evidenceSearch').value='';page=1;repopulateTopics();byId('evidenceTopic').value='';activeReaderClue=new Set(item.members.map(r=>r.id));renderQuotes();if(!readerDialog.open)readerDialog.showModal();};
++    }
++    byId('needClues').querySelectorAll('[data-clue]').forEach(button=>button.onclick=()=>show(list[Number(button.dataset.clue)]));show(list.find(t=>t.key===activeClueKey));
+   }
+   let requestNo=0,lastFilters='';
+   async function loadSupplement(filters){

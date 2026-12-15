@@ -1,0 +1,152 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: supplementary clues populated\n    at check (file:///C:/Users/wongc/tea-sentiment-analysis-integration/scripts/verify-d-three-panels.mjs:10:28)\n    at file:///C:/Users/wongc/tea-sentiment-analysis-integration/scripts/verify-d-three-panels.mjs:94:81",
+  "checks": [
+    {
+      "name": "A authority 77060",
+      "status": "PASS"
+    },
+    {
+      "name": "301 historical direction excerpts only",
+      "status": "PASS"
+    },
+    {
+      "name": "all 301 texts IDs dates brands categories and fulltexts independently match source",
+      "status": "PASS"
+    },
+    {
+      "name": "six brand scopes deduplicate counts dynamically and display 篇",
+      "status": "PASS"
+    },
+    {
+      "name": "each card opens real source-linked evidence search paging no-match and expression filter",
+      "status": "PASS"
+    },
+    {
+      "name": "return-wish versus related discussion kept distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "business content and scope stated",
+      "status": "PASS"
+    },
+    {
+      "name": "category control actually clicked",
+      "status": "PASS"
+    },
+    {
+      "name": "date and category controls actually changed",
+      "status": "PASS"
+    },
+    {
+      "name": "top date/category leave disclosed historical counts unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "all 16 clues available sorted by deduplicated doc count with real tooltip",
+      "status": "PASS"
+    },
+    {
+      "name": "explicit reviewed mixed-ID toggle works",
+      "status": "PASS"
+    },
+    {
+      "name": "400 formal quotes and 26 themes retained",
+      "status": "PASS"
+    },
+    {
+      "name": "exact four business sections",
+      "status": "PASS"
+    },
+    {
+      "name": "seven original business visualizations filled",
+      "status": "PASS"
+    },
+    {
+      "name": "no experiment tables/model identifiers in business view",
+      "status": "PASS"
+    },
+    {
+      "name": "history and 26-theme disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "unmounted experimental/support panels",
+      "status": "PASS"
+    },
+    {
+      "name": "default three reader quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "next page changes actual rows",
+      "status": "PASS"
+    },
+    {
+      "name": "previous page returns rows",
+      "status": "PASS"
+    },
+    {
+      "name": "unique ID search returns one",
+      "status": "PASS"
+    },
+    {
+      "name": "theme selector filters actual quotes",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 喜茶",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 霸王茶姬",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 蜜雪冰城",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 茉莉奶白",
+      "status": "PASS"
+    },
+    {
+      "name": "historical brand filter 一点点",
+      "status": "PASS"
+    },
+    {
+      "name": "five pain comparison cards",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "requestId": "34260.761",
+      "timestamp": 387797.010373,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "34260.762",
+      "timestamp": 387797.010385,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "34260.760",
+      "timestamp": 387797.010392,
+      "type": "Script",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "34260.759",
+      "timestamp": 387797.010416,
+      "type": "Stylesheet",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}
