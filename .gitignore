@@ -49,3 +49,6 @@ modules/needs/experiments/**/*.pt
 .local/
 .local-test/
 annotation/needs_experiment_*/blind_test/
+
+# Rebuildable local needs experiment caches
+modules/needs/experiments/**/runtime_cache/

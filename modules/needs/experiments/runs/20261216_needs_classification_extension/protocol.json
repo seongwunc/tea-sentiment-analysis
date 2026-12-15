@@ -1,0 +1,51 @@
+{
+  "frozen_before_metrics": true,
+  "seed": 42,
+  "task": "positive-only4type, not binary and not5class",
+  "labels": [
+    "痛点",
+    "期望",
+    "建议",
+    "未满足"
+  ],
+  "type_n": 644,
+  "candidates": [
+    "tfidf_lr",
+    "tfidf_svm",
+    "embedding_lr"
+  ],
+  "fixed_hyperparameters": {
+    "tfidf": "char1-3, sublinear_tf, train fold only",
+    "lr": "alpha1 (C1), balanced, l2, max_iter2000",
+    "svm": "LinearSVC C1 balanced max_iter10000"
+  },
+  "evaluation": "3outer x2inner grouped nestedCV; inner selects method by macroF1; outer compares fixed candidates descriptively and evaluates selected pipeline. Final method chosen via full-data3groupCV, then refit on all derived data. No untouched final gold test; no frozen250 access. Method comparison on same CV is exploratory.",
+  "split_seed": 42,
+  "inner_split_seeds": [
+    42,
+    42,
+    42
+  ],
+  "split_search": "first seed42..241 meeting label presence only; no scores consulted",
+  "groups": "doc/note/previous conservative components/exact/near",
+  "type_review": "all predictions provisional; LR threshold maxprob>=.60 and margin>=.15, SVM margin>=.50; fixed uncalibrated policy, no claim of calibrated confidence",
+  "bert_gate": {
+    "min_per_class": 20,
+    "min_independent_groups_per_class": 5,
+    "status": "SKIPPED_DATA_INSUFFICIENT",
+    "reason": "建议10条仅3独立组；强行微调和模型选择不具备稳定评测条件。GPU RTX4050 6GB available, not resource blocker. Gate is conservative experiment eligibility, not a universal minimum."
+  },
+  "topic_methods": [
+    "tfidf nearest confirmed example",
+    "frozen multilingual MiniLM cosine nearest example"
+  ],
+  "topic_rejection": {
+    "tfidf_min": 0.35,
+    "semantic_min": 0.5,
+    "top2_margin_min": 0.05,
+    "review_always": true,
+    "calibrated": false
+  },
+  "topic_eval": "3fold held-group retrieval; all26 and absent-label cases included; no self-match. Small classes cannot support26way supervised model.",
+  "label_quality": "Single-human / AI-assisted labels; no independent double-human gold. Two sources merged only with provenance, same-label dedup and conflicts excluded; no adjudication."
+}

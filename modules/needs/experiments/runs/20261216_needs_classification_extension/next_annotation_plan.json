@@ -1,0 +1,14 @@
+{
+  "status": "prospective annotation plan only; no gold auto-created",
+  "target_initial_n": 240,
+  "sampling": {
+    "random_future_comments": 120,
+    "enriched_boundary_or_rare_need_candidates": 120
+  },
+  "no_assumed_labels": true,
+  "rare_class_goal": "建议至少40条、至少20个独立文档/讨论组；其他稀有类型也应增加，达不到则追加抽样，不强行填标签。此为下一轮设计目标，不是统计保证。",
+  "novelty": "收集当前模型/协议冻结后的新评论；包含真实无需求及26类之外文本；保留随机样本层和补充抽样层分别报告。",
+  "exclusions": "排除本实验1205来源记录及其文档/讨论组/规范化和近重复簇；由数据管理员在不公开正文/答案的前提下另核对已封存250的ID/讨论组。未完成该核查不得宣称全新独立测试。",
+  "annotation": "两位人员独立盲标 has_need、type（可不确定/多类型）、formal26或未知、brand_target、上下文；冲突经讨论裁决；AI结果不得直接作为gold；签核由本人填写。",
+  "evaluation": "在新测试标签揭示前冻结模型、分句、阈值、评分范围；测试只用于最终评价，不参与选模型/阈值；增加少数类与未知类单独报告。"
+}

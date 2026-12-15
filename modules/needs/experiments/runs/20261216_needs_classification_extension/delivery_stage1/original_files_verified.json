@@ -1,0 +1,7 @@
+{
+  "protected_files": 3943,
+  "mismatches": [],
+  "status": "PASS",
+  "private250_read": false,
+  "scope": "Project tracked existing files, parent experiment and prior protected inventory; not a hash of every ignored local file or the private250 directory."
+}

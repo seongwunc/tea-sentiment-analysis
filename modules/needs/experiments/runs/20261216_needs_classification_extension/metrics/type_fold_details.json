@@ -1,0 +1,92 @@
+[
+  {
+    "fold": 0,
+    "train_n": 317,
+    "test_n": 327,
+    "train_counts": {
+      "期望": 17,
+      "痛点": 272,
+      "未满足": 24,
+      "建议": 4
+    },
+    "test_counts": {
+      "痛点": 250,
+      "未满足": 41,
+      "期望": 30,
+      "建议": 6
+    },
+    "inner_scores": {
+      "tfidf_lr": {
+        "macro_f1": 0.30536649214659684
+      },
+      "tfidf_svm": {
+        "macro_f1": 0.30765412748171367
+      },
+      "embedding_lr": {
+        "macro_f1": 0.2989406748796939
+      }
+    },
+    "chosen": "tfidf_svm",
+    "group_overlap": 0
+  },
+  {
+    "fold": 1,
+    "train_n": 486,
+    "test_n": 158,
+    "train_counts": {
+      "痛点": 386,
+      "未满足": 53,
+      "期望": 38,
+      "建议": 9
+    },
+    "test_counts": {
+      "期望": 9,
+      "痛点": 136,
+      "未满足": 12,
+      "建议": 1
+    },
+    "inner_scores": {
+      "tfidf_lr": {
+        "macro_f1": 0.40062235925545275
+      },
+      "tfidf_svm": {
+        "macro_f1": 0.3733744090521584
+      },
+      "embedding_lr": {
+        "macro_f1": 0.43439727160451863
+      }
+    },
+    "chosen": "embedding_lr",
+    "group_overlap": 0
+  },
+  {
+    "fold": 2,
+    "train_n": 485,
+    "test_n": 159,
+    "train_counts": {
+      "期望": 39,
+      "痛点": 386,
+      "未满足": 53,
+      "建议": 7
+    },
+    "test_counts": {
+      "痛点": 136,
+      "未满足": 12,
+      "期望": 8,
+      "建议": 3
+    },
+    "inner_scores": {
+      "tfidf_lr": {
+        "macro_f1": 0.4433509133040108
+      },
+      "tfidf_svm": {
+        "macro_f1": 0.3883816223552728
+      },
+      "embedding_lr": {
+        "macro_f1": 0.408972146633924
+      }
+    },
+    "chosen": "tfidf_lr",
+    "group_overlap": 0
+  }
+]

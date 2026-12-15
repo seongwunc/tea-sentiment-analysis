@@ -1,0 +1,135 @@
+{
+  "giant_group": "G0000",
+  "training_members": 327,
+  "raw_provenance_members": 525,
+  "training_docs": 307,
+  "training_notes": 235,
+  "training_type_counts": {
+    "痛点": 250,
+    "未满足": 41,
+    "期望": 30,
+    "建议": 6
+  },
+  "raw_sources": {
+    "805_train": 259,
+    "formal400": 266
+  },
+  "raw_original_groups": {
+    "67ca93220000000029008fce": 525
+  },
+  "successful_union_edge_kinds": {
+    "inherited_group": 288,
+    "note": 147,
+    "doc": 89
+  },
+  "sensitivity_diagnostics_only": {
+    "original_rules": {
+      "largest_training_component": 327,
+      "components_in_training": 231,
+      "327_members_split_into": 1,
+      "327_largest_subcomponent": 327
+    },
+    "without_inherited_group": {
+      "largest_training_component": 14,
+      "components_in_training": 465,
+      "327_members_split_into": 235,
+      "327_largest_subcomponent": 6
+    },
+    "doc_and_note_only": {
+      "largest_training_component": 14,
+      "components_in_training": 465,
+      "327_members_split_into": 235,
+      "327_largest_subcomponent": 6
+    },
+    "without_exact_and_near": {
+      "largest_training_component": 327,
+      "components_in_training": 231,
+      "327_members_split_into": 1,
+      "327_largest_subcomponent": 327
+    }
+  },
+  "all327_in_outer_fold": "0",
+  "old_cv_modified": false,
+  "full_source_graph": {
+    "source_docs": 77060,
+    "connected_components": 1525,
+    "largest_group": [
+      "67ca93220000000029008fce",
+      57103
+    ],
+    "inherited_major_group": "67ca93220000000029008fce",
+    "reconstructed_major_group": "67ca93220000000029008fce",
+    "major_group_source_docs": 57103,
+    "bigraw_source_members_consistent": 525,
+    "bigraw_members_checked": 525,
+    "successful_union_edges_in_major_tree": 1041,
+    "top_bridges": [
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "好的谢谢",
+        "doc_count": 58,
+        "note_count": 53,
+        "brands": "|一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_685a651d000000000401ff1b|c_68612967000000000400c3d6|c_696b7a0e0000000005031887|c_6985561c0000000018020609"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "我也觉得",
+        "doc_count": 41,
+        "note_count": 39,
+        "brands": "一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_681ad54f000000000802797c|c_6895c2de000000002b02d429|c_691ac838000000003902c5d8|c_692d135a0000000016020329"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "超级好喝",
+        "doc_count": 34,
+        "note_count": 34,
+        "brands": "|一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_6871d080000000001100ee88|c_6871f7480000000001022dd1|c_6918a18800000000380293f1|c_692476d7000000000e036a02"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "哈哈哈哈哈",
+        "doc_count": 32,
+        "note_count": 32,
+        "brands": "一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_6894af3c000000002a00b9d6|c_68b562e9000000000a00adbd|c_691d98fb000000003900503e|c_692afdbc0000000039008f64"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "哈哈哈哈",
+        "doc_count": 33,
+        "note_count": 29,
+        "brands": "一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_6866f73e000000000f03d468|c_68aedb72000000003001b5d5|c_68b7027600000000300063ef|c_68c813060000000030011d1a"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "下次试试",
+        "doc_count": 30,
+        "note_count": 28,
+        "brands": "|一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_684ebc73000000000903bd87|c_68a9c8dc000000002700e0d8|c_693ee10d00000000140368a1|c_69468cda000000000e036155"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "我的最爱",
+        "doc_count": 28,
+        "note_count": 27,
+        "brands": "|一点点|喜茶|茉莉奶白|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_6821beec0000000003034cc6|c_68ef6d0a0000000033024c36|c_692d9924000000001403771d|c_696a289d000000000400343a"
+      },
+      {
+        "kind": "full_document_exact>=4",
+        "shared_normalized": "蔓越莓奶绿",
+        "doc_count": 37,
+        "note_count": 25,
+        "brands": "|一点点|蜜雪冰城|霸王茶姬",
+        "example_doc_ids": "c_6887731d000000001901f655|c_68a16b330000000030022705|c_68a1b08f0000000027006207|c_68bbc0b00000000030018b69"
+      }
+    ]
+  },
+  "interpretation": "The inherited conservative exact-text graph is reproducible. Same graph component is not semantic equivalence or same actual discussion. Full doc>=4 and any shared sentence>=12 bridge unrelated discussions via generic lines/boilerplate and transitive closure. No changed grouping or rescoring.",
+  "leakage_boundary": "No group/doc/norm overlap under declared grouping; absence of all semantic leakage is not proved. Grouping uses label-free all-source graph and is conservative. No private250 files opened."
+}

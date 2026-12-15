@@ -1,0 +1,13 @@
+{"record_id": "explicit", "doc_id": "DEMO_explicit", "text": "这杯奶茶太甜了，希望以后可以增加三分糖选项。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://explicit"}
+{"record_id": "neutral", "doc_id": "DEMO_neutral", "text": "今天和朋友一起路过这家店。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://neutral"}
+{"record_id": "implicit", "doc_id": "DEMO_implicit", "text": "每次喝到最后都剩下一大杯冰块。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://implicit"}
+{"record_id": "disagreement", "doc_id": "DEMO_disagreement", "text": "这杯奶茶太甜了，希望以后可以增加三分糖选项。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://disagreement"}
+{"record_id": "minority_advice", "doc_id": "DEMO_minority_advice", "text": "建议把吸管和杯盖做成更方便回收的材质。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://minority_advice"}
+{"record_id": "possible_unknown", "doc_id": "DEMO_possible_unknown", "text": "希望奶茶杯可以自动显示饮品的实时温度。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://possible_unknown"}
+{"record_id": "return", "doc_id": "DEMO_return", "text": "希望重新上架以前的桂花乌龙。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://return"}
+{"record_id": "taste", "doc_id": "DEMO_taste", "text": "这次奶茶味道不对，喝起来有股怪味。", "brand": "演示品牌", "source": "synthetic_functional_demo", "source_url": "demo://taste"}
+{"record_id": "empty", "doc_id": "DEMO_empty", "text": "", "brand": "演示品牌", "source": "synthetic_functional_demo"}
+{"record_id": "missing", "doc_id": "DEMO_missing"}
+{"record_id": "numeric", "text": 123}
+"invalid_record"
+{ malformed json

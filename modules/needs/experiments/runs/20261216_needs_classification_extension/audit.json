@@ -1,0 +1,213 @@
+{
+  "at": "2026-12-16T02:58:55.308220",
+  "source805_types": {
+    "": 520,
+    "期望": 9,
+    "痛点": 241,
+    "未满足": 28,
+    "建议": 7
+  },
+  "formal400_types": {
+    "痛点": 312,
+    "期望": 42,
+    "未满足": 41,
+    "建议": 5
+  },
+  "formal26_counts": {
+    "口味改进": 200,
+    "回归旧品": 61,
+    "配料升级": 7,
+    "包装改进": 2,
+    "降低价格": 12,
+    "分量不足": 12,
+    "减少甜度": 40,
+    "少冰选项": 4,
+    "甜度可选": 5,
+    "区域覆盖": 5,
+    "出餐速度": 6,
+    "服务改进": 10,
+    "奶香调整": 5,
+    "卫生问题": 1,
+    "品控稳定": 7,
+    "活动规则": 2,
+    "活动分流": 1,
+    "退款服务": 1,
+    "原料升级": 2,
+    "增加小料": 1,
+    "增加甜度": 2,
+    "咖啡因": 9,
+    "增加杯型": 1,
+    "原料新鲜": 1,
+    "降低热量": 1,
+    "产品缺货": 2
+  },
+  "cross_source_doc_overlap": 57,
+  "cross_source_normalized_exact_groups": 38,
+  "exact_conflict_groups": 4,
+  "near_duplicate_links": 1,
+  "merged_type_n": 644,
+  "merged_type_counts": {
+    "建议": {
+      "n": 10,
+      "groups": 3
+    },
+    "期望": {
+      "n": 47,
+      "groups": 18
+    },
+    "未满足": {
+      "n": 65,
+      "groups": 22
+    },
+    "痛点": {
+      "n": 522,
+      "groups": 206
+    }
+  },
+  "topic_n": 397,
+  "topic_counts": {
+    "产品缺货": {
+      "n": 2,
+      "groups": 2
+    },
+    "减少甜度": {
+      "n": 40,
+      "groups": 8
+    },
+    "出餐速度": {
+      "n": 6,
+      "groups": 6
+    },
+    "分量不足": {
+      "n": 12,
+      "groups": 4
+    },
+    "包装改进": {
+      "n": 2,
+      "groups": 2
+    },
+    "区域覆盖": {
+      "n": 5,
+      "groups": 3
+    },
+    "卫生问题": {
+      "n": 1,
+      "groups": 1
+    },
+    "原料升级": {
+      "n": 2,
+      "groups": 2
+    },
+    "原料新鲜": {
+      "n": 1,
+      "groups": 1
+    },
+    "口味改进": {
+      "n": 200,
+      "groups": 61
+    },
+    "咖啡因": {
+      "n": 9,
+      "groups": 4
+    },
+    "品控稳定": {
+      "n": 7,
+      "groups": 5
+    },
+    "回归旧品": {
+      "n": 59,
+      "groups": 14
+    },
+    "增加小料": {
+      "n": 1,
+      "groups": 1
+    },
+    "增加杯型": {
+      "n": 1,
+      "groups": 1
+    },
+    "增加甜度": {
+      "n": 2,
+      "groups": 2
+    },
+    "奶香调整": {
+      "n": 5,
+      "groups": 5
+    },
+    "少冰选项": {
+      "n": 4,
+      "groups": 3
+    },
+    "服务改进": {
+      "n": 9,
+      "groups": 7
+    },
+    "活动分流": {
+      "n": 1,
+      "groups": 1
+    },
+    "活动规则": {
+      "n": 2,
+      "groups": 2
+    },
+    "甜度可选": {
+      "n": 5,
+      "groups": 3
+    },
+    "退款服务": {
+      "n": 1,
+      "groups": 1
+    },
+    "配料升级": {
+      "n": 7,
+      "groups": 4
+    },
+    "降低价格": {
+      "n": 12,
+      "groups": 4
+    },
+    "降低热量": {
+      "n": 1,
+      "groups": 1
+    }
+  },
+  "group_sizes": [
+    [
+      "G0000",
+      327
+    ],
+    [
+      "G0747",
+      14
+    ],
+    [
+      "G0718",
+      6
+    ],
+    [
+      "G0722",
+      4
+    ],
+    [
+      "G0369",
+      3
+    ],
+    [
+      "G0495",
+      3
+    ],
+    [
+      "G0644",
+      3
+    ],
+    [
+      "G0703",
+      3
+    ]
+  ],
+  "private_holdout_opened": false,
+  "label_quality": "single-human / AI-assisted provenance; historical confirmed labels not double-human gold",
+  "merge_rule": "new derived version; exact same-label dedup, discard exact type/binary conflicts for type; discard exact theme/binary conflicts for retrieval; known scope exclusions removed; no relabel; doc/note/original conservative group/exact/near duplicate connected components",
+  "near_rule": "normalized char2-4 cosine>=.65 screening, sequence>=.92, length>=10 and length_ratio>=.85; group only, no automatic relabel",
+  "holdout_limit": "Private250 never opened; no new independent gold test. Existing public topic audit records contain no reserved-test exclusion among400; no additional claim of new holdout disjointness."
+}

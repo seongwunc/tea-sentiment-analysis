@@ -1,0 +1,112 @@
+{
+  "scope": "functional tests only; synthetic examples are not consumer data or accuracy evaluation",
+  "checks": [
+    {
+      "name": "default_and_optional_bert_loaded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resource_hashes_match",
+      "passed": true,
+      "detail": 32
+    },
+    {
+      "name": "type_labels_match",
+      "passed": true,
+      "detail": [
+        "建议",
+        "期望",
+        "未满足",
+        "痛点"
+      ]
+    },
+    {
+      "name": "formal26_and_index",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "single_positive_prediction",
+      "passed": true,
+      "detail": 0.5739781392682386
+    },
+    {
+      "name": "negative_skips_downstream",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "known_disagreement_retained",
+      "passed": true,
+      "detail": {
+        "rules": {
+          "prediction": "1",
+          "matched_rules": "explicit_expectation|taste_dissatisfaction",
+          "matched_evidence": "希望|太甜",
+          "suppressed_evidence": ""
+        },
+        "tfidf": {
+          "prediction": 1,
+          "probability_need": 0.5739781392682386
+        },
+        "bert_seed42": {
+          "prediction": 0,
+          "probability_need": 0.42937594652175903,
+          "logits": [
+            [
+              0.07547616958618164,
+              -0.20892150700092316
+            ]
+          ],
+          "device": "cpu",
+          "threshold": 0.5
+        }
+      }
+    },
+    {
+      "name": "four_type_candidates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "type_rejection_preserves_candidate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "topic_rejection_preserves_candidate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "legal_formal_candidates_only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_machine_unconfirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "versions_and_provenance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "invalid_records_explicit_errors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "repeat_same_process_exact",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "phase": "core",
+  "lda_bertopic": "Not used by default pipeline; prior transform checks referenced in parent verification.json, not rerun in stage1."
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": "d_stage1_v1",
+  "path_basis": "project root determined from this script location; relative references, no model copies",
+  "portable_standalone": false,
+  "resources": {
+    "binary_tfidf": {
+      "role": "需求有无主模型",
+      "version": "five_brand_baselines_v2/tfidf_lr/lr_02",
+      "required_in_default_pipeline": true,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261212_five_brand_baselines_v2/tfidf_lr/model.joblib",
+          "sha256": "cadd935a276d7aee0a358669073c6e22e5730ce061caf597145fe48e3e8c2d30",
+          "bytes": 952237
+        }
+      ]
+    },
+    "rules": {
+      "role": "分歧对照规则",
+      "version": "frozen_rules_v1",
+      "required_in_default_pipeline": true,
+      "files": [
+        {
+          "path": "modules/needs/experiments/needs_rule_baseline.py",
+          "sha256": "9706ef7ac4016e1f634dd3449696e0c255634fb0eb1f8b4e0a7da6005d3c8688",
+          "bytes": 4313
+        }
+      ]
+    },
+    "type_tfidf_lr": {
+      "role": "四类候选",
+      "version": "extension_20261216/type_tfidf_lr",
+      "required_in_default_pipeline": true,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/type_tfidf_lr.joblib",
+          "sha256": "4773bc28644deee66da6db8f9f43d9df93d6ec02e3dce432da25b7d06922c951",
+          "bytes": 1574101
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/type_selection.json",
+          "sha256": "28686cc18bbc6486ec9b7bc105f649287289666500594cde9851d38c58620710",
+          "bytes": 2621
+        }
+      ]
+    },
+    "topic_index": {
+      "role": "26类主题候选与原句证据",
+      "version": "extension_20261216/reference397",
+      "required_in_default_pipeline": true,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/topic_references.csv",
+          "sha256": "5a80a0f14a28f7f19941a4a96dcc344d5763a63a792c48de21d9dff56c3389a3",
+          "bytes": 160880
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/topic_reference_embeddings.npy",
+          "sha256": "636cfed9c3191b4c7ab6aec440c427b87bf5ac6103a2626694d32b2daea78691",
+          "bytes": 609920
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/topic_tfidf_index.joblib",
+          "sha256": "2f5a6d59e9b36c18c81274f6a13934f30c944e7a40646866dc7e066f2e01a8b1",
+          "bytes": 577757
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/formal26_labels.json",
+          "sha256": "e68387a582993d70aa9b1fb6528d841f3e504221032a2391436575a438d587ab",
+          "bytes": 494
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/topic_selection.json",
+          "sha256": "ec43d875aa7bde1b4572a5398e9f4e0e184b3c76384be5a5c3a9a6ef0ac9f61a",
+          "bytes": 757
+        }
+      ]
+    },
+    "semantic_encoder": {
+      "role": "固定MiniLM语义编码",
+      "version": "paraphrase-multilingual-MiniLM-L12-v2/local_snapshot",
+      "required_in_default_pipeline": true,
+      "files": [
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/1_Pooling/config.json",
+          "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+          "bytes": 190
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/config.json",
+          "sha256": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+          "bytes": 645
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/config_sentence_transformers.json",
+          "sha256": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8",
+          "bytes": 122
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/download_manifest.json",
+          "sha256": "ddc305fc6a8e606bdaa7b7b1df64119bae042ef586c03b5120d62acb9bc8584c",
+          "bytes": 319
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/model.safetensors",
+          "sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+          "bytes": 470641600
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/modules.json",
+          "sha256": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+          "bytes": 229
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/README.md",
+          "sha256": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23",
+          "bytes": 3888
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/sentence_bert_config.json",
+          "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f",
+          "bytes": 53
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/sha256.json",
+          "sha256": "7b8aa69c9317eafce8683281b8a21a0c26babf76fa7d41a879e3db266ca2defc",
+          "bytes": 1221
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/source_metadata.json",
+          "sha256": "93d00f4dbdc5b0ca69ef8de8e528d6c078f9946efd6380a0d350fcc736469612",
+          "bytes": 13885
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/special_tokens_map.json",
+          "sha256": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+          "bytes": 239
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/tokenizer.json",
+          "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+          "bytes": 9081518
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/tokenizer_config.json",
+          "sha256": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b",
+          "bytes": 526
+        },
+        {
+          "path": "modules/needs/experiments/pretrained/paraphrase-multilingual-MiniLM-L12-v2/unigram.json",
+          "sha256": "71b44701d7efd054205115acfa6ef126c5d2f84bd3affe0c59e48163674d19a6",
+          "bytes": 14763234
+        }
+      ]
+    },
+    "bert_comparator": {
+      "role": "可选二分类分歧对照",
+      "version": "bert_v4/seed42/selected_epoch1",
+      "required_in_default_pipeline": false,
+      "files": [
+        {
+          "path": "delivery_nonexistent_bert.bin",
+          "sha256": "e9115229a8149012e438b37b33a1fce5feaf01b3047259f86e124e44408932f8",
+          "bytes": 944
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/best_checkpoint/model.safetensors",
+          "sha256": "fd3c267063ef352c655f79392609258a20ae134a0c89de705540443a3fb45403",
+          "bytes": 409100240
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/best_checkpoint/special_tokens_map.json",
+          "sha256": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+          "bytes": 132
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/best_checkpoint/tokenizer.json",
+          "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+          "bytes": 439125
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/best_checkpoint/tokenizer_config.json",
+          "sha256": "42a16d6d6e24ee14d4b42a81e86cbc74a8c8e8565d770905c2b07c0798235570",
+          "bytes": 1278
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261212_five_brand_bert_v4/seed_42/best_checkpoint/vocab.txt",
+          "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+          "bytes": 109540
+        }
+      ]
+    },
+    "type_svm": {
+      "role": "非默认备选类型方法",
+      "version": "extension_20261216/type_tfidf_svm",
+      "required_in_default_pipeline": false,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/type_tfidf_svm.joblib",
+          "sha256": "a8046f401a34f9d743e246d58939a4c40caf67c92933049b9a8cc411e039201b",
+          "bytes": 1573969
+        }
+      ]
+    },
+    "type_embedding_lr": {
+      "role": "非默认备选类型方法",
+      "version": "extension_20261216/type_embedding_lr",
+      "required_in_default_pipeline": false,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/models/type_embedding_lr.joblib",
+          "sha256": "ac93aa1a6b105bd135439d0723976f2d9045d6f508ea16716af8c44c14c54054",
+          "bytes": 7064
+        }
+      ]
+    },
+    "legacy_predictor_code": {
+      "role": "直接复用原预测类及辅助函数",
+      "version": "extension_20261216/source_snapshot",
+      "required_in_default_pipeline": true,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/predict.py",
+          "sha256": "df2221acd1ab2657b792930052e88f425a9c66ab15e5fb0682778ddb8cd5e7ad",
+          "bytes": 8554
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/common.py",
+          "sha256": "04733ded26b826a5a4e4e800b1159b2fc201d4c1c6e5741b3b540dd8ef1b49ec",
+          "bytes": 2556
+        },
+        {
+          "path": "modules/needs/experiments/runs/20261216_needs_classification_extension/audit.py",
+          "sha256": "66e2d8ffe8d8478a3843e0da122e409ae31cd2749d5909f079861ec03cc2797b",
+          "bytes": 8559
+        }
+      ]
+    },
+    "lda": {
+      "role": "不参与默认预测链；新文本推断已在旧实验验证",
+      "version": "topics_v3/lda_k10_s42",
+      "required_in_default_pipeline": false,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/lda_k10_s42/model.joblib",
+          "sha256": "ec41471fd0bdd39aebf2b9e99064697e6fce7869f19c99cbb4cfd6717101bb0d",
+          "bytes": 131590
+        }
+      ]
+    },
+    "bertopic_main": {
+      "role": "不参与默认预测链；探索性主题",
+      "version": "topics_v3/bertopic_m25_s42_zh",
+      "required_in_default_pipeline": false,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m25_s42_zh/model.pkl",
+          "sha256": "88cccac8a606dea3f77dcd95b5f5eff4828683e3fa9f87f81d34f0bd34fb13bc",
+          "bytes": 675110
+        }
+      ]
+    },
+    "bertopic_fine": {
+      "role": "不参与默认预测链；探索性细分主题",
+      "version": "topics_v3/bertopic_m8_s42_zh",
+      "required_in_default_pipeline": false,
+      "files": [
+        {
+          "path": "modules/needs/experiments/runs/20261213_topics_v3/trials/bertopic_m8_s42_zh/model.pkl",
+          "sha256": "78ae7b60c0c434c43475958628923985a864877973d34bdb04d131871d186dc4",
+          "bytes": 707322
+        }
+      ]
+    }
+  },
+  "thresholds": {
+    "binary": 0.5,
+    "type_probability": 0.6,
+    "type_top2_margin": 0.15,
+    "semantic_cosine": 0.5,
+    "topic_top2_margin": 0.05
+  },
+  "thresholds_calibrated": false,
+  "default_type_method": "tfidf_lr",
+  "default_topic_method": "semantic_example_retrieval",
+  "binary_vote_override": false,
+  "human_confirmed": false
+}
