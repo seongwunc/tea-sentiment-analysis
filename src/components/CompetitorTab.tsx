@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
+import dashboardStyles from '../styles.css?inline';
 import { FilterState } from '../types';
 import { PlotlyChart } from './PlotlyChart';
 
@@ -61,7 +63,78 @@ interface CompetitorData {
 
 const DIM_KEYS = ['口味', '价格', '健康'] as const;
 
+const brandColors: Record<string, string> = {
+  '一点点': '#8bbbea', '蜜雪冰城': '#f7a17d', '喜茶': '#7dc9a5',
+  '霸王茶姬': '#e9cc80', '茉莉奶白': '#c4a1d5',
+};
+const brandColor = (brand: string) => brandColors[brand] ?? '#798880';
+
+type Slots = Record<'hero' | 'position' | 'reputation' | 'choices' | 'opinions', HTMLDivElement>;
+
 export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
+  const [frame, setFrame] = useState<HTMLIFrameElement | null>(null);
+  const [slots, setSlots] = useState<Slots | null>(null);
+
+  useEffect(() => {
+    const doc = frame?.contentDocument;
+    if (!frame || !doc) return;
+    const targets = {} as Slots;
+    for (const key of ['hero', 'position', 'reputation', 'choices', 'opinions'] as const) {
+      targets[key] = doc.createElement('div');
+      targets[key].dataset.systemSection = key;
+    }
+    const style = doc.createElement('style');
+    style.textContent = `
+      @scope ([data-system-section]) { ${dashboardStyles} }
+      html, body { background:#fff; overflow-y: clip; min-height: 0; }
+      .analysis-section table thead th, [data-system-section] table thead th { background:#deeee7; color:#174936; border-bottom:2px solid #a3c8b6 }
+      [data-system-section] .comp-grid-2 {grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+      [data-system-section] .comp-chart-box {min-width:0; background:white; border:1px solid #dbe6df; border-radius:12px}
+      [data-system-section] .comp-chart-title {color:#20533f; border-left:4px solid #7dc9a5; padding-left:10px}
+      [data-system-section] .filter-toggle.active {background:#20533f;color:white}
+      [data-system-section="hero"] {color:white;padding-bottom:1.4rem}
+      [data-system-section] .comp-section {margin-top:1rem}
+      [data-system-section] .comp-card-col {background:linear-gradient(145deg,#f3f9f6,#fff);border:1px solid #d6e6dd;border-radius:14px;padding:1.1rem}
+      [data-system-section] .comp-cards-3 {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;border:0;padding:0;margin:18px 0;overflow:visible}
+      [data-system-section] .comp-cards-3 > .comp-card-col {box-sizing:border-box;min-width:0;width:auto;height:auto;margin:0;padding:18px;border:1px solid #d6e6dd;overflow-wrap:anywhere}
+      [data-system-section] .comp-card-col strong {color:#194d38;font-variant-numeric:tabular-nums}
+    `;
+    doc.head.append(style);
+    targets.hero.className = 'wrap';
+    doc.querySelector('.hero')?.append(targets.hero);
+    const placeSections = () => {
+      for (const key of ['position', 'reputation', 'choices', 'opinions'] as const) {
+        const section = doc.getElementById(key === 'opinions' ? 'reputation' : key);
+        if (section && targets[key].parentElement !== section) section.append(targets[key]);
+      }
+    };
+    placeSections();
+    // The report rebuilds its sections when the view or filters change.
+    const observer = new MutationObserver(placeSections);
+    const results = doc.getElementById('brand-result');
+    if (results) observer.observe(results, { childList: true });
+    const resize = new ResizeObserver(() => {
+      frame.style.height = Math.ceil(doc.body.getBoundingClientRect().height) + 'px';
+    });
+    resize.observe(doc.body);
+    setSlots(targets);
+    return () => {
+      resize.disconnect();
+      observer.disconnect();
+      style.remove();
+      Object.values(targets).forEach(node => node.remove());
+    };
+  }, [frame]);
+
+  return <>
+    <iframe title="商品与品牌竞品分析" src="/api/modules/competitor/html"
+      scrolling="no" onLoad={event => setFrame(event.currentTarget)}
+      style={{ display: 'block', width: '100%', height: 700, border: 0 }} />
+    {slots && <BrandComparison filters={filters} slots={slots} />}
+  </>;
+};
+
+const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filters, slots }) => {
   const [data, setData] = useState<CompetitorData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -69,8 +142,17 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
   const [dimFilter, setDimFilter] = useState<string>('全部');
 
   useEffect(() => {
-    setFocusBrand(filters.mainBrand);
-  }, [filters.mainBrand]);
+    const select = slots.hero.ownerDocument.querySelector<HTMLSelectElement>('#focus');
+    if (!select) return;
+    const sync = () => setFocusBrand(select.value || filters.mainBrand);
+    if (Array.from(select.options).some(option => option.value === filters.mainBrand)) {
+      select.value = filters.mainBrand;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    sync();
+    select.addEventListener('change', sync);
+    return () => select.removeEventListener('change', sync);
+  }, [filters.mainBrand, slots]);
 
   useEffect(() => {
     let active = true;
@@ -117,19 +199,19 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
     if (!data) return [];
     const dims = ['口味', '价格', '健康', '包装', '服务', '门店', '营销', '品牌'];
     const scope = [filters.mainBrand, ...filters.competitors];
-    const selected = data.brandMetrics.filter((b) => scope.includes(b.brand));
+    const selected = data.brandMetrics.filter((b) => scope.includes(b.brand) || b.brand === focusBrand);
     const list = selected.length ? selected : data.brandMetrics;
-    const colors = ['#164232', '#b91c1c', '#2563eb', '#b45309', '#6d28d9'];
-    return list.map((b, idx) => {
+    return list.map((b) => {
       const vals = dims.map((d) => Number(((b.dims[d]?.rate || 0) * 100).toFixed(1)));
       return {
         type: 'scatterpolar',
+        opacity: b.brand === focusBrand ? 1 : 0.6,
         r: [...vals, vals[0]],
         theta: [...dims, dims[0]],
         name: b.brand,
-        line: { color: colors[idx % colors.length], width: b.brand === focusBrand ? 3 : 1.75 },
+        line: { color: brandColor(b.brand), width: b.brand === focusBrand ? 3 : 1.75 },
         fill: b.brand === focusBrand ? 'toself' : 'none',
-        fillcolor: 'rgba(22, 66, 50, 0.08)',
+        fillcolor: `rgba(${parseInt(brandColor(b.brand).slice(1, 3), 16)}, ${parseInt(brandColor(b.brand).slice(3, 5), 16)}, ${parseInt(brandColor(b.brand).slice(5), 16)}, 0.12)`,
       };
     });
   }, [data, filters.mainBrand, filters.competitors, focusBrand]);
@@ -155,7 +237,7 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
         x: [x0, x1],
         y: [y0, y1],
         mode: 'lines',
-        line: { width: 1.5 + (4.5 * e.weight) / maxW, color: 'rgba(22, 66, 50, 0.42)' },
+        line: { width: 1.5 + (4.5 * e.weight) / maxW, color: brandColor(e.source_brand) },
         hoverinfo: 'text',
         text: `${e.source_brand} → ${e.target_brand}（权重 ${e.weight}，${e.doc_count} 篇）`,
         showlegend: false,
@@ -173,7 +255,7 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
         arrowhead: 2,
         arrowsize: 1.05,
         arrowwidth: 1.5,
-        arrowcolor: 'rgba(22, 66, 50, 0.65)',
+        arrowcolor: brandColor(e.source_brand),
         text: '',
       });
     }
@@ -186,8 +268,9 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
       textposition: 'top center',
       textfont: { family: 'DM Sans, Noto Sans SC', size: 13, color: '#17231d' },
       marker: {
-        size: nodes.map((n) => (n === focusBrand ? 24 : 17)),
-        color: nodes.map((n) => (n === focusBrand ? '#b91c1c' : '#164232')),
+        size: nodes.map((n) => (n === focusBrand ? 28 : 17)),
+        line: { color: '#174936', width: nodes.map(n => n === focusBrand ? 3 : 0) },
+        color: nodes.map(brandColor),
       },
       hoverinfo: 'text',
       showlegend: false,
@@ -224,19 +307,11 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
   const pairRows = data.scopedPairs.length ? data.scopedPairs : data.pairs;
 
   return (
-    <div className="comp-page">
-      <header className="comp-hero">
-        <div className="comp-hero-top">
-          <div>
-            <span className="comp-kicker">Module 2 · 竞品分析</span>
-            <h2>茶饮品牌竞品对比与替代网络</h2>
-            <a href="/api/modules/competitor/html" target="_blank" rel="noopener noreferrer">打开商品与品牌竞品报告及模型评测 ↗</a>
-            <p>品牌方面口碑矩阵 · 比较句胜负证据 · 品牌替代指向流向</p>
-          </div>
+    <>
+      {createPortal(<div>
           <div style={{ fontSize: 13, color: '#cfe4d6' }} className="tabular">
             当前聚焦：{cur.brand} · 对比 {data.brandMetrics.length - 1} 品牌
           </div>
-        </div>
         <div className="comp-hero-stats">
           <div className="comp-hero-stat">
             <span>全样本声量</span>
@@ -255,9 +330,8 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
             <strong>{data.pairs.length.toLocaleString()}</strong>
           </div>
         </div>
-      </header>
-
-      <div className="comp-body">
+      </div>, slots.hero)}
+      {createPortal(
         <section className="comp-section">
           <div className="section-head-row">
             <div>
@@ -273,7 +347,14 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
                     key={b.brand}
                     type="button"
                     className={`filter-toggle ${b.brand === cur.brand ? 'active' : ''}`}
-                    onClick={() => setFocusBrand(b.brand)}
+                    aria-pressed={b.brand === cur.brand}
+                    onClick={() => {
+                      const select = slots.hero.ownerDocument.querySelector<HTMLSelectElement>('#focus');
+                      if (select) {
+                        select.value = b.brand;
+                        select.dispatchEvent(new Event('change', { bubbles: true }));
+                      }
+                    }}
                   >
                     {b.brand}
                   </button>
@@ -312,61 +393,8 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
             })}
           </div>
 
-          <div className="data-table-wrap">
-            <table className="data-table">
-              <thead>
-                <tr>
-                  <th>品牌</th>
-                  <th className="num">声量（份额）</th>
-                  <th className="num">口味正面率</th>
-                  <th className="num">价格正面率</th>
-                  <th className="num">健康正面率</th>
-                </tr>
-              </thead>
-              <tbody>
-                {data.brandMetrics
-                  .slice()
-                  .sort((a, b) => b.vol - a.vol)
-                  .map((r) => (
-                    <tr
-                      key={r.brand}
-                      style={{
-                        fontWeight: r.brand === cur.brand ? 600 : 400,
-                        background: r.brand === cur.brand ? '#f3f7f4' : undefined,
-                      }}
-                    >
-                      <td>{r.brand}</td>
-                      <td className="num">
-                        {r.vol.toLocaleString()}（{pct(r.share)}）
-                      </td>
-                      {DIM_KEYS.map((k) => {
-                        const v = r.dims[k];
-                        const bestRate = Math.max(
-                          ...data.brandMetrics.map((m) => (m.dims[k]?.n ? m.dims[k].rate : -1))
-                        );
-                        const isBest = v.n > 0 && v.rate === bestRate;
-                        return (
-                          <td
-                            key={k}
-                            className="num"
-                            style={
-                              isBest
-                                ? { color: 'var(--pos)', fontWeight: 600, background: 'var(--pos-bg)' }
-                                : undefined
-                            }
-                          >
-                            {v.n ? `${pct(v.rate)}（${v.n.toLocaleString()}）` : '—'}
-                          </td>
-                        );
-                      })}
-                    </tr>
-                  ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section className="comp-section">
+        </section>, slots.position)}
+      {createPortal(<section className="comp-section">
           <div className="section-head-row">
             <div>
               <div className="comp-section-kicker">02. 结构对比</div>
@@ -404,9 +432,8 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
               />
             </div>
           </div>
-        </section>
-
-        <section className="comp-section">
+        </section>, slots.reputation)}
+      {createPortal(<section className="comp-section">
           <div className="section-head-row">
             <div>
               <div className="comp-section-kicker">03. 比较证据</div>
@@ -456,9 +483,8 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
               </table>
             </div>
           )}
-        </section>
-
-        <section className="comp-section">
+        </section>, slots.choices)}
+      {createPortal(<section className="comp-section">
           <div className="section-head-row">
             <div>
               <div className="comp-section-kicker">04. 原声抽样</div>
@@ -519,8 +545,7 @@ export const CompetitorTab: React.FC<CompetitorTabProps> = ({ filters }) => {
               </table>
             </div>
           )}
-        </section>
-      </div>
-    </div>
+        </section>, slots.opinions)}
+    </>
   );
 };

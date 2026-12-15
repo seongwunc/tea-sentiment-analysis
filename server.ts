@@ -225,9 +225,15 @@ async function startServer() {
       (p) => scopeBrands.has(p.brand_a) && scopeBrands.has(p.brand_b)
     );
 
-    const sampleOpinions = ops
-      .filter((o) => scopeBrands.has(o.brand))
-      .slice(0, 120);
+    const opinionGroups = new Map<string, Set<string>>();
+    const sampleOpinions = ops.slice().sort((a, b) => b.date.localeCompare(a.date)).filter(o => {
+      const key = JSON.stringify([o.brand, o.dimension]);
+      const seen = opinionGroups.get(key) ?? new Set<string>();
+      if (!o.evidence.trim() || seen.size >= 18 || seen.has(o.evidence.trim())) return false;
+      seen.add(o.evidence.trim());
+      opinionGroups.set(key, seen);
+      return true;
+    });
 
     res.json({
       totalVol,
