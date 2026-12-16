@@ -1,6 +1,8 @@
 import { NEEDS_CHARTS_CSS, NEEDS_CHARTS_JS } from './needsChartsView.js';
 import { NEEDS_BUSINESS_CSS, NEEDS_BUSINESS_JS } from './needsBusinessView.js';
 import { DataStore, readTextFile } from './dataStore.js';
+import { buildFilteredMarketing } from './marketingFilters.js';
+import type { FilterParams } from './types.js';
 
 function escHtml(s: string): string {
   return String(s ?? '')
@@ -441,7 +443,7 @@ const MK_ENHANCE_JS = `
     var pick=document.getElementById('brand');
     var name=pick?pick.value:'';
     var rep=data&&data.brand_reports?data.brand_reports[name]:null;
-    var range=data&&data.audit&&data.audit.notes?data.audit.notes.date_range:null;
+    var range=!data?.initialBrand&&data?.audit?.notes?data.audit.notes.date_range:null;
     var parts=[];
     if(rep)parts.push(rep.event_count+' 个事件',rep.sample_event_count+' 个有样本');
     if(range&&range.length)parts.push(range[0]+' 至 '+range[range.length-1]);
@@ -454,14 +456,15 @@ const MK_ENHANCE_JS = `
     if(!ev||ev.evidence!=='sample'||!ev.counts)return;
     var c=ev.counts,sh=ev.note_share_7d,cells=[];
     var peak=ev.peak&&ev.peak.notes;
-    cells.push({label:'样本笔记',value:fmt.format(c.notes||0),sub:peak?'峰值 '+peak.date+' · '+fmt.format(peak.count)+' 篇':'事件期样本'});
-    cells.push({label:'关联评论',value:fmt.format(c.comments||0),sub:'含正文 '+fmt.format(c.comment_texts||0)+' 条'});
+    if(c.notes!=null)cells.push({label:'样本笔记',value:fmt.format(c.notes),sub:peak?'峰值 '+peak.date+' · '+fmt.format(peak.count)+' 篇':'事件期样本'});
+    if(c.comments!=null)cells.push({label:'关联评论',value:fmt.format(c.comments),sub:'含正文 '+fmt.format(c.comment_texts||0)+' 条'});
     var de=ev.comment_evidence;
-    cells.push({label:'直接提及评论',value:fmt.format(c.direct_comments||0),sub:de?'活动笔记内 '+fmt.format(de.direct_in_linked||0)+' 条':'正文命中活动词'});
+    if(c.direct_comments!=null)cells.push({label:'直接提及评论',value:fmt.format(c.direct_comments),sub:de?'活动笔记内 '+fmt.format(de.direct_in_linked||0)+' 条':'正文命中活动词'});
     if(sh&&sh.difference_pp!=null){
       var d=sh.difference_pp;
       cells.push({label:'讨论份额变化',value:(d>0?'+':'')+d.toFixed(1)+' pp',sub:pct.format(sh.before.share)+' → '+pct.format(sh.after.share)});
     }
+    if(!cells.length)return;
     var kpi=el('div','enh-kpis');
     cells.forEach(function(cell){
       var box=el('div','enh-kpi');
@@ -485,24 +488,49 @@ const MK_ENHANCE_JS = `
     var fresh=holder.querySelector('.mk-conclusions');
     if(fresh)node.replaceWith(fresh);
   }
+  function updateFilteredConclusion(){
+    var node=document.getElementById('mk-filtered-conclusion');
+    if(!node)return;
+    var ev=activeEvent();
+    var labels={notes:'活动笔记',comments:'关联评论',direct_comments:'直接提及评论'};
+    var changes=[];
+    for(var kind of data.availableKinds){
+      var p=ev?.periods?.[kind];
+      if(p?.average_before!=null && p.average_after!=null){
+        changes.push(labels[kind]+'日均 '+p.average_before.toFixed(2)+' → '+p.average_after.toFixed(2));
+      }
+    }
+    node.hidden=ev?.evidence!=='sample';
+    if(node.hidden)return;
+    var text=changes.length ? changes.join('，')+'。这些变化描述当前样本。' : '当前筛选缺少完整的前后 7 天观测，仍可查看已观察到的日期和原文。';
+    node.replaceChildren(el('h2',null,'筛选后的复盘结论'),el('p',null,text));
+  }
   var pick=document.getElementById('brand');
   if(pick){pick.addEventListener('change',applyBrandConclusions);}
   function enhance(){
     buildKpis();
     applyBrandConclusions();
+    updateFilteredConclusion();
     updateHero();
   }
-  new MutationObserver(function(){setTimeout(enhance,40);}).observe(report,{childList:true});
+  new MutationObserver(function(records){
+    if(records.some(function(record){
+      return Array.from(record.addedNodes).some(function(node){return node.nodeType===1&&!node.classList.contains('enh-kpis');});
+    }))setTimeout(enhance,40);
+  }).observe(report,{childList:true});
   enhance();
 })();
 `;
 
-export function getEnhancedMarketingHtml(store: DataStore): string {
+export function getEnhancedMarketingHtml(store: DataStore, filters?: FilterParams): string {
   const raw = readTextFile('modules/marketing/output/marketing_report.html');
   if (!raw) return '<p>营销复盘报告未找到。</p>';
 
   const md = store.marketingData;
   if (!md || !Array.isArray(md.events)) return raw;
+
+  const payload = `<style data-mk-enhance="1">${MK_ENHANCE_CSS}</style><script>${MK_ENHANCE_JS}</script>`;
+  if (filters) return attachMarketingFilters(raw, store, filters).replace('</body>', () => payload + '</body>');
 
   const metrics: ReturnType<typeof buildEventMetric>[] = [];
   const publicCounts: Record<string, number> = {};
@@ -557,6 +585,48 @@ export function getEnhancedMarketingHtml(store: DataStore): string {
     out = out.replace('<main class="wrap">', '<main class="wrap">' + preamble);
   }
 
-  const payload = `<style data-mk-enhance="1">${MK_ENHANCE_CSS}</style><script>${MK_ENHANCE_JS}</script>`;
   return out.includes('</body>') ? out.replace('</body>', payload + '</body>') : out + payload;
+}
+
+function attachMarketingFilters(raw: string, store: DataStore, filters: FilterParams): string {
+  const filtered = buildFilteredMarketing(store, filters);
+  const archive = filtered.archivedEvents.length ? `<details class="card audit"><summary>所选品牌的历史公开案例</summary><ul>${filtered.archivedEvents.map((event) => {
+    const node = event.nodes[0];
+    const link = node && /^https?:\/\//i.test(node.url)
+      ? ` · <a href="${escHtml(node.url)}" target="_blank" rel="noopener noreferrer">${escHtml(node.source)}</a>` : '';
+    return `<li>${escHtml(event.date)} · ${escHtml(event.title)}${link}</li>`;
+  }).join('')}</ul></details>` : '';
+  const data = JSON.stringify({ ...filtered, audit: store.marketingData.audit }).replace(/</g, '\\u003c');
+  return raw
+    .replace(/(<script[^>]*id="report-data"[^>]*>)[\s\S]*?(<\/script>)/, (_match, open, close) => open + data + close)
+    .replace('<div class="toolbar">', '<div class="toolbar" style="display:none">')
+    .replace('<div id="brand-overview"></div>', '<section id="mk-filtered-conclusion" class="mk-conclusions" hidden></section><div id="brand-overview"></div>')
+    .replace('<div id="report"></div>', () => '<div id="report"></div>' + archive)
+    .replace("let metric = 'notes';", 'const metricKinds = data.availableKinds;\nconst firstMetric = metricKinds[0];\nlet metric = firstMetric;')
+    .replaceAll("metric='notes'", 'metric=firstMetric')
+    .replaceAll(/for\s*\(const \[kind,label\] of Object\.entries\((kindName|switchName)\)\)\s*\{/g,
+      '$&\n    if (!metricKinds.includes(kind)) continue;')
+    .replace('这个品牌暂无已纳入的营销事件。', '当前日期与该品牌已纳入的事件观察期没有重合。可调整顶部品牌或时间窗口。')
+    .replace('上线前后各取 7 天，上线日单列。各天有同品牌样本或已知采集日历时，计算差值和日均。',
+      '上线前后各取 7 天，上线日单列。当前筛选覆盖完整前后窗口且每天有同品牌样本时，计算差值和日均。')
+    .replace("body.append(cellRow([label,...columns,periods.difference > 0 ? '+'+valueText(periods.difference) : valueText(periods.difference)]));",
+      `const change = element('div', periods.difference > 0 ? '+'+valueText(periods.difference) : valueText(periods.difference));
+    if (periods.difference != null) {
+      const base = periods.before.count;
+      const lift = base ? 100 * periods.difference / base : null;
+      change.append(element('small', lift === null ? '基期为 0，仅展示绝对差' : (lift > 0 ? '+' : '') + lift.toFixed(1) + '%'));
+    }
+    body.append(cellRow([label,...columns,change]));`)
+    .replace('活动笔记和品牌总笔记使用同一品牌归属口径。', '分子和分母均按数据底座主品牌统计。')
+    .replace('按品牌归属统计样本', '按数据底座主品牌统计样本')
+    .replace('数据口径与导入结果', '原始营销语料与采集核对')
+    .replace('second.append(metricsTable(event),feedbackCard(event));',
+      "second.append(metricsTable(event)); if (metricKinds.includes('comments')) second.append(feedbackCard(event));")
+    .replace('report.replaceChildren(title,grid,attentionCard(event),second,brandCard(event));',
+      `report.replaceChildren(title,grid);
+  if (metricKinds.includes('notes')) report.append(attentionCard(event));
+  report.append(second);
+  if (event.brands.length > 1) report.append(brandCard(event));`)
+    .replace(/notice\.textContent = \{[\s\S]*?\}\[data\.mode\];/,
+      'notice.textContent = data.filterLabel + "。活动数据使用消费者样本，并随顶部筛选重算。";');
 }

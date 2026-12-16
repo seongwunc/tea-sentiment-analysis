@@ -290,6 +290,7 @@ export function getDataStore(): DataStore {
       brand_primary: r.brand_primary || '', brands: r.brands_all || '', products: r.products || '',
       categories: r.categories || '', likes: Number(r.likes || 0), ip_region: r.ip_region || '',
       text_clean: r.text_clean || '', is_low_info: Number(r.is_low_info), is_dup_text: Number(r.is_dup_text),
+      is_official: Number(r.is_official), is_ad: Number(r.is_ad),
     };
     if (![0, 1].includes(doc.is_low_info) || ![0, 1].includes(doc.is_dup_text)) throw new Error(`Invalid A quality flags: ${r.doc_id}`);
     docMap.set(doc.doc_id, doc);

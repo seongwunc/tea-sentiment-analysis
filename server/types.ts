@@ -25,6 +25,8 @@ export interface DocRecord {
   text_clean: string;
   is_low_info: number;
   is_dup_text: number;
+  is_official?: number;
+  is_ad?: number;
 }
 
 export interface SentimentRow {
