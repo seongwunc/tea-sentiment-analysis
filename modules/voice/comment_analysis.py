@@ -23,6 +23,8 @@ STATUS = "分析状态"
 SENTIMENT = "整体情感"
 SCORE = "情感分数"
 CONFIDENCE = "模型置信度"
+REVIEW = "复核提示"
+REVIEW_THRESHOLD = 0.50
 ASPECT = "提及方面"
 ASPECT_SENTIMENT = "方面情感"
 ANALYZED = "已分析"
@@ -114,6 +116,7 @@ def analyze_comments(cleaned, model, on_progress=None):
         SENTIMENT: "",
         SCORE: np.nan,
         CONFIDENCE: np.nan,
+        REVIEW: "",
         ASPECT: "",
         ASPECT_SENTIMENT: "",
     })
@@ -127,7 +130,9 @@ def analyze_comments(cleaned, model, on_progress=None):
         predictions, scores, confidence = model.predict_sentiment(batch)
         result.loc[indices, SENTIMENT] = [SENTIMENT_LABELS[I2S[value]] for value in predictions]
         result.loc[indices, SCORE] = np.round(scores, 4)
-        result.loc[indices, CONFIDENCE] = np.round(confidence, 4)
+        rounded_confidence = np.round(confidence, 4)
+        result.loc[indices, CONFIDENCE] = rounded_confidence
+        result.loc[indices, REVIEW] = np.where(rounded_confidence < REVIEW_THRESHOLD, "建议复核", "")
         aspects = batch.map(predict_aspects)
         result.loc[indices, ASPECT] = aspects.map(lambda values: " | ".join(values)).to_numpy()
         result.loc[indices, ASPECT_SENTIMENT] = aspects.map(

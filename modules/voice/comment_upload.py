@@ -27,7 +27,9 @@ def analyze_table(frame, column):
             "labelCount": len(labels),
             "labelSources": sorted(set(labels.get("label_source", [])) - {""}),
             "labelVersion": hashlib.sha256(labels_bytes).hexdigest()[:12],
+            "reviewThreshold": analysis.REVIEW_THRESHOLD,
         },
+        "reviewCount": int(rows[analysis.REVIEW].ne("").sum()),
         "total": len(rows),
         "statuses": rows[analysis.STATUS].value_counts().to_dict(),
         "sentiments": rows[analysis.SENTIMENT].value_counts()
