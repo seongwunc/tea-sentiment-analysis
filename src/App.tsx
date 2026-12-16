@@ -645,9 +645,17 @@ export const App: React.FC = () => {
           <div className="module-stage" key="marketing">
             <div className="module-frame-shell">
               <AutoIframe
-                src="/api/modules/marketing/html"
+                src={'/api/modules/marketing/html?' + new URLSearchParams({
+                  mainBrand: filters.mainBrand,
+                  competitors: filters.competitors.join('|'),
+                  start: filters.dateRange[0],
+                  end: filters.dateRange[1],
+                  categories: filters.categories.join('|'),
+                  docType: filters.docType,
+                  validOnly: String(filters.validOnly),
+                })}
                 title="营销分析复盘报告"
-                minHeight={1600}
+                minHeight={650}
               />
             </div>
           </div>
