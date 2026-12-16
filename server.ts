@@ -349,10 +349,17 @@ async function startServer() {
     });
   });
 
-  app.get('/api/modules/marketing/html', (_req, res) => {
+  app.get('/api/modules/marketing/html', (req, res) => {
     const store = getDataStore();
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.send(getEnhancedMarketingHtml(store));
+    const { mainBrand, competitors, start, end, categories, validOnly, docType } = req.query;
+    const date = (value: unknown) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : '';
+    const filters = typeof mainBrand === 'string' ? normalizeParams({
+      mainBrand, docType, validOnly: validOnly !== 'false', dateRange: [date(start), date(end)],
+      competitors: typeof competitors === 'string' ? [...new Set(competitors.split('|'))] : [],
+      categories: typeof categories === 'string' ? categories.split('|') : [],
+    }, store) : undefined;
+    res.send(getEnhancedMarketingHtml(store, filters));
   });
 
   app.post('/api/report', (req, res) => {
