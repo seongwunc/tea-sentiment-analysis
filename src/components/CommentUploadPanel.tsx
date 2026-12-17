@@ -23,12 +23,14 @@ interface CommentRow {
   整体情感: string;
   情感分数: number | null;
   模型置信度: number | null;
+  复核提示: string;
   提及方面: string;
   方面情感: string;
 }
 
 interface CommentResult {
-  model: { name: string; labelCount: number; labelSources: string[]; labelVersion: string };
+  model: { name: string; labelCount: number; labelSources: string[]; labelVersion: string; reviewThreshold: number };
+  reviewCount: number;
   total: number;
   statuses: Record<string, number>;
   sentiments: Record<(typeof LABELS)[number], number>;
@@ -74,9 +76,11 @@ export function CommentUploadPanel() {
   const [aspectSentiment, setAspectSentiment] = useState('');
   const [lowConfidenceFirst, setLowConfidenceFirst] = useState(false);
   const [page, setPage] = useState(0);
+  const [reviewOnly, setReviewOnly] = useState(false);
   const filtered = useMemo(() => {
     const query = keyword.trim().toLowerCase();
     const rows = (result?.rows ?? []).filter((row) => {
+      if (reviewOnly && !row.复核提示) return false;
       if (sentiment && (sentiment === '跳过' ? row.分析状态 === '已分析' : row.整体情感 !== sentiment)) return false;
       if (query && !row.原文.toLowerCase().includes(query)) return false;
       if (!aspect && !aspectSentiment) return true;
@@ -87,7 +91,7 @@ export function CommentUploadPanel() {
     });
     if (lowConfidenceFirst) rows.sort((a, b) => (a.模型置信度 ?? 2) - (b.模型置信度 ?? 2));
     return rows;
-  }, [result, keyword, sentiment, aspect, aspectSentiment, lowConfidenceFirst]);
+  }, [result, keyword, sentiment, aspect, aspectSentiment, lowConfidenceFirst, reviewOnly]);
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
 
   async function inspect(nextFile: File, sheet?: string) {
@@ -126,6 +130,7 @@ export function CommentUploadPanel() {
       setAspect('');
       setAspectSentiment('');
       setLowConfidenceFirst(false);
+      setReviewOnly(false);
       setPage(0);
       setResult(nextResult);
     } catch (cause) {
@@ -149,6 +154,7 @@ export function CommentUploadPanel() {
         </label>
         <button className="btn btn-ghost" disabled={!!pending} type="button" onClick={() => void inspect(new File([
           '评论内容\n这个茶很好喝，茶香浓\n价格有点贵\n请问几点营业\n哈哈\n',
+          '这个包装很好看，但是茶有点苦\n口味还行，就是价格不太划算\n',
         ], '示例评论.csv'))}>载入示例</button>
         {table && table.sheets.length > 1 && (
           <label>工作表
@@ -213,7 +219,12 @@ export function CommentUploadPanel() {
 
           <details className="comment-review">
             <summary>查看逐条结果</summary>
+            <p>建议复核 {result.reviewCount.toLocaleString()} 条。最高类别概率低于 {result.model.reviewThreshold.toFixed(2)} 时标记，情感分布仍按模型原预测统计。</p>
             <div className="comment-controls">
+              <label><span className="checkbox-row"><input type="checkbox" checked={reviewOnly} onChange={(event) => {
+                setReviewOnly(event.target.checked);
+                setPage(0);
+              }} /> 仅看建议复核</span></label>
               <label>搜索原文<input value={keyword} onChange={(event) => { setKeyword(event.target.value); setPage(0); }} /></label>
               <label>整体情感<select value={sentiment} onChange={(event) => { setSentiment(event.target.value); setPage(0); }}>
                 <option value="">全部</option>
@@ -235,10 +246,11 @@ export function CommentUploadPanel() {
             </div>
             <div className="data-table-wrap">
               <table className="data-table">
-                <thead><tr><th>序号</th><th>评论</th><th>情感</th><th>置信度</th><th>方面情感</th></tr></thead>
+                <thead><tr><th>序号</th><th>评论</th><th>情感</th><th>置信度</th><th>复核提示</th><th>方面情感</th></tr></thead>
                 <tbody>{filtered.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE).map((row) => (
                   <tr key={row.导入序号}><td>{row.导入序号}</td><td className="comment-text">{row.原文}</td>
-                    <td>{row.整体情感 || row.分析状态}</td><td>{row.模型置信度?.toFixed(2) ?? '—'}</td>
+                    <td>{row.整体情感 || row.分析状态}</td><td>{row.模型置信度?.toFixed(4) ?? '—'}</td>
+                    <td>{row.复核提示 || '—'}</td>
                     <td>{row.提及方面 ? row.提及方面.split(' | ').map((name, index) =>
                       `${name}（${row.方面情感.split(' | ')[index]}）`).join('、') : '—'}</td></tr>
                 ))}</tbody>
