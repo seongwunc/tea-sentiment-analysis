@@ -12,11 +12,12 @@ import { AiInsightData, BootstrapData, FilterState } from './types';
 import { AutoIframe } from './components/AutoIframe';
 import { NeedsBusinessPage } from './components/NeedsBusinessPage';
 import { CompetitorTab } from './components/CompetitorTab';
+import { EventTracker } from './components/EventTracker';
 import { CommentUploadPanel } from './components/CommentUploadPanel';
 import { VoiceArtifactsPanel } from './components/VoiceArtifactsPanel';
 import { ReportModal } from './components/ReportModal';
 
-type TabKey = 'voice' | 'competitor' | 'needs' | 'marketing' | 'comments';
+type TabKey = 'voice' | 'competitor' | 'needs' | 'marketing' | 'comments' | 'events';
 
 interface LiveSummary {
   filteredCount: number;
@@ -308,6 +309,7 @@ export const App: React.FC = () => {
             >
               评论分析
             </button>
+            <button type="button" role="tab" className="nav-link-btn" aria-selected={activeTab === 'events'} onClick={() => setActiveTab('events')}>舆情追踪</button>
           </nav>
 
           <div className="topbar-cta">
@@ -660,6 +662,7 @@ export const App: React.FC = () => {
             </div>
           </div>
         )}
+        {activeTab === 'events' && <div className="module-stage" key="events"><EventTracker filters={filters} /></div>}
         <div hidden={activeTab !== 'comments'}>
           <CommentUploadPanel />
         </div>
