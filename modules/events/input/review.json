@@ -1,0 +1,34 @@
+{
+  "alt-csr-202602": {
+    "69a05dc1000000001a035231": "context",
+    "69a2bc590000000028008496": "direct",
+    "69a5264d000000001d0126f2": "exclude"
+  },
+  "molly-lv-202607": {
+    "6a4a67be00000000080246ec": "context",
+    "6a4951ff000000000702f855": "context"
+  },
+  "mixue-price-202609": {
+    "6ad095eb0000000013019861": "exclude",
+    "6aa24b280000000028035bc7": "context",
+    "6ab222e7000000003703aafa": "context",
+    "6ad63b5f00000000290133ad": "context"
+  },
+  "heytea-noodles-202611": {
+    "6afc2d62000000002b0108c1": "context",
+    "6afeae49000000001802a865": "context"
+  },
+  "alt-food-202606": {
+    "6a377f07000000001003f94a": "exclude",
+    "6a3b64940000000007021421": "context",
+    "6a3bed4b000000000f01f8d3": "context",
+    "6a3c0c73000000001c025d36": "context",
+    "6a3c97e200000000060303b3": "direct",
+    "6a3cc732000000001101cd12": "context",
+    "6a4cd09a000000000f016ad4": "context"
+  },
+  "chagee-bogo-202610": {
+    "6acc54d300000000140339c8": "direct",
+    "6acd062500000000180132c2": "context"
+  }
+}
