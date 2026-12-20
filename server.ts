@@ -362,6 +362,13 @@ async function startServer() {
     res.send(getEnhancedMarketingHtml(store, filters));
   });
 
+  app.get('/api/events/snapshot', (_req, res) => {
+    const file = path.join(ROOT, 'modules/events/output/events.json');
+    if (!fs.existsSync(file)) { res.status(503).json({error:'事件快照缺失'}); return; }
+    res.setHeader('Cache-Control', 'no-store');
+    res.sendFile(file);
+  });
+
   app.post('/api/report', (req, res) => {
     const store = getDataStore();
     const params = normalizeParams(req.body, store);
