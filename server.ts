@@ -176,21 +176,16 @@ async function startServer() {
   app.post('/api/competitor/data', (req, res) => {
     const store = getDataStore();
     const params = normalizeParams(req.body, store);
-    const [startDate, endDate] = params.dateRange;
-
-    const ops = store.brandOpinions.filter((o) => {
-      if (params.docType === '笔记' && o.doc_type !== 'note') return false;
-      if (params.docType === '评论' && o.doc_type !== 'comment') return false;
-      if (o.date && (o.date < startDate || o.date > endDate)) return false;
-      return true;
-    });
-
-    const totalVol = store.brandSummary.reduce((s, r) => s + r.docs, 0);
+    const scopeBrands = new Set([params.mainBrand, ...params.competitors]);
+    const documents = filterDocs(store, params);
+    const ids = new Set(documents.map(d => d.doc_id));
+    const ops = store.brandOpinions.filter(o => ids.has(o.doc_id) && scopeBrands.has(o.brand));
+    const totalVol = documents.filter(d => scopeBrands.has(d.brand_primary)).length;
     const dimList = ['口味', '价格', '健康', '包装', '服务', '门店', '营销', '品牌'] as const;
 
-    const brandMetrics = BRANDS.map((brand) => {
-      const sumRow = store.brandSummary.find((r) => r.brand === brand);
-      const vol = sumRow ? sumRow.docs : 0;
+    const brandMetrics = [...scopeBrands].map(brand => {
+      const rows = documents.filter(d => d.brand_primary === brand);
+      const vol = rows.length;
       const share = totalVol ? vol / totalVol : 0;
       const bOps = ops.filter((o) => o.brand === brand);
       const dims: Record<string, { n: number; pos: number; neg: number; neu: number; rate: number }> = {};
@@ -215,24 +210,27 @@ async function startServer() {
       return {
         brand,
         vol,
-        notes: sumRow?.notes || 0,
-        comments: sumRow?.comments || 0,
-        validDocs: sumRow?.valid_docs || 0,
+        notes: rows.filter(d => d.doc_type === 'note').length,
+        comments: rows.filter(d => d.doc_type === 'comment').length,
+        validDocs: rows.filter(d => !d.is_low_info && !d.is_dup_text).length,
         share,
         dims,
       };
     });
 
-    const scopeBrands = new Set([params.mainBrand, ...params.competitors]);
-    const scopedPairs = store.pairs.filter(
-      (p) => scopeBrands.has(p.brand_a) && scopeBrands.has(p.brand_b)
-    );
+    const scopedPairs = store.pairs.filter(p => ids.has(p.doc_id) &&
+      scopeBrands.has(p.brand_a) && scopeBrands.has(p.brand_b));
+    const edges = store.edges.filter(e => scopeBrands.has(e.source_brand) && scopeBrands.has(e.target_brand))
+      .map(e => {
+        const retained = [...new Set(e.evidence_doc_ids.split('|').filter(id => ids.has(id)))];
+        return { ...e, doc_count: retained.length, weight: retained.length, evidence_doc_ids: retained.join('|') };
+      }).filter(e => e.doc_count > 0);
 
     const opinionGroups = new Map<string, Set<string>>();
     const sampleOpinions = ops.slice().sort((a, b) => b.date.localeCompare(a.date)).filter(o => {
-      const key = JSON.stringify([o.brand, o.dimension]);
+      const key = JSON.stringify([o.brand, o.dimension, o.sentiment]);
       const seen = opinionGroups.get(key) ?? new Set<string>();
-      if (!o.evidence.trim() || seen.size >= 18 || seen.has(o.evidence.trim())) return false;
+      if (!o.evidence.trim() || seen.has(o.evidence.trim())) return false;
       seen.add(o.evidence.trim());
       opinionGroups.set(key, seen);
       return true;
@@ -242,9 +240,9 @@ async function startServer() {
       totalVol,
       brandMetrics,
       aspectOrder: [...ASPECT_ORDER],
-      pairs: store.pairs,
+      pairs: scopedPairs,
       scopedPairs,
-      edges: store.edges,
+      edges,
       aspectNet: store.aspectNet,
       brandMonth: store.brandMonth,
       opinionsCount: ops.length,

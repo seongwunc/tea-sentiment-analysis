@@ -61,6 +61,8 @@ interface CompetitorData {
   }>;
 }
 
+const reviewedPreference: Record<string,string> = {"P001": "a", "P002": "b", "P003": "b", "P004": "a", "P006": "a", "P007": "b", "P013": "b", "P015": "a", "P016": "a", "P017": "a"};
+
 const DIM_KEYS = ['口味', '价格', '健康'] as const;
 
 const brandColors: Record<string, string> = {
@@ -139,20 +141,14 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [focusBrand, setFocusBrand] = useState<string>(filters.mainBrand);
+  const [quoteLimit, setQuoteLimit] = useState(10);
+  const [polarity, setPolarity] = useState('全部');
   const [dimFilter, setDimFilter] = useState<string>('全部');
 
   useEffect(() => {
-    const select = slots.hero.ownerDocument.querySelector<HTMLSelectElement>('#focus');
-    if (!select) return;
-    const sync = () => setFocusBrand(select.value || filters.mainBrand);
-    if (Array.from(select.options).some(option => option.value === filters.mainBrand)) {
-      select.value = filters.mainBrand;
-      select.dispatchEvent(new Event('change', { bubbles: true }));
-    }
-    sync();
-    select.addEventListener('change', sync);
-    return () => select.removeEventListener('change', sync);
-  }, [filters.mainBrand, slots]);
+    slots.hero.ownerDocument.dispatchEvent(new CustomEvent('competitor:scope', { detail: filters }));
+    setFocusBrand(filters.mainBrand);
+  }, [filters, slots]);
 
   useEffect(() => {
     let active = true;
@@ -201,15 +197,18 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
     const scope = [filters.mainBrand, ...filters.competitors];
     const selected = data.brandMetrics.filter((b) => scope.includes(b.brand) || b.brand === focusBrand);
     const list = selected.length ? selected : data.brandMetrics;
-    return list.map((b) => {
-      const vals = dims.map((d) => Number(((b.dims[d]?.rate || 0) * 100).toFixed(1)));
+    return list.map((b, index) => {
+      const vals = dims.map((d) => b.dims[d]?.n ? Number((b.dims[d].rate * 100).toFixed(1)) : null);
       return {
         type: 'scatterpolar',
-        opacity: b.brand === focusBrand ? 1 : 0.6,
+        mode: 'lines+markers',
+        marker: { size: b.brand === focusBrand ? 8 : 6, symbol: ['circle','square','diamond','triangle-up','cross'][index % 5], line: {color:'#40584b',width:1} },
+        customdata: [...dims,dims[0]].map(dim=>b.dims[dim]?.n ?? 0),
+        hovertemplate: '%{theta}：%{r:.1f}% · %{customdata} 条评价<extra>'+b.brand+'</extra>',
         r: [...vals, vals[0]],
         theta: [...dims, dims[0]],
         name: b.brand,
-        line: { color: brandColor(b.brand), width: b.brand === focusBrand ? 3 : 1.75 },
+        line: { color: brandColor(b.brand), width: b.brand === focusBrand ? 4 : 2.5, dash: b.brand === focusBrand ? 'solid' : ['dash','dot','dashdot'][index % 3] },
         fill: b.brand === focusBrand ? 'toself' : 'none',
         fillcolor: `rgba(${parseInt(brandColor(b.brand).slice(1, 3), 16)}, ${parseInt(brandColor(b.brand).slice(3, 5), 16)}, ${parseInt(brandColor(b.brand).slice(5), 16)}, 0.12)`,
       };
@@ -217,10 +216,15 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
   }, [data, filters.mainBrand, filters.competitors, focusBrand]);
 
   const networkData = useMemo(() => {
-    if (!data?.edges?.length) return { traces: [], annotations: [] };
-    const nodes = Array.from(
-      new Set(data.edges.flatMap((e) => [e.source_brand, e.target_brand]))
-    );
+    if (!data) return { traces: [], annotations: [] };
+    const nodes = data.brandMetrics.map(b => b.brand);
+    const wins = new Map(nodes.map(brand => [brand, 0]));
+    for (const pair of data.scopedPairs) {
+      const direction = reviewedPreference[pair.pair_id];
+      const winner = direction === 'a' ? pair.brand_a : direction === 'b' ? pair.brand_b : null;
+      if (winner) wins.set(winner, (wins.get(winner) ?? 0) + 1);
+    }
+    const strength = (brand: string) => Math.sqrt((wins.get(brand) ?? 0) / Math.max(1, ...wins.values()));
     const pos: Record<string, [number, number]> = {};
     nodes.forEach((n, i) => {
       const angle = (2 * Math.PI * i) / nodes.length;
@@ -239,7 +243,7 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
         mode: 'lines',
         line: { width: 1.5 + (4.5 * e.weight) / maxW, color: brandColor(e.source_brand) },
         hoverinfo: 'text',
-        text: `${e.source_brand} → ${e.target_brand}（权重 ${e.weight}，${e.doc_count} 篇）`,
+        text: `${e.source_brand} → ${e.target_brand}（${e.doc_count} 篇来源文档）`,
         showlegend: false,
       });
       annotations.push({
@@ -264,11 +268,11 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
       x: nodes.map((n) => pos[n][0]),
       y: nodes.map((n) => pos[n][1]),
       mode: 'markers+text',
-      text: nodes,
+      text: nodes.map(n => n + ' · ' + wins.get(n) + ' 条'),
       textposition: 'top center',
-      textfont: { family: 'DM Sans, Noto Sans SC', size: 13, color: '#17231d' },
+      textfont: { family: 'DM Sans, Noto Sans SC', size: nodes.map(n => 12 + 4 * strength(n)), color: '#17231d' },
       marker: {
-        size: nodes.map((n) => (n === focusBrand ? 28 : 17)),
+        size: nodes.map(n => 15 + 28 * strength(n)),
         line: { color: '#174936', width: nodes.map(n => n === focusBrand ? 3 : 0) },
         color: nodes.map(brandColor),
       },
@@ -299,12 +303,14 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
   const cur = data.brandMetrics.find((b) => b.brand === focusBrand) || data.brandMetrics[0];
   const pct = (r: number) => `${(r * 100).toFixed(1)}%`;
 
-  const filteredOpinions = data.sampleOpinions
-    .filter((o) => o.brand === focusBrand)
-    .filter((o) => dimFilter === '全部' || o.dimension === dimFilter)
-    .slice(0, 18);
+  const dimensions = dimFilter === '全部' ? Object.values(cur.dims) : [cur.dims[dimFilter]].filter(Boolean);
+  const totals = dimensions.reduce((t, d) => ({pos:t.pos+d.pos, neg:t.neg+d.neg, neu:t.neu+d.neu, n:t.n+d.n}), {pos:0,neg:0,neu:0,n:0});
+  const matches = data.sampleOpinions.filter(o => o.brand === focusBrand &&
+    (dimFilter === '全部' || o.dimension === dimFilter) && (polarity === '全部' || o.sentiment === polarity));
+  const filteredOpinions = matches.slice(0, quoteLimit);
 
-  const pairRows = data.scopedPairs.length ? data.scopedPairs : data.pairs;
+  const pairRows = data.scopedPairs.filter(p => reviewedPreference[p.pair_id])
+    .map(p => ({...p,winner:reviewedPreference[p.pair_id],dimension:p.pair_id==='P004'?'价格':p.dimension}));
 
   return (
     <>
@@ -314,11 +320,11 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
           </div>
         <div className="comp-hero-stats">
           <div className="comp-hero-stat">
-            <span>全样本声量</span>
+            <span>所选品牌讨论量</span>
             <strong>{data.totalVol.toLocaleString()}</strong>
           </div>
           <div className="comp-hero-stat">
-            <span>{cur.brand} 声量份额</span>
+            <span>{cur.brand} · 组内讨论占比</span>
             <strong>{pct(cur.share)}</strong>
           </div>
           <div className="comp-hero-stat">
@@ -338,30 +344,7 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
               <div className="comp-section-kicker">01. 核心结论</div>
               <h3>竞品对比结论与三维度排行</h3>
             </div>
-            <div className="filter-toggle-group" role="group" aria-label="观察品牌切换">
-              {data.brandMetrics
-                .slice()
-                .sort((a, b) => b.vol - a.vol)
-                .map((b) => (
-                  <button
-                    key={b.brand}
-                    type="button"
-                    className={`filter-toggle ${b.brand === cur.brand ? 'active' : ''}`}
-                    aria-pressed={b.brand === cur.brand}
-                    onClick={() => {
-                      const select = slots.hero.ownerDocument.querySelector<HTMLSelectElement>('#focus');
-                      if (select) {
-                        select.value = b.brand;
-                        select.dispatchEvent(new Event('change', { bubbles: true }));
-                      }
-                    }}
-                  >
-                    {b.brand}
-                  </button>
-                ))}
-            </div>
           </div>
-
           <div className="comp-cards-3">
             {DIM_KEYS.map((dim) => {
               const sorted = rankedByDim[dim] || [];
@@ -372,7 +355,7 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
               const second = sorted[1];
               const worst = sorted[sorted.length - 1];
               let desc = '当前时间窗口暂无足够样本。';
-              if (sorted.length >= 2 && s) {
+              if (sorted.length >= 2 && s?.n) {
                 if (rank === 1 && second) {
                   desc = `${cur.brand}以 ${pct(s.rate)} 居首，领先次高的${second.brand} ${((s.rate - second.dims[dim].rate) * 100).toFixed(1)}pp；${worst.brand} ${pct(worst.dims[dim].rate)} 居末。`;
                 } else if (cur.brand === worst?.brand) {
@@ -386,8 +369,8 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
                   <span>
                     {dim}正面率 · 排名第 {rank}/{sorted.length}
                   </span>
-                  <strong>{pct(s?.rate || 0)}</strong>
-                  <p>{desc}</p>
+                  <strong>{s?.n ? pct(s.rate) : "暂无评价"}</strong>
+                  <p>{desc}</p><small>{cur.brand} · {s?.n || 0} 条方面评价</small>
                 </div>
               );
             })}
@@ -398,26 +381,36 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
           <div className="section-head-row">
             <div>
               <div className="comp-section-kicker">02. 结构对比</div>
-              <h3>多品牌方面雷达与替代网络</h3>
+              <h3>所选品牌的方面正面率对照</h3>
             </div>
           </div>
-          <div className="comp-grid-2">
+          <div>
             <div className="comp-chart-box">
               <span className="comp-chart-title">方面正面率雷达（主品牌与所选竞品）</span>
               <PlotlyChart
                 data={radarData}
                 layout={{
-                  height: 360,
-                  margin: { l: 40, r: 40, t: 30, b: 36 },
+                  height: 440,
+                  margin: { l: 52, r: 52, t: 35, b: 75 },
                   paper_bgcolor: '#ffffff',
-                  polar: { radialaxis: { range: [0, 100], ticksuffix: '%' } },
+                  polar: { angularaxis: {tickfont:{size:14,color:'#203c30'}}, radialaxis: { range: [0, 100], dtick:25, ticksuffix: '%',gridcolor:'#c3d5ca' } },
                   legend: { orientation: 'h', y: -0.12 },
                 }}
               />
             </div>
 
+
+          </div>
+        </section>, slots.reputation)}
+      {createPortal(<section className="comp-section">
+          <div className="section-head-row">
+            <div>
+              <div className="comp-section-kicker">03. 比较证据</div>
+              <h3>所选品牌的直接比较与替代关系（{pairRows.length} 条明确偏好）</h3>
+            </div>
+          </div>
             <div className="comp-chart-box">
-              <span className="comp-chart-title">品牌替代指向网络（流出 → 流入）</span>
+              <span className="comp-chart-title">节点越大，明确胜出条数越多；箭头表示改喝方向</span>
               <PlotlyChart
                 data={networkData.traces}
                 layout={{
@@ -425,21 +418,12 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
                   margin: { l: 20, r: 20, t: 20, b: 20 },
                   paper_bgcolor: '#ffffff',
                   plot_bgcolor: '#ffffff',
-                  xaxis: { visible: false, range: [-1.35, 1.35] },
-                  yaxis: { visible: false, range: [-1.35, 1.35] },
+                  xaxis: { visible: false, range: [-1.65, 1.65] },
+                  yaxis: { visible: false, range: [-1.65, 1.65] },
                   annotations: networkData.annotations,
                 }}
               />
             </div>
-          </div>
-        </section>, slots.reputation)}
-      {createPortal(<section className="comp-section">
-          <div className="section-head-row">
-            <div>
-              <div className="comp-section-kicker">03. 比较证据</div>
-              <h3>品牌直接比较句（当前范围 {data.scopedPairs.length} 条 / 总计 {data.pairs.length} 条）</h3>
-            </div>
-          </div>
           {pairRows.length === 0 ? (
             <div className="notice-info">当前筛选条件下暂无直接比较句证据。</div>
           ) : (
@@ -491,7 +475,7 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
               <h3>{focusBrand} · 分维度方面原声</h3>
             </div>
             <div className="filter-toggle-group" role="group" aria-label="维度过滤">
-              {['全部', '口味', '价格', '健康', '包装', '服务', '门店'].map((d) => (
+              {['全部', ...Object.keys(cur.dims)].map((d) => (
                 <button
                   key={d}
                   type="button"
@@ -503,9 +487,15 @@ const BrandComparison: React.FC<CompetitorTabProps & { slots: Slots }> = ({ filt
               ))}
             </div>
           </div>
+          <p aria-live="polite">{dimFilter} · 共 {totals.n} 条方面评价　{([['正面',totals.pos],['中性',totals.neu],['负面',totals.neg]] as const).map(([name,n]) => <span key={name} style={{marginRight:16}}>{name} <b>{totals.n ? pct(n/totals.n) : '—'}</b>（{n} 条）</span>)}</p>
+          <div className="filter-toggle-group" style={{marginBottom:16}}>
+            <label>评价倾向 <select value={polarity} onChange={e=>setPolarity(e.target.value)}><option>全部</option><option value="pos">正面</option><option value="neu">中性</option><option value="neg">负面</option></select></label>
+            <label>显示条数 <select value={quoteLimit} onChange={e=>setQuoteLimit(Number(e.target.value))}>{[5,10,20,50,100].map(n=><option key={n} value={n}>{n} 条</option>)}</select></label>
+            <small aria-live="polite">显示 {filteredOpinions.length} / {matches.length} 条去重原声 · 最近优先</small>
+          </div>
           {filteredOpinions.length === 0 ? (
             <div className="notice-info">
-              {focusBrand} 在「{dimFilter}」维度下暂无抽样原声，可切换其他维度查看。
+              {focusBrand} 在当前维度和倾向下没有匹配原声。
             </div>
           ) : (
             <div className="data-table-wrap">
